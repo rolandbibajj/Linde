@@ -1,631 +1,1279 @@
 <!DOCTYPE html>
-
-<html lang="de-CH"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#e7eedb" name="theme-color"/><meta content="Restaurant Pizzeria Linde in Subingen – Speisekarte, Wochenmenü, Bankette und Tischreservation." name="description"/><title>Linde · Restaurant, Pizzeria &amp; Lounge | Subingen</title><link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAExElEQVRYhe2UW2yURRTH/2dm99tutxeUolyFJpSaiISyNAGk3a0hGJRGCAmJgIk+kGgToa0U1FTcyEWRbgvogxITScBUhGgItKZA7e62tE1LLRchpCGhIhXb5d69fLv9vjk+lCJUUCG+ub/HyZl/fnPmzAAJEiRI8Ah8WON847/KsjzSLhZLRr9f0Hg9osaSIgYAEtCFwPnwVt/vDxNF/7bQXuyazQKFI5MxYdG0qNsw6WZfSJwnVhxXUrsaIeq5IUcHw/Q4M7WCuEZPpX3w+PRHF/A8ozlCGctzxhvPOccZT410GFkESgMQBHMWSDQB6AU4HcAYAJkAYv06nTneYw21/2qZPGDQHj0U8mJnR+ShBB5b51owLyu2dOoYwymIThPxISizufylzl8AYEOt8yBABaRofvnC9mYA8Hgg5MwZ2SxlHrEqZND0c73WjoNnrGMHFK3TK/0N/yywbl66a2y4KG/SQL5Nw/4kEf+m7IVT4TtNaXBbPAU+Y0Ot8y2APgYQIdM6vbywpWd41ObanFEK8nWD8fKBU7YrZ4OW+lilf8cDBZKL88YsyYmvmpKhusxkx25Pgc8YHrrpB+cORYhAyVaGmUOg9QBt+ag+ZV/E29Bxv25urZvm0A3bqs7f5ITac7ZLute/+S8CjjL36MLs6IvPjkLNxsbkSUqZMwEYMSX2YpvvxlDdxrrcCazMzwiWXeUL2r7fWJu7nJmzNtU7XhVKzY1sa7x8PwkA2FznfLq125Z/pEu7FvX69v8pUOROGZGulugxWgugDcBrBH6HgcsAvavrlJtk58XEHI9WBvZ6Djoz0qJauHRpS3QoPKnUvQfgTAheoVcELjxIYkftZNsH/vG5YRM34hW+nwkA7Gvd46WKxweUpUwqrlZCdDDTAsnmSSVFoe7177SXPD8OAKJVPw7edclsO8JxQ0tLzbYOyGB4e32frTS/kEArmCGJ+IAeCu+/e/pT1sx5AgBCFc19jmL39HDPqNOENfMdMPuVDdoeAnUSUwML1STAMyKVgc5hJ5yoV/rzUDLbnkTaJRCOgmECWCglTQlv9fXaS1yLpKGaBjRaRqA3CVSuWY16PSa/BEEQYwQI3XoarcTVaLIFFYfDAEAlrpMg9jDx4LUovvdHI3UBEINDWdUS5bddFwWJymhqQ3vSLdd108BUe6lrGYi7Q582BgFsTy7O+1YJ0a7HLZ2CWIGpmgUvZsXV8PgNALfEUL6uWbcD0EFYDUBFRsjgPQIKFmLVf8eHYcI0GB4oANcZbFfAcjK5Zajm9kDWA8hjQjYLtuqp/ldiVYHDQzV3BLDl6E1m1IExkoDT8Nz1BIvcKUSil0FPPmi4AIDAQSbpGracScQdxHxO9/p33xa+a89tbGX5WWRSHQa/08PMOANBSoCnmETvAYBQ3ErAepP5iCD6ilgVRasa25JKXF1E+JyJj4NptyBabcDsIqaVRAgpcLVQog6EswDvBcPUreZ3+ORYvxwSMOdnRrQ4AsxoAVEUBBAjncFfx73+Y2Zzd5+cO3EfmXQtti3wk5w1sVs34ifQ1hOTczIvsJRNsQrfCTkr8xDALiLMIEKN7g3sMlsuBo1pGV9IzdorSChiGTC8gSt/180ECRL8f/gDQ3Q4ioDRsEkAAAAASUVORK5CYII="><link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABmJLR0QA/wD/AP+gvaeTAAAL00lEQVR4nO2Ze3RU1bnAf98+M5mZvMBbLfImQtE+rrWECELIBLBYYikXK2jRutreil40QhIeFi92FKyKJAHptVXbVbuWRZre0lUtoLTKTBCBEpRrLUL1ShaCvERJyGSe53z3j5mECEkIUL3/zO+vM3t/+3vNfpz9HciQIUOGDBkyZMiQIUOGDBkyZPiUWLqusDLwQuGg/28/Tsd8VoZU5BqXi1Gflb2e8hkmALequf6zstdTXJ+VIXH4UMW5aWigeM0HTeZfMGYQygBVdXeUU9FmhANGrQO2Y++O9zbvEAgmPzW/Pi3FBEpdviZ7BGKVgPpHDkpMnDQ87nt1Xxah/3UDxIETgAPkATldaIoCDSAhVF+K9gptIYDzz3Lzn50A8Vb4ixG+J/BthdZeHuftIRfbR778ece67OLkdMdBBWnAYKHaW0AUmhGxHUdbYkn56HirCR/82HLv+8jq1XhC+tmOfIlTs/WwQJ0tzpPx6s27L9jhC1UAkD13XF/HyCyQW3M9eqJoQHzvlf1tKydLRwgMv0D1LbZDw/6PreNb97vz9x23RgH56b5NGF0aXV7/yvkqv6AE5JaPuyThlgVuQ9nYgsS2qwcmBmS5GA90XNcngHeBRoWkwM0AijSi9gPGSFgdk4s4XkEuUmSAokNQCkQYepouVNmzv8lq2LA767LjrWZMujVkOWZueEVw17nGcH4JWHhtL28yPi/XTcm0K2PHBvW2S4HPpXv3AhtV5K+C7vjPbzT8QwRtG7pkfVEd6PT0z9dt4/564BtbP+rMzOPrh3mayf8aIlerI6MRJnWwY4djsvH3f/Mm3j9hJgNG4IlIS8u9PLWztaehnHMCPFX+yfke5s+4MnLo0nxnCpCH8lcM/w08v3hyw97uxi99qWggSd2rgi/dtN22dUJgytmdrqubbu3N2zcOh28hOgOkP+DEbFn/6wZv1rGTZhLCXuPIra21wYaexNPzBJSPyve4PQ+UDk30Ly5IlAJegecc+Pn9ZQ1v9FRNTd01vnBuvA7km21tqqy7IlwwdcaM39k91RMIYKzRRRNwmAV6AxBv/MjUPfeGr8RR+oHcGa0JPnM2PT1KgK+qtLhPnv3D2wqjQ9yWflVUq91J78qFU7ecPNvYurrp1u7c/TmBsu3NqshDLxYuFLXUxr5NkC918GTB4skNj/XEn9P5ybqrh9uiPwa9WWH7Mzuy3/ygSW5HeSRaG7qvu7FnTYC3suS2MQWJEeOHxm9UNb9y4onqwLRdJ3rq3JJ1I1cjlGFbRWKSi7DkZ5KkVQ3lwHeV9qVwwra1f2DKzlZmFWafyzpu48EXi74sji4FGfNqY9bDoXddi0RldaQ2WAGn9qGOdJsAT6X/nlsLI/0KLnJGqnDX2dZ3ZyzZMLIMtFgdmSZGt6Ay1SSsryScWMzyuMtBH2yTVdXRD2/0HVLLejpaE7ruXG11tKlK7dEWeeIX27LvUJH1sergvM5ku7oLiKfKX37PuMiwIb11732TG75+PsEDLJ7csF4T9h9EtI+qiIpszvJGWgLTdp1YXLZjiUI5EEu7MxjLWgVcyQUc0YsnN6z3JDwjL83VYXPHRVeI6ihPVcmczmQ7NeKt8H9/1tho/iXexMbF33z9bQKYrKbxU4zod0CLgYuBZhG2qVIbrQlt6s6hJesLJ4H8CRBFX7i/bOcNHfsDL44YZhz5roq+9vCf834N9FHV62K19RvPLwUdbG8YWfZxq0ae2JK7WFUfOV3nGQnIrir9t68NTITf2G9VO8ifBHke9CmFfwVQYZcFs2wYLcpCoJ+ozo/U1ld350hN3TW+cF5ivGX0vUXX7dzTlZyvyv+8KlOAg2qbibGVm85r5nVk6UtFA+vfc8c2v+P+JWrdGal95WBb3ycSkF1ROtJYRJO2rkX4Qro5gfAsyvcBFP4QqwndAJC9YGw/J+naA2Q7xhkRX775TV9F6QoVnZNSrvdGauofPRdnfRUT+iP2OoWvAi2iPBhJRp9k1fbmC8gBkHpzTbrNQ9Ga0B2kN8X2PcBXMaG/7XKaWpYH38LoAwJNCMfFwQ/6TJuciB5pe3ZsjxtwqWhVfPnmvwG44tYS1B6K2kMjjnnyXJ2M1L5yMNLSUqTCPQgHVVjmdXvf91WUrvBVlowhcP41jJZVm485jtb6Kkpvao8HgFmF7qzsnGHxFfVvt3V455YOcSy88ergHl9lyU2KrEkPeSBaEwwAeCpLytSY/fHlwbfarcyblNPL1ZoF0NTsSvBEsOV0RzzzS74Qi8aOEEtGPHm51xq4AuVAJF9eIBCMdhAVb+X4CeDMRJiK8jngkCBrcfQ3kRWhrV0FmzNnYh/blbhcHekl2H+P1r76Xrv9ipJJLsf9P+GVLx9xAfh65/WJLAu+TQDjbfKPVZiGaG48L3Rnaojp23aMKqdmQKymfv0ZwWnsB7G49TiA16tPR2FWW5+vYkJ/Fft1bD7vy/L9SN06G2Vg2wHtbdYd0fLJ41i1IX0qoNGaTS975k9ojDU1lXvycv04/ADR2zHc5a30b3aMzO74B3gqi4ej1kO2JKei4hYBsPBV+p+PuN238ehfmmK19RutqvGFwBFDoNQVyT52FMDXWtoPWC1CBXC7t9m/MBU0l7YZMB2WQKeo/VLbo6h+YgNLbT76DoCqLhDRuZYlfYFFaZEinyv87fYBAYyv0r/S2M40ntrZGqsObYjVhqZbtmuQwM+AYuPoDs+88dengi8pE6w3RLgRkdWi1gCx7cHAawrf8iQTQeaW9gZoFfce5k3KMQSCSQJ/jwNElgUPiJqbob3icr93XkkBaN9TAXK4u/hj+a79bc8O8o8zJWQfgAhLItX1a8OPBQ9H80OPAocAHCNXtUl6T5b8l8LEyPuX1HbUEF758pFITWi2qMwEssRxVnsr/OMEqQOygWej1cHvRSzXCbWsW4AvAjtFzTxWBFNvscs3hlm+MXzGhhJZsWkLym/afBCVeUB7AhzL1f0M4Fh7ucpY5ugZ4cNJAEc5dfFJlbhSiUHzAHLmll6Fyh3ASn7X+SUpUhtcg+hTQL4IK0iV1Ryx7fs8Vf5yrxN7F/ihCHdFa0JF0ZpNL5+uo9Md1THOI5xa9LcgtNfzY2Gn+wS09G8vYNi2fQ7v85pIGRcDkLR0JiCOcbZ3O8yx1qTcbK88xdWy6gV+LMKyaP6HX4xUh56ji7tApwlI19q2pxX3Qrk83RXubFfvSNsJACCYSLfOd4PAYAAr6crrTs5R+2haPpFucin8NmrLsEh1qLZteXdFl2eqIL/vpPks0x+avB+HSWfbEemq0tsDJAKgxr62WylDQcoWjekmY9Cftq/1s9BlAhQ5vchxTNGaruTzqkovzl4wtl8644dSyu3RPXGiUxwNpR5kJrMK3V2JGWU2kBSHVe1NIsvp4WWqy9sgOGM+2aC/NcIhT2Xx8F73Fl+UM2diH8+c8Zf7Kkpmeiv8TyYcrWldtuVQWvwvqTEyP7d83CXtSrp7i1Ox04byAKLE15DaGIf7cnNXdjJWvFX+RSpyvQq10drQrwT9Y0oXMzwV/jpfZcnAM+zMLs3t+LPTL0O+ypLHFe7+hH/I3Sh3CxaxOGAlkVQ7orwZiclY2qa+kceMo9OAoUm32e2p8AdF5Lg0Ow91mQDDhygoTM6aV/qV+PLgW3bl+GkWzp8V/sN70n8VlfpzceQdjA5S5A6U8cDqWJ4sAoho4jte8TwNeosINyoy1Vvp3wGyD1EL1YsMzo9aoX12W5354ho7eA9qdonwAam7upvU15vO+BCVCclVwfYjz36t8ah19WVrsYiJyEHg1VhLy7LkT7cdd48efAUihw3yx+TWxgPtNscU9BYoEGGlK+nanti+L+xsbTySNWrQs2rIQcUPMhPh30FuIPWBpCpaE1pCsDF19G47kExubVybNWbIegcNCxIHfCIkRHkt6pj7ErWhxo7O97zoUHGNz4vV16j0dsSVh7HVYIWx4odal235oMd6zh/xzSkeqAZXNBw5fD4lswwZMmTIkCFDhgwZMmTIkCFDBoD/A+vJ9pRtcCwbAAAAAElFTkSuQmCC"><style>
-/* ==========================================================================
-   Linde Subingen — Liquid Glass
-   One stylesheet. Material = ::before (tint + backdrop), rim = ::after.
-   ========================================================================== */
+<html lang="de-CH">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<title>Restaurant Pizzeria Linde · Subingen bei Solothurn</title>
+<meta content="Restaurant Pizzeria Linde in Subingen bei Solothurn: bürgerliche und mediterrane Küche, Pizza und Pasta, Wochenmenü, Bankette und Tischreservation." name="description"/>
+<meta content="#e7eedb" name="theme-color"/>
+<meta content="telephone=no" name="format-detection"/>
+<meta content="website" property="og:type"/>
+<meta content="Restaurant Pizzeria Linde" property="og:site_name"/>
+<meta content="Restaurant Pizzeria Linde · Subingen" property="og:title"/>
+<meta content="Bürgerliche und mediterrane Küche in Subingen. Wochenmenü, Speisekarte, Bankette und Tischreservation." property="og:description"/>
+<meta content="de_CH" property="og:locale"/>
+<!-- Nach dem Aufschalten ergänzen (WhatsApp und Facebook brauchen absolute Adressen):
+<link rel="canonical" href="https://IHRE-ADRESSE/">
+<meta property="og:url" content="https://IHRE-ADRESSE/">
+<meta property="og:image" content="https://IHRE-ADRESSE/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+-->
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAExElEQVRYhe2UW2yURRTH/2dm99tutxeUolyFJpSaiISyNAGk3a0hGJRGCAmJgIk+kGgToa0U1FTcyEWRbgvogxITScBUhGgItKZA7e62tE1LLRchpCGhIhXb5d69fLv9vjk+lCJUUCG+ub/HyZl/fnPmzAAJEiRI8Ah8WON847/KsjzSLhZLRr9f0Hg9osaSIgYAEtCFwPnwVt/vDxNF/7bQXuyazQKFI5MxYdG0qNsw6WZfSJwnVhxXUrsaIeq5IUcHw/Q4M7WCuEZPpX3w+PRHF/A8ozlCGctzxhvPOccZT410GFkESgMQBHMWSDQB6AU4HcAYAJkAYv06nTneYw21/2qZPGDQHj0U8mJnR+ShBB5b51owLyu2dOoYwymIThPxISizufylzl8AYEOt8yBABaRofvnC9mYA8Hgg5MwZ2SxlHrEqZND0c73WjoNnrGMHFK3TK/0N/yywbl66a2y4KG/SQL5Nw/4kEf+m7IVT4TtNaXBbPAU+Y0Ot8y2APgYQIdM6vbywpWd41ObanFEK8nWD8fKBU7YrZ4OW+lilf8cDBZKL88YsyYmvmpKhusxkx25Pgc8YHrrpB+cORYhAyVaGmUOg9QBt+ag+ZV/E29Bxv25urZvm0A3bqs7f5ITac7ZLute/+S8CjjL36MLs6IvPjkLNxsbkSUqZMwEYMSX2YpvvxlDdxrrcCazMzwiWXeUL2r7fWJu7nJmzNtU7XhVKzY1sa7x8PwkA2FznfLq125Z/pEu7FvX69v8pUOROGZGulugxWgugDcBrBH6HgcsAvavrlJtk58XEHI9WBvZ6Djoz0qJauHRpS3QoPKnUvQfgTAheoVcELjxIYkftZNsH/vG5YRM34hW+nwkA7Gvd46WKxweUpUwqrlZCdDDTAsnmSSVFoe7177SXPD8OAKJVPw7edclsO8JxQ0tLzbYOyGB4e32frTS/kEArmCGJ+IAeCu+/e/pT1sx5AgBCFc19jmL39HDPqNOENfMdMPuVDdoeAnUSUwML1STAMyKVgc5hJ5yoV/rzUDLbnkTaJRCOgmECWCglTQlv9fXaS1yLpKGaBjRaRqA3CVSuWY16PSa/BEEQYwQI3XoarcTVaLIFFYfDAEAlrpMg9jDx4LUovvdHI3UBEINDWdUS5bddFwWJymhqQ3vSLdd108BUe6lrGYi7Q582BgFsTy7O+1YJ0a7HLZ2CWIGpmgUvZsXV8PgNALfEUL6uWbcD0EFYDUBFRsjgPQIKFmLVf8eHYcI0GB4oANcZbFfAcjK5Zajm9kDWA8hjQjYLtuqp/ldiVYHDQzV3BLDl6E1m1IExkoDT8Nz1BIvcKUSil0FPPmi4AIDAQSbpGracScQdxHxO9/p33xa+a89tbGX5WWRSHQa/08PMOANBSoCnmETvAYBQ3ErAepP5iCD6ilgVRasa25JKXF1E+JyJj4NptyBabcDsIqaVRAgpcLVQog6EswDvBcPUreZ3+ORYvxwSMOdnRrQ4AsxoAVEUBBAjncFfx73+Y2Zzd5+cO3EfmXQtti3wk5w1sVs34ifQ1hOTczIvsJRNsQrfCTkr8xDALiLMIEKN7g3sMlsuBo1pGV9IzdorSChiGTC8gSt/180ECRL8f/gDQ3Q4ioDRsEkAAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<link as="image" fetchpriority="high" href="restaurant-panorama.webp" rel="preload"/>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Linde Subingen · Liquid Glass
+   Material lives in ::before (tint + backdrop blur), the rim in ::after.
+   Glass panels are never faded with opacity: Chrome drops the blur while an
+   ancestor is translucent, so entrances move panels and fade their content. */
 @property --glow{syntax:'<number>';inherits:true;initial-value:0}
+@property --sheen{syntax:'<number>';inherits:true;initial-value:0}
 
 :root{
-  --ink:#10291e;
-  --muted:#44604f;
-  --green:#08723f;
-  --green-deep:#05532d;
-  --leaf:#83b634;
-  --linen:#e7eedb;
-  --red:#991f2c;
-  --line:rgb(16 41 30 / .11);
-
-  --r-xl:34px;
-  --r-lg:26px;
-  --r-md:18px;
-
+  --ink:#10291e;--muted:#44604f;--green:#08723f;--green-deep:#05532d;--leaf:#83b634;
+  --linen:#e7eedb;--red:#991f2c;--line:rgb(16 41 30 / .11);
+  --r-xl:32px;--r-lg:24px;--r-md:18px;
   --serif:ui-serif,"New York","Iowan Old Style","Apple Garamond",Georgia,"Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI",system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;
-
-  --ease:cubic-bezier(.2,.8,.2,1);
-  --spring:cubic-bezier(.34,1.45,.64,1);
-
-  --shadow-glass:
-    0 0 0 .5px rgb(16 41 30 / .10),
-    0 1px 2px rgb(16 41 30 / .05),
-    0 12px 32px -12px rgb(16 41 30 / .20),
-    0 40px 80px -44px rgb(16 41 30 / .28);
-
+  --ease:cubic-bezier(.22,.8,.24,1);--spring:cubic-bezier(.34,1.42,.64,1);
+  --shadow:0 0 0 .5px rgb(16 41 30 / .10),0 1px 2px rgb(16 41 30 / .05),0 12px 32px -12px rgb(16 41 30 / .20),0 40px 80px -44px rgb(16 41 30 / .28);
+  --chip:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6),0 0 0 .5px rgb(16 41 30 / .07),0 6px 14px -10px rgb(16 41 30 / .35);
   --arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 11.5 11.5 4.5M6 4.5h5.5V10' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --leaf-mark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 110'%3E%3Cpath d='M50 2C57 14 74 22 85 34C96 46 98 64 90 78C83 90 70 97 60 92C56 90 53 87 52 84C50 88 46 93 40 96C28 101 13 94 7 80C0 64 4 46 16 34C27 23 43 14 50 2Z'/%3E%3C/svg%3E");
+  --nav-h:76px;--gap:16px;
 }
 
 /* ---------- Base ---------- */
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--linen)}
-body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 28px);-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--linen)}
+body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
 a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit}
-button,a,input,select,textarea,label{-webkit-tap-highlight-color:transparent}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #79a647;outline-offset:3px}
-img{width:100%;object-fit:cover;display:block}
-h1,h2,h3,p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a,input,textarea,label{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #6f9e3c;outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,dl,dd,figure,ul{margin:0}
+ul{padding:0;list-style:none}
 h1,h2{font-family:var(--serif);font-weight:400;line-height:1;letter-spacing:-.035em;text-wrap:balance}
-h1{font-size:clamp(3rem,5.6vw,5.4rem)}
-h2{font-size:clamp(2.2rem,4.4vw,4rem)}
-h3{font-size:1.3rem;line-height:1.2;letter-spacing:-.02em;font-weight:650}
+h2{font-size:clamp(2.2rem,4.2vw,3.7rem)}
+h3{font-family:var(--serif);font-weight:400;font-size:1.75rem;line-height:1.08;letter-spacing:-.025em}
 p{text-wrap:pretty}
+[hidden]{display:none!important}
 ::selection{background:#d4e8b4}
-.wrap{width:min(1220px,calc(100% - 48px));margin-inline:auto}
-
-.eyebrow{display:flex;align-items:center;gap:9px;width:fit-content;font-size:.86rem;font-weight:600;letter-spacing:.005em;color:var(--green);margin-bottom:14px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;padding:10px 16px;border-radius:12px;background:#fff;box-shadow:var(--shadow);font-weight:650}
+.skip:focus{top:12px}
+.wrap{width:min(1220px,calc(100% - 48px - env(safe-area-inset-left) - env(safe-area-inset-right)));margin-inline:auto}
+.muted{color:var(--muted)}
+.ico{width:1.15em;height:1.15em;flex:none}
+.eyebrow{display:flex;align-items:center;gap:9px;width:fit-content;margin-bottom:12px;font-size:.86rem;font-weight:600;color:var(--green)}
 .eyebrow::before{content:"";flex:none;width:12px;height:13px;background:var(--leaf);-webkit-mask:var(--leaf-mark) center/contain no-repeat;mask:var(--leaf-mark) center/contain no-repeat;transform:rotate(-18deg)}
 
-/* ---------- Background canopy (linden leaves in soft light) ---------- */
+/* ---------- Background: linden canopy ---------- */
 .canopy{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .canopy::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(58vmax 42vmax at 94% 0%,rgb(246 214 128 / .70),transparent 62%),
-  radial-gradient(54vmax 44vmax at 0% 6%,rgb(168 212 104 / .62),transparent 64%),
-  radial-gradient(50vmax 40vmax at 62% 58%,rgb(132 190 100 / .38),transparent 66%),
-  radial-gradient(44vmax 36vmax at 4% 98%,rgb(240 200 132 / .46),transparent 64%),
-  radial-gradient(40vmax 32vmax at 100% 100%,rgb(70 150 90 / .26),transparent 66%),
+  radial-gradient(58vmax 42vmax at 94% 0%,rgb(246 214 128 / .62),transparent 62%),
+  radial-gradient(54vmax 44vmax at 0% 6%,rgb(168 212 104 / .55),transparent 64%),
+  radial-gradient(50vmax 40vmax at 62% 58%,rgb(132 190 100 / .32),transparent 66%),
+  radial-gradient(44vmax 36vmax at 4% 98%,rgb(240 200 132 / .40),transparent 64%),
+  radial-gradient(40vmax 32vmax at 100% 100%,rgb(70 150 90 / .22),transparent 66%),
   linear-gradient(180deg,#e4edd5,#ecefe0 52%,#e2ead5)}
-.canopy::after{content:"";position:absolute;inset:0;opacity:.32;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .06 0 0 0 0 .16 0 0 0 0 .11 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.canopy::after{content:"";position:absolute;inset:0;opacity:.3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .06 0 0 0 0 .16 0 0 0 0 .11 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .canopy-leaves{position:absolute;inset:0 0 -16vh 0;will-change:transform}
 .leaf{position:absolute;display:block;height:auto;color:var(--c);opacity:var(--o);transform:rotate(var(--rot));animation:leaf-in 1.8s var(--ease) both}
-.l1{--c:#86bc3f;--o:0.43;--rot:-24deg;width:clamp(240px,34vw,540px);top:2%;left:-6%}
-.l2{--c:#1f8a4a;--o:0.24;--rot:150deg;width:clamp(220px,30vw,470px);top:4%;right:-9%;animation-delay:.1s}
-.l3{--c:#9cc84f;--o:0.41;--rot:16deg;width:clamp(130px,15vw,240px);top:44%;left:30%;animation-delay:.2s}
-.l4{--c:#0f7a43;--o:0.21;--rot:36deg;width:clamp(240px,34vw,520px);bottom:-4%;left:-9%;animation-delay:.15s}
-.l5{--c:#b4d66e;--o:0.46;--rot:-118deg;width:clamp(180px,22vw,340px);bottom:10%;right:4%;animation-delay:.25s}
-.l6{--c:#5ea23a;--o:0.34;--rot:-58deg;width:clamp(90px,9vw,150px);top:22%;right:30%;animation-delay:.3s}
-.l7{--c:#e2b552;--o:0.28;--rot:68deg;width:clamp(110px,12vw,200px);top:62%;left:8%;animation-delay:.35s}
-.l8{--c:#2f9a55;--o:0.25;--rot:-150deg;width:clamp(140px,16vw,260px);top:30%;left:52%;animation-delay:.4s}
+.l1{--c:#86bc3f;--o:.38;--rot:-24deg;width:clamp(240px,34vw,540px);top:2%;left:-7%}
+.l2{--c:#1f8a4a;--o:.2;--rot:150deg;width:clamp(220px,30vw,470px);top:4%;right:-10%;animation-delay:.1s}
+.l3{--c:#9cc84f;--o:.34;--rot:16deg;width:clamp(120px,14vw,230px);top:46%;left:31%;animation-delay:.2s}
+.l4{--c:#0f7a43;--o:.18;--rot:36deg;width:clamp(240px,34vw,520px);bottom:-5%;left:-10%;animation-delay:.15s}
+.l5{--c:#b4d66e;--o:.42;--rot:-118deg;width:clamp(170px,21vw,330px);bottom:9%;right:3%;animation-delay:.25s}
+.l6{--c:#e2b552;--o:.24;--rot:68deg;width:clamp(100px,11vw,190px);top:64%;left:7%;animation-delay:.3s}
 @keyframes leaf-in{from{opacity:0;transform:rotate(calc(var(--rot) - 9deg)) scale(.94)}to{opacity:var(--o);transform:rotate(var(--rot))}}
 
-/* ---------- Liquid glass material ---------- */
-.glass{position:relative;isolation:isolate;border-radius:var(--r-xl);box-shadow:var(--shadow-glass);--glow:0;transition:--glow .6s var(--ease)}
+/* ---------- Liquid glass ---------- */
+.glass{position:relative;isolation:isolate;border-radius:var(--r-xl);box-shadow:var(--shadow);--glow:0;transition:--glow .6s var(--ease)}
 .glass::before,.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1}
-/* body of the glass: tint, blur, inner light */
 .glass::before{
   background:
-    radial-gradient(440px circle at var(--mx,50%) var(--my,-30%),rgb(255 255 255 / calc(.10 + var(--glow,0) * .32)),transparent 62%),
-    linear-gradient(168deg,rgb(255 255 255 / .50) 0%,rgb(255 255 255 / .22) 34%,rgb(246 250 238 / .16) 66%,rgb(255 255 255 / .28) 100%);
+    linear-gradient(118deg,transparent calc(var(--sheen,0) * 140% - 40%),rgb(255 255 255 / .16) calc(var(--sheen,0) * 140% - 22%),transparent calc(var(--sheen,0) * 140% - 4%)),
+    radial-gradient(440px circle at var(--mx,50%) var(--my,-30%),rgb(255 255 255 / calc(.10 + var(--glow,0) * .30)),transparent 62%),
+    linear-gradient(168deg,rgb(255 255 255 / .52) 0%,rgb(255 255 255 / .24) 34%,rgb(246 250 238 / .17) 66%,rgb(255 255 255 / .30) 100%);
   -webkit-backdrop-filter:blur(22px) saturate(165%) brightness(1.05);
   backdrop-filter:blur(22px) saturate(165%) brightness(1.05);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / .95),
-    inset 0 -1px 0 rgb(255 255 255 / .42),
-    inset 0 22px 30px -22px rgb(255 255 255 / .80),
-    inset 0 -30px 40px -34px rgb(8 114 63 / .16);
+  box-shadow:inset 0 1px 0 rgb(255 255 255 / .95),inset 0 -1px 0 rgb(255 255 255 / .42),inset 0 22px 30px -22px rgb(255 255 255 / .8),inset 0 -30px 40px -34px rgb(8 114 63 / .16);
 }
-/* rim: bright specular edge top-left and bottom-right, fading in between */
 .glass::after{
   padding:1.25px;
   background:
     radial-gradient(280px circle at var(--mx,22%) var(--my,0%),rgb(255 255 255 / calc(.30 + var(--glow,0) * .70)),transparent 70%),
-    linear-gradient(135deg,rgb(255 255 255 / .98) 0%,rgb(255 255 255 / .38) 18%,rgb(255 255 255 / .05) 40%,rgb(255 255 255 / .06) 62%,rgb(255 255 255 / .50) 84%,rgb(255 255 255 / .92) 100%);
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;
-  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  mask-composite:exclude;
+    linear-gradient(135deg,rgb(255 255 255 / .98) 0%,rgb(255 255 255 / .38) 18%,rgb(255 255 255 / .05) 40%,rgb(255 255 255 / .06) 62%,rgb(255 255 255 / .5) 84%,rgb(255 255 255 / .92) 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;
 }
 @media (hover:hover){.glass:hover{--glow:1}}
-
-/* deep green glass (lunch menu card) */
 .glass.tint-green{color:#f3f8ec}
 .glass.tint-green::before{
   background:
+    linear-gradient(118deg,transparent calc(var(--sheen,0) * 140% - 40%),rgb(255 255 255 / .10) calc(var(--sheen,0) * 140% - 22%),transparent calc(var(--sheen,0) * 140% - 4%)),
     radial-gradient(440px circle at var(--mx,50%) var(--my,-30%),rgb(255 255 255 / calc(.08 + var(--glow,0) * .16)),transparent 62%),
-    linear-gradient(168deg,rgb(30 140 80 / .86) 0%,rgb(8 98 54 / .80) 48%,rgb(4 70 39 / .88) 100%);
-  -webkit-backdrop-filter:blur(26px) saturate(170%);
-  backdrop-filter:blur(26px) saturate(170%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / .42),
-    inset 0 -1px 0 rgb(255 255 255 / .12),
-    inset 0 26px 34px -26px rgb(255 255 255 / .30),
-    inset 0 -30px 40px -30px rgb(0 30 15 / .35);
+    linear-gradient(168deg,rgb(30 140 80 / .88) 0%,rgb(8 98 54 / .82) 48%,rgb(4 70 39 / .9) 100%);
+  -webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgb(255 255 255 / .42),inset 0 -1px 0 rgb(255 255 255 / .12),inset 0 26px 34px -26px rgb(255 255 255 / .3),inset 0 -30px 40px -30px rgb(0 30 15 / .35);
 }
 .glass.tint-green::after{opacity:.7}
+/* light sweeps across glass as it scrolls through the view (Safari 26+, Chrome) */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .glass:not(.nav):not(.mobile-actions){animation:sheen linear both;animation-timeline:view();animation-range:entry 10% exit 90%}
+  }
+}
+@keyframes sheen{from{--sheen:0}to{--sheen:1}}
 
 /* ---------- Buttons ---------- */
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:0;font-weight:650;font-size:.95rem;letter-spacing:-.005em;line-height:1.25;text-align:center;white-space:normal;cursor:pointer;-webkit-user-select:none;user-select:none;transition:transform .4s var(--spring),box-shadow .3s var(--ease),background-color .3s var(--ease)}
-.btn:hover{transform:translateY(-1px)}
-.btn:active{transform:scale(.97);transition-duration:.12s}
-.arr{display:inline-block;flex:none;width:.82em;height:.82em;background:currentColor;-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;opacity:.85}
-.primary{color:#fff;background:linear-gradient(180deg,#22a05c 0%,#0b7c43 50%,#066334 100%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .48),inset 0 -1px 0 rgb(0 0 0 / .18),inset 0 12px 18px -12px rgb(255 255 255 / .55),0 1px 2px rgb(5 60 32 / .25),0 10px 24px -10px rgb(8 114 63 / .60)}
-.primary:hover{box-shadow:inset 0 1px 0 rgb(255 255 255 / .55),inset 0 -1px 0 rgb(0 0 0 / .18),inset 0 12px 18px -12px rgb(255 255 255 / .6),0 1px 2px rgb(5 60 32 / .25),0 16px 32px -12px rgb(8 114 63 / .62)}
-.secondary{color:var(--ink);background:rgb(255 255 255 / .52);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .98),inset 0 -1px 0 rgb(255 255 255 / .4),inset 0 0 0 1px rgb(255 255 255 / .6),0 0 0 .5px rgb(16 41 30 / .08),0 8px 20px -12px rgb(16 41 30 / .30)}
-.secondary:hover{background:rgb(255 255 255 / .76)}
-
-/* ---------- Navigation ---------- */
-.nav-shell{position:sticky;top:12px;z-index:30;margin-top:12px;animation:drop .9s var(--ease) both}
-.nav{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:6px 8px 6px 28px;border-radius:999px}
-.logo{width:122px;display:block;line-height:0;flex-shrink:0}
-.logo svg{width:100%;height:auto;display:block}
-.navlinks{display:flex;align-items:center;gap:2px;font-size:.93rem;font-weight:600}
-.navlinks a{padding:10px 16px;border-radius:999px;transition:background-color .25s,color .25s,box-shadow .25s}
-.navlinks a:hover{color:var(--green);background:rgb(255 255 255 / .58);box-shadow:inset 0 1px 0 #fff,0 0 0 .5px rgb(16 41 30 / .06),0 4px 12px -6px rgb(16 41 30 / .18)}
-.nav>.btn.primary{min-height:56px;padding:12px 26px}
-.hamburger{display:none;position:relative;flex:none;width:44px;height:44px;border:0;border-radius:50%;cursor:pointer;background:rgb(255 255 255 / .55);box-shadow:inset 0 1px 0 #fff,0 0 0 .5px rgb(16 41 30 / .08),0 4px 12px -6px rgb(16 41 30 / .2)}
-.hamburger span{position:absolute;left:13px;right:13px;height:2px;border-radius:2px;background:var(--ink);transition:transform .45s var(--spring)}
-.hamburger span:first-child{top:17px}
-.hamburger span:last-child{top:25px}
-.hamburger[aria-expanded="true"] span:first-child{transform:translateY(4px) rotate(45deg)}
-.hamburger[aria-expanded="true"] span:last-child{transform:translateY(-4px) rotate(-45deg)}
-@keyframes drop{from{transform:translateY(-14px)}to{transform:none}}
-
-/* ---------- Hero ---------- */
-.hero{display:grid;grid-template-columns:.92fr 1.08fr;gap:16px;margin-top:20px;align-items:stretch}
-.hero-copy{padding:clamp(28px,3.6vw,54px);display:flex;flex-direction:column;justify-content:center;animation:settle 1s var(--ease) both}
-.hero-copy h1 em{font-style:italic;color:var(--green)}
-.hero-copy p{max-width:34ch;color:var(--muted);font-size:1.08rem;margin:20px 0 28px}
-.hero-copy .eyebrow,.hero-copy h1,.hero-copy p,.hero-copy .btn{animation:rise .9s var(--ease) both}
-.hero-copy h1{animation-delay:.08s}
-.hero-copy p{animation-delay:.16s}
-.hero-copy .btn{animation-delay:.24s}
-.hero-copy .btn+.btn{animation-delay:.3s}
-.hero-copy .btn+.btn+.btn{animation-delay:.36s}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;border:0;font-weight:650;font-size:.95rem;letter-spacing:-.005em;line-height:1.2;text-align:center;cursor:pointer;-webkit-user-select:none;user-select:none;transition:transform .45s var(--spring),box-shadow .3s var(--ease),background-color .3s var(--ease)}
+.btn .ico{width:1.1em;height:1.1em}
+@media (hover:hover){.btn:hover{transform:translateY(-1px)}}
+.btn:active{transform:scale(.96);transition-duration:.1s}
+.primary{color:#fff;background:linear-gradient(180deg,#22a05c 0%,#0b7c43 50%,#066334 100%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .48),inset 0 -1px 0 rgb(0 0 0 / .18),inset 0 12px 18px -12px rgb(255 255 255 / .55),0 1px 2px rgb(5 60 32 / .25),0 10px 24px -10px rgb(8 114 63 / .6)}
+.secondary{color:var(--ink);background:rgb(255 255 255 / .55);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .98),inset 0 -1px 0 rgb(255 255 255 / .4),inset 0 0 0 1px rgb(255 255 255 / .6),0 0 0 .5px rgb(16 41 30 / .09),0 8px 20px -12px rgb(16 41 30 / .3)}
+@media (hover:hover){.secondary:hover{background:rgb(255 255 255 / .8)}}
+.arr{display:inline-block;flex:none;width:.8em;height:.8em;background:currentColor;-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;opacity:.8}
+.pdf{flex:none;padding:2px 7px;border-radius:6px;font-size:.66rem;font-weight:750;letter-spacing:.04em;line-height:1.4;background:rgb(8 114 63 / .1);color:var(--green)}
+.primary .pdf{background:rgb(255 255 255 / .2);color:#fff}
 .actions{display:flex;flex-wrap:wrap;gap:10px}
 
-.hero-image{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:12px;border-radius:var(--r-xl);background:#173d2b;box-shadow:var(--shadow-glass);animation:settle 1.1s .06s var(--ease) both}
-.hero-ambient{position:absolute;inset:-14%;z-index:-1;background:#173d2b url("restaurant-panorama.webp") center/cover;filter:blur(38px) saturate(1.35) brightness(.7);transform:translateZ(0)}
-.hero-image::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .16),inset 0 1px 0 rgb(255 255 255 / .34)}
-.hero-image>img{position:relative;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;border-radius:calc(var(--r-xl) - 12px);box-shadow:0 18px 40px -20px rgb(0 0 0 / .6);animation:fade 1.2s .1s var(--ease) both}
-.photo-label{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;padding:14px 20px;border-radius:calc(var(--r-xl) - 12px);color:#fff;background:linear-gradient(180deg,rgb(255 255 255 / .16),rgb(255 255 255 / .07));-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .38),inset 0 0 0 1px rgb(255 255 255 / .14),0 10px 24px -14px rgb(0 0 0 / .5);animation:fade 1s .35s var(--ease) both}
-.photo-label small{order:2;font-size:.8rem;color:rgb(235 244 222 / .82);font-weight:500}
-.photo-label strong{font-family:var(--serif);font-size:1.4rem;font-weight:400;letter-spacing:-.015em;line-height:1.2}
-.fallback{display:none}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes settle{from{transform:translateY(18px) scale(.985)}to{transform:none}}
-@keyframes fade{from{opacity:0}to{opacity:1}}
+/* ---------- Status (open / closed) ---------- */
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:650;color:var(--ink)}
+.status .dot{flex:none;width:9px;height:9px;border-radius:50%;background:#9aa89f;box-shadow:0 0 0 3px rgb(154 168 159 / .22)}
+.status[data-state=open] .dot{background:#1f9a55;box-shadow:0 0 0 3px rgb(31 154 85 / .2);animation:pulse 2.4s ease-in-out infinite}
+.status[data-state=kitchen] .dot{background:#d08a1d;box-shadow:0 0 0 3px rgb(208 138 29 / .22)}
+.status[data-state=closed] .dot{background:var(--red);box-shadow:0 0 0 3px rgb(153 31 44 / .16)}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgb(31 154 85 / .08)}}
+.ruhetag{font-size:.86rem;font-weight:750;color:var(--red)}
+
+/* ---------- Navigation ---------- */
+.nav-shell{position:sticky;top:max(12px,env(safe-area-inset-top));z-index:30;margin-top:12px}
+.nav{display:flex;align-items:center;gap:14px;min-height:var(--nav-h);padding:6px 8px 6px 26px;border-radius:999px;animation:drop .9s var(--ease) both}
+.logo{display:block;flex-shrink:0;width:112px;line-height:0}
+.logo svg{display:block;width:100%;height:auto}
+.navlinks{position:relative;display:flex;align-items:center;gap:2px;margin-inline:auto;font-size:.93rem;font-weight:600}
+.navlinks>a{position:relative;z-index:1;padding:10px 16px;border-radius:999px;transition:color .3s}
+.navlinks>a:hover,.navlinks>a[aria-current]{color:var(--green)}
+.nav-pill{position:absolute;left:0;top:50%;height:42px;width:var(--pw,0);transform:translate(var(--px,0),-50%);border-radius:999px;background:rgb(255 255 255 / .62);box-shadow:inset 0 1px 0 #fff,0 0 0 .5px rgb(16 41 30 / .07),0 6px 16px -8px rgb(16 41 30 / .25);opacity:0;transition:transform .55s var(--spring),width .55s var(--spring),opacity .3s}
+.navlinks.has-pill .nav-pill{opacity:1}
+.sheet-extra,.status-mini{display:none}
+.nav-cta{min-height:58px;padding:12px 24px}
+.hamburger{display:none;position:relative;flex:none;width:44px;height:44px;border:0;border-radius:50%;cursor:pointer;background:rgb(255 255 255 / .58);box-shadow:var(--chip)}
+.hamburger span{position:absolute;left:13px;right:13px;height:2px;border-radius:2px;background:var(--ink);transition:transform .45s var(--spring)}
+.hamburger span:first-child{top:17px}.hamburger span:last-child{top:25px}
+.hamburger[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
+.hamburger[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+@keyframes drop{from{transform:translateY(-16px)}to{transform:none}}
+
+/* ---------- Hero ---------- */
+.hero{padding-top:clamp(26px,3.4vw,44px)}
+.hero-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:24px}
+.hero-side{justify-self:end;width:min(100%,540px)}
+.hero h1{font-size:clamp(3.2rem,5.9vw,5.4rem);line-height:.98;letter-spacing:-.04em;white-space:nowrap}
+.hero h1 em{font-style:italic;color:var(--green)}
+.lead{max-width:38ch;font-size:1.06rem;color:var(--muted)}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:14px 0 18px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:8px}
+.hero-actions .btn{padding:12px 17px;font-size:.92rem}
+.hero-photo{position:relative;isolation:isolate;will-change:transform}
+.hero-glow{position:absolute;inset:8% 5% -7%;z-index:-1;border-radius:inherit;background:#173d2b url("restaurant-panorama.webp") center/cover;filter:blur(42px) saturate(1.4);opacity:.6;transform:translateZ(0)}
+.hero-open{position:relative;display:block;width:100%;padding:0;border:0;border-radius:var(--r-xl);background:#2b4a36;cursor:zoom-in;overflow:hidden;box-shadow:0 0 0 .5px rgb(16 41 30 / .15),0 30px 60px -34px rgb(16 41 30 / .55)}
+.hero-open img{width:100%;aspect-ratio:2/1;object-fit:contain}
+.hero-open::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .22),inset 0 1px 0 rgb(255 255 255 / .45)}
+.expand{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#fff;isolation:isolate}
+.expand::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:rgb(255 255 255 / .16);-webkit-backdrop-filter:blur(10px) saturate(170%);backdrop-filter:blur(10px) saturate(170%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .55),inset 0 0 0 1px rgb(255 255 255 / .22),0 8px 18px -8px rgb(0 0 0 / .5)}
+.expand .ico{width:20px;height:20px}
+.hero-open:hover .expand,.hero-open:focus-visible .expand{transform:scale(1.06)}
+.expand{transition:transform .4s var(--spring)}
+
+/* entrance: one orchestrated moment */
+.js .hero .eyebrow,.js .hero h1 .h1-a,.js .hero h1 .h1-b,.js .lead,.js .hero-meta,.js .hero-actions .btn{animation:rise .9s var(--ease) both}
+.js .hero h1 .h1-a,.js .hero h1 .h1-b{display:inline-block}
+.js .hero h1 .h1-b{animation-delay:.08s}
+.js .lead{animation-delay:.14s}
+.js .hero-meta{animation-delay:.2s}
+.js .hero-actions .btn{animation-delay:.26s}
+.js .hero-actions .btn+.btn{animation-delay:.32s}
+.js .hero-actions .btn+.btn+.btn{animation-delay:.38s}
+.js .hero-open{animation:settle 1.2s .05s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:translateY(22px) scale(.975)}to{transform:none}}
 
 /* ---------- Sections ---------- */
 section{padding-top:clamp(64px,8vw,104px)}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:24px}
-.section-head p{max-width:40ch;color:var(--muted)}
+section.hero{padding-top:clamp(26px,3.4vw,44px)}
+#menue{padding-top:clamp(48px,5vw,72px)}
+#ueber-uns{padding-top:16px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px 28px;flex-wrap:wrap;margin-bottom:22px}
 
-/* intro strip */
-.intro-wrap{padding-top:0;margin-top:16px}
-.intro-strip{display:grid;grid-template-columns:1fr 1.5fr auto;gap:28px;align-items:center;padding:24px 28px;border-radius:var(--r-lg)}
-.intro-head h2{font-size:clamp(1.6rem,2.6vw,2.4rem);line-height:1.02}
-.intro-head .eyebrow{margin-bottom:8px}
-.intro-copy p{color:var(--muted);max-width:60ch}
-.intro-side{display:grid;gap:10px;justify-items:end}
-.intro-mini{display:grid;gap:1px;padding:10px 14px;border-radius:16px;text-align:right;background:rgb(255 255 255 / .42);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .55)}
-.intro-mini strong{font-size:.92rem}
-.intro-mini span{font-size:.8rem;color:var(--muted)}
+/* scroll reveal: panels move, content fades */
+.js [data-reveal]{transform:translateY(26px);transition:transform 1s var(--ease)}
+.js [data-reveal]:not(.glass){opacity:0;transition:transform 1s var(--ease),opacity .9s var(--ease)}
+.js .glass[data-reveal]>*{opacity:0;transition:opacity .8s .12s var(--ease)}
+.js .glass[data-reveal]{transition:transform 1s var(--ease),--glow .6s var(--ease)}
+.js [data-reveal].in{transform:none}
+.js [data-reveal].in:not(.glass),.js .glass[data-reveal].in>*{opacity:1}
 
 /* ---------- Menus ---------- */
-#menue{padding-top:clamp(36px,4.5vw,60px)}
-#menue .section-head h2{font-size:clamp(2.2rem,4.2vw,3.7rem)}
-.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.menu-card{display:flex;flex-direction:column;gap:10px;min-height:270px;padding:26px 26px 24px;border-radius:var(--r-lg)}
-.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
-.menu-card .index{font-size:.86rem;font-weight:650;color:var(--green)}
-.doc{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;color:var(--green);background:rgb(255 255 255 / .55);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6),0 6px 14px -8px rgb(16 41 30 / .3)}
-.doc svg{width:20px;height:20px}
-.menu-card h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.75rem,2.5vw,2.25rem);line-height:1.04;letter-spacing:-.03em}
-.menu-card p{color:var(--muted);font-size:.97rem;max-width:36ch}
-.menu-card .note{font-size:.8rem;color:#7a6330}
-.menu-card .btn{margin-top:auto;align-self:flex-start;min-height:46px;padding:11px 18px;font-size:.9rem}
-.menu-card>:nth-last-child(2){margin-bottom:14px}
-.menu-card.feature .index{color:#cfe8a4}
-.menu-card.feature p{color:rgb(238 246 228 / .82)}
-.menu-card.feature .note{color:#f0dc9b}
-.menu-card.feature .doc{color:#fff;background:rgb(255 255 255 / .14);box-shadow:inset 0 1px 0 rgb(255 255 255 / .4),inset 0 0 0 1px rgb(255 255 255 / .16)}
-.menu-card.feature .btn.primary{color:var(--green-deep);background:linear-gradient(180deg,#ffffff,#eaf3de);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgb(8 80 44 / .14),0 12px 26px -12px rgb(0 0 0 / .55)}
+.menu-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:var(--gap)}
+.menu-feature{display:flex;flex-direction:column;gap:12px;min-height:400px;padding:clamp(24px,3vw,36px)}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:auto;padding-bottom:28px}
+.label{font-size:.88rem;font-weight:650;color:#cfe8a4}
+.doc{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#fff;background:rgb(255 255 255 / .14);box-shadow:inset 0 1px 0 rgb(255 255 255 / .4),inset 0 0 0 1px rgb(255 255 255 / .16)}
+.doc .ico{width:21px;height:21px}
+.menu-feature h3{font-size:clamp(2.6rem,4.6vw,3.9rem);line-height:.98;letter-spacing:-.035em}
+.menu-feature p{max-width:34ch;font-size:1.02rem;color:rgb(238 246 228 / .85)}
+.menu-feature .note{font-size:.84rem;color:#f0dc9b}
+.menu-feature .btn{align-self:flex-start;margin-top:14px;min-height:52px;padding:13px 22px;color:var(--green-deep);background:linear-gradient(180deg,#fff,#eaf3de);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 rgb(8 80 44 / .14),0 14px 28px -12px rgb(0 0 0 / .55)}
+.menu-feature .btn .pdf{background:rgb(8 114 63 / .1);color:var(--green)}
+.menu-side{display:grid;grid-auto-rows:1fr;gap:var(--gap)}
+.menu-card{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"icon text" "icon foot";align-content:center;gap:4px 18px;padding:clamp(20px,2.4vw,30px);border-radius:var(--r-lg)}
+.menu-card .row-icon{grid-area:icon;align-self:start;width:52px;height:52px;border-radius:16px}
+.row-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:14px;color:var(--green);background:rgb(255 255 255 / .62);box-shadow:var(--chip)}
+.row-icon .ico{width:22px;height:22px}
+.mc-text{grid-area:text;display:grid;gap:6px}
+.mc-text b{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.3vw,2.1rem);line-height:1.06;letter-spacing:-.025em}
+.mc-text small{max-width:40ch;font-size:.95rem;line-height:1.45;color:var(--muted)}
+.mc-foot{grid-area:foot;display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.92rem;font-weight:650;color:var(--green)}
+.mc-foot .chev{width:18px;height:18px;transition:transform .35s var(--spring)}
+.menu-card:hover .chev{transform:translateX(4px)}
+.lbl-short{display:none}
 
-.seasonal{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;padding:12px 12px 12px 26px;border-radius:999px}
-.seasonal>strong{margin-right:auto;font-weight:650;font-size:.95rem}
-.seasonal a{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;font-size:.88rem;font-weight:600;background:rgb(255 255 255 / .45);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .55);transition:background-color .25s,color .25s}
-.seasonal a:hover{color:var(--green);background:rgb(255 255 255 / .8)}
+/* ---------- Intro (Bei uns zu Hause) ---------- */
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 40px;align-items:center;padding:clamp(22px,3vw,34px);border-radius:var(--r-lg)}
+.intro h2{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:12px}
+.intro-text p:not(.eyebrow){max-width:58ch;color:var(--muted)}
+.quick{display:grid;gap:6px}
+.quick a,.quick li>div{display:flex;align-items:center;gap:14px;min-height:60px;padding:8px 12px;border-radius:18px;transition:background-color .25s}
+.quick a:hover{background:rgb(255 255 255 / .5)}
+.q-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;color:var(--green);background:rgb(255 255 255 / .62);box-shadow:var(--chip)}
+.q-icon .ico{width:20px;height:20px}
+.quick b{display:block;font-size:.97rem;line-height:1.3}
+.quick small{display:block;font-size:.84rem;color:var(--muted);line-height:1.35}
 
 /* ---------- Event ---------- */
-.event-card{display:grid;grid-template-columns:minmax(220px,340px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(20px,3.5vw,36px)}
-.event-poster{display:block;width:100%;max-width:340px;margin:auto;line-height:0;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px rgb(255 255 255 / .7),0 22px 44px -18px rgb(16 41 30 / .5);transition:transform .6s var(--spring)}
-.event-poster:hover{transform:translateY(-3px) rotate(-.5deg)}
-.event-poster img{width:100%;height:auto;object-fit:contain}
-.event-copy{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.event-copy .eyebrow{margin:0}
-.event-copy h3{font-family:var(--serif);font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:400;line-height:1.04;letter-spacing:-.03em}
-.event-copy p{color:var(--muted)}
-.event-times{width:min(100%,460px);display:grid}
-.event-times>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:.95rem}
-.event-times>div:first-child{border-top:1px solid var(--line)}
-.event-times strong{font-variant-numeric:tabular-nums;white-space:nowrap}
-.event-copy .actions{margin-top:6px}
+.event{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"poster head body";gap:20px 40px;align-items:center;padding:clamp(18px,2.6vw,28px);border-radius:var(--r-lg)}
+.event-poster{grid-area:poster;display:block;line-height:0;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px rgb(255 255 255 / .7),0 18px 36px -16px rgb(16 41 30 / .5);transition:transform .6s var(--spring)}
+.event-poster:hover{transform:translateY(-3px) rotate(-.6deg)}
+.event-head{grid-area:head}
+.event-head .eyebrow{margin-bottom:8px}
+.event-head h3{font-size:clamp(1.8rem,2.8vw,2.4rem);margin-bottom:6px}
+.event-body{grid-area:body;display:grid;gap:14px}
+.event .actions .btn{flex:1 1 auto}
+.event-times li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:.94rem}
+.event-times li:first-child{border-top:1px solid var(--line)}
+.event-times strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.fine{font-size:.8rem;line-height:1.5;color:var(--muted)}
 
-/* ---------- Quick facts ---------- */
-.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:clamp(40px,5vw,64px);padding:8px;border-radius:var(--r-lg)}
-.quick>a,.quick>div{position:relative;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:calc(var(--r-lg) - 8px);transition:background-color .25s}
-.quick>a:hover{background:rgb(255 255 255 / .5)}
-.quick>*+*::before{content:"";position:absolute;left:-3px;top:24%;bottom:24%;width:1px;background:var(--line)}
-.quick .icon{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--green);background:rgb(255 255 255 / .62);box-shadow:inset 0 1px 0 #fff,0 0 0 .5px rgb(16 41 30 / .06),0 6px 14px -8px rgb(16 41 30 / .3)}
-.quick .icon svg{width:21px;height:21px}
-.quick b{display:block;font-size:.95rem}
-.quick small{color:var(--muted);font-size:.82rem}
-.quick small a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgb(8 114 63 / .4)}
-.quick .closure-highlight{color:var(--red);font-weight:800}
-
-/* ---------- Gallery (bento) ---------- */
-#restaurant{container-type:inline-size}
-.gallery-heading.compact{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}
-.gallery-heading.compact p{margin:0;color:var(--muted);max-width:44ch}
-.gallery{--cols:4;--gap:14px;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:auto;grid-auto-rows:clamp(110px,14vw,190px);gap:var(--gap)}
-@supports (width:1cqi){.gallery{grid-auto-rows:calc((100cqi - (var(--cols) - 1) * var(--gap)) / var(--cols) * 2 / 3)}}
-.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:22px;background:#1f4532;box-shadow:0 0 0 1px rgb(255 255 255 / .55),0 12px 28px -16px rgb(16 41 30 / .5)}
-.gallery .photo-open{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden;border-radius:inherit}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
-.gallery .g-pano{grid-column:1/-1}
-.gallery .g-pano img{height:auto;aspect-ratio:2/1;object-fit:contain}
-.gallery .g-feature{grid-column:span 2;grid-row:span 2}
-.gallery .g-tall{grid-row:span 2}
-@media (min-width:901px){
-  .gallery .g-feature{grid-column:1/3;grid-row:2/4}
-  .gallery .g-tall:nth-last-child(2){grid-column:3;grid-row:2/4}
-  .gallery .g-tall:last-child{grid-column:4;grid-row:4/6}
-}
-.gallery button:focus-visible{outline-offset:-4px}
-.cap{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:7px 13px;border-radius:999px;font-size:.8rem;font-weight:600;line-height:1.3;color:#fff;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:rgb(12 30 22 / .28);-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .38),inset 0 0 0 1px rgb(255 255 255 / .16);opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .45s var(--spring);pointer-events:none}
-@media (hover:hover){
-  .photo-open:hover img{transform:scale(1.045)}
+/* ---------- Gallery (justified rows, natural proportions) ---------- */
+.gallery{--gap:12px;display:flex;flex-wrap:wrap;gap:var(--gap)}
+.gallery>figure{flex:var(--ar) 1 calc(var(--ar) * 210px)}
+.gallery::after{content:"";flex:999 1 0}
+.gallery.is-justified{display:grid;gap:var(--gap)}
+.gallery.is-justified::after{display:none}
+.g-row{display:flex;gap:var(--gap)}
+.g-row>figure{flex:var(--ar) 1 0;min-width:0}
+.gallery figure{position:relative;margin:0;border-radius:20px;overflow:hidden;background:#2b4a36;box-shadow:0 0 0 .5px rgb(16 41 30 / .12),0 14px 30px -18px rgb(16 41 30 / .55)}
+.photo-open{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:inherit}
+.gallery img,.about-photo img{width:100%;height:auto;aspect-ratio:auto var(--ar,1.5);object-fit:cover;transition:transform .9s var(--ease)}
+.gallery figure::after,.about-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .28),inset 0 1px 0 rgb(255 255 255 / .45)}
+.photo-open:focus-visible{outline-offset:-4px}
+.cap{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:7px 13px;border-radius:999px;font-size:.8rem;font-weight:600;line-height:1.3;color:#fff;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:rgb(12 30 22 / .3);box-shadow:inset 0 1px 0 rgb(255 255 255 / .38),inset 0 0 0 1px rgb(255 255 255 / .16);opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .45s var(--spring);pointer-events:none}
+@media (hover:hover) and (pointer:fine){
+  .cap{-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%)}
+  .photo-open:hover img{transform:scale(1.035)}
   .photo-open:hover .cap,.photo-open:focus-visible .cap{opacity:1;transform:none}
 }
-.subtle-link{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgb(8 114 63 / .4)}
+.subtle-link{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgb(8 114 63 / .4)}
 .subtle-link:hover{color:var(--green)}
 
-/* lightbox */
-#photo-dialog{width:min(1180px,96vw);max-width:96vw;max-height:94vh;border:0;padding:0;background:transparent;color:#fff;overflow:visible}
-#photo-dialog[open]{animation:pop .45s var(--spring)}
-#photo-dialog::backdrop{background:rgb(6 18 12 / .74);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
-.lightbox-shell{padding:6px}
-.lightbox-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.lightbox-top span{font-size:.85rem;font-variant-numeric:tabular-nums;color:rgb(255 255 255 / .85);padding:6px 13px;border-radius:999px;background:rgb(255 255 255 / .1);box-shadow:inset 0 1px 0 rgb(255 255 255 / .22),inset 0 0 0 1px rgb(255 255 255 / .1)}
-.lightbox-top button,.lightbox-body button{flex:none;width:46px;height:46px;border:0;border-radius:50%;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:rgb(255 255 255 / .14);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .42),inset 0 0 0 1px rgb(255 255 255 / .16),0 10px 24px -10px rgb(0 0 0 / .6);transition:transform .35s var(--spring),background-color .2s}
-.lightbox-top button:hover,.lightbox-body button:hover{background:rgb(255 255 255 / .24)}
-.lightbox-top button:active,.lightbox-body button:active{transform:scale(.92)}
-.lightbox-body{display:flex;align-items:center;gap:12px}
-.lightbox-body img{width:0;flex:1;height:min(76vh,720px);object-fit:contain;filter:drop-shadow(0 24px 40px rgb(0 0 0 / .45))}
-@keyframes pop{from{transform:scale(.96) translateY(8px)}to{transform:none}}
-
-/* ---------- Events / about ---------- */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.about-copy{display:flex;flex-direction:column;justify-content:center;gap:20px;padding:clamp(28px,4.5vw,56px)}
-.about-copy .eyebrow{margin-bottom:-6px}
-.about-copy p{color:var(--muted);max-width:52ch}
+/* ---------- Anlässe ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:var(--gap);align-items:center}
+.about{display:flex;flex-direction:column;justify-content:center;gap:18px;align-self:stretch;padding:clamp(26px,4vw,52px)}
+.about .eyebrow{margin-bottom:-6px}
+.about>p{max-width:52ch;color:var(--muted)}
 .capacities{display:flex;flex-wrap:wrap;gap:8px}
-.capacities div{flex:1 1 72px;padding:12px;border-radius:16px;font-size:.84rem;color:var(--muted);background:rgb(255 255 255 / .44);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .55)}
-.capacities strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.95rem;line-height:1.05;letter-spacing:-.02em;color:var(--green);font-variant-numeric:lining-nums}
-.about-photo{position:relative;min-height:460px;overflow:hidden;border-radius:var(--r-xl);background:#456544;box-shadow:var(--shadow-glass)}
-.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.about-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .28),inset 0 1px 0 rgb(255 255 255 / .5)}
+.capacities>div{flex:1 1 78px;display:flex;flex-direction:column-reverse;padding:12px;border-radius:16px;background:rgb(255 255 255 / .46);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .55)}
+.capacities dt{font-size:.82rem;line-height:1.3;color:var(--muted)}
+.capacities dd{font-family:var(--serif);font-size:1.95rem;line-height:1.05;letter-spacing:-.02em;color:var(--green)}
+.about-photo{position:relative;border-radius:var(--r-xl);overflow:hidden;background:#2b4a36;box-shadow:var(--shadow)}
+.about-photo img{--ar:.75}
 
 /* ---------- Reservation ---------- */
-#reservation .reservation{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(24px,4vw,56px);align-items:start;padding:clamp(22px,3.6vw,44px)}
-.reserve-copy{display:flex;flex-direction:column;gap:18px;align-self:center}
+.reservation{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(22px,4vw,56px);align-items:start;padding:clamp(20px,3.4vw,44px)}
+.reserve-copy{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(var(--nav-h) + 40px)}
 .reserve-copy .eyebrow{margin-bottom:-4px}
-.reserve-copy p{color:var(--muted)}
-.notice{padding:14px 16px;border-radius:16px;font-size:.9rem;background:rgb(255 255 255 / .48);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6)}
-.notice a{color:var(--green);white-space:nowrap}
-#booking{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;align-items:start;min-width:0;padding:clamp(16px,2.6vw,28px);border-radius:24px;background:rgb(255 255 255 / .46);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .7),0 14px 34px -22px rgb(16 41 30 / .4)}
-.field{display:flex;flex-direction:column;gap:7px;min-width:0;font-size:.84rem;font-weight:650;color:var(--ink)}
+.reserve-copy>p{color:var(--muted)}
+.notice{display:grid;gap:12px;justify-items:start;padding:16px;border-radius:18px;font-size:.92rem;background:rgb(255 255 255 / .48);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6)}
+.notice .btn{min-height:46px;padding:10px 18px}
+#booking{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px;align-items:start;min-width:0;padding:clamp(16px,2.4vw,26px);border-radius:24px;background:rgb(255 255 255 / .48);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .7),0 14px 34px -22px rgb(16 41 30 / .4)}
+#booking fieldset{min-width:0;margin:0;padding:0;border:0}
+#booking legend,.field{font-size:.86rem;font-weight:650;color:var(--ink)}
+#booking legend{padding:0;margin-bottom:8px}
+.field{display:flex;flex-direction:column;gap:7px;min-width:0}
 .full{grid-column:1/-1}
-#booking input:not([type=radio]),#booking textarea{display:block;width:100%;max-width:100%;min-width:0;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid rgb(16 41 30 / .10);background:rgb(255 255 255 / .86);color:var(--ink);font-size:16px;font-weight:400;box-shadow:inset 0 1px 2px rgb(16 41 30 / .06),0 1px 0 rgb(255 255 255 / .9);transition:border-color .2s,box-shadow .2s,background-color .2s}
-#booking input:not([type=radio]):hover,#booking textarea:hover{border-color:rgb(16 41 30 / .2)}
-#booking input:not([type=radio]):focus,#booking textarea:focus{outline:2px solid transparent;border-color:#3f8a55;background:#fff;box-shadow:0 0 0 4px rgb(131 182 52 / .28),inset 0 1px 2px rgb(16 41 30 / .05)}
+#booking input:not([type=radio]),#booking textarea{display:block;width:100%;min-width:0;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid rgb(16 41 30 / .1);background:rgb(255 255 255 / .88);font-size:16px;font-weight:400;box-shadow:inset 0 1px 2px rgb(16 41 30 / .06),0 1px 0 rgb(255 255 255 / .9);transition:border-color .2s,box-shadow .2s,background-color .2s}
+#booking input:not([type=radio]):focus,#booking textarea:focus{outline:2px solid transparent;border-color:#3f8a55;background:#fff;box-shadow:0 0 0 4px rgb(131 182 52 / .28)}
 #booking ::placeholder{color:rgb(16 41 30 / .42)}
-#booking textarea{resize:vertical;min-height:96px}
-#booking input[type=date]{appearance:none;-webkit-appearance:none;text-align:left}
+#booking textarea{resize:vertical;min-height:88px}
+#booking input[type=date]{-webkit-appearance:none;appearance:none;text-align:left}
 #booking input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.4em}
-.time-picker{border:0;padding:0;margin:0;min-width:0}
-#booking .time-picker legend{padding:0;margin-bottom:7px;font-weight:650;font-size:.84rem}
-#booking .time-panel{display:grid;gap:14px;padding:14px;border-radius:18px;background:rgb(255 255 255 / .40);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6),inset 0 -12px 22px -16px rgb(8 114 63 / .14)}
+.date-strip{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:none;margin:-4px -4px 10px;padding:4px 4px 6px}
+.date-strip::-webkit-scrollbar{display:none}
+.day{flex:none;display:grid;justify-items:center;align-content:center;gap:2px;width:66px;min-height:78px;padding:6px 2px;border:0;border-radius:16px;scroll-snap-align:start;cursor:pointer;background:rgb(255 255 255 / .74);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(16 41 30 / .07),0 1px 2px rgb(16 41 30 / .05);transition:transform .35s var(--spring),background-color .2s,color .2s}
+.day small{font-size:.72rem;font-weight:650;color:var(--muted);line-height:1.2}
+.day b{font-size:1.3rem;font-weight:650;line-height:1.15;font-variant-numeric:tabular-nums}
+@media (hover:hover){.day:not(:disabled):hover{background:#fff;transform:translateY(-1px)}}
+.day[aria-pressed=true]{color:#fff;background:linear-gradient(180deg,#22a05c,#066334);box-shadow:inset 0 1px 0 rgb(255 255 255 / .4),0 8px 16px -8px rgb(8 114 63 / .7)}
+.day[aria-pressed=true] small{color:rgb(255 255 255 / .85)}
+.day:disabled{cursor:not-allowed;background:rgb(255 255 255 / .32);box-shadow:inset 0 0 0 1px rgb(16 41 30 / .06);color:rgb(16 41 30 / .4)}
+.day:disabled small{color:var(--red);opacity:.85}
+.date-other{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px;font-size:.84rem;font-weight:600;color:var(--muted)}
+#booking .time-panel{display:grid;gap:14px;padding:14px;border-radius:18px;background:rgb(255 255 255 / .42);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6)}
 #booking .time-panel:empty{display:none}
-#booking .time-group{display:grid;gap:8px}
-#booking .time-title{font-size:.78rem;font-weight:650;color:var(--muted);letter-spacing:.01em}
-#booking .time-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-#booking .time-choice{position:relative;display:block;min-width:0;cursor:pointer}
-#booking .time-choice input{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0;min-height:0;pointer-events:none}
-#booking .time-choice span{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:12px;font-size:.88rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;background:rgb(255 255 255 / .72);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(16 41 30 / .07),0 1px 2px rgb(16 41 30 / .05);transition:transform .35s var(--spring),background-color .2s,color .2s,box-shadow .2s}
-#booking .time-choice:hover span{background:#fff;transform:translateY(-1px);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(63 138 85 / .45),0 4px 10px -6px rgb(16 41 30 / .3)}
-#booking .time-choice input:checked+span{color:#fff;background:linear-gradient(180deg,#22a05c,#066334);box-shadow:inset 0 1px 0 rgb(255 255 255 / .42),inset 0 -1px 0 rgb(0 0 0 / .16),0 8px 16px -8px rgb(8 114 63 / .7);transform:scale(1.04)}
-#booking .time-choice input:focus-visible+span{outline:2px solid var(--green);outline-offset:2px}
-#booking #date-info{margin-top:8px;font-size:.8rem;line-height:1.45;color:var(--muted)}
-#booking #date-info[data-error=true]{color:var(--red);font-weight:650}
-#booking .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-#booking .actions .btn{min-height:50px;padding:12px 10px;font-size:.9rem}
-.fine{font-size:.78rem;line-height:1.5;color:var(--muted)}
-#booking .status:empty{display:none}
+.time-group{display:grid;gap:8px}
+.time-title{font-size:.78rem;font-weight:650;color:var(--muted)}
+.time-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px}
+.time-choice{position:relative;display:block;min-width:0;cursor:pointer}
+#booking .time-choice input{position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0;pointer-events:none}
+.time-choice span{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;background:rgb(255 255 255 / .74);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(16 41 30 / .07),0 1px 2px rgb(16 41 30 / .05);transition:transform .35s var(--spring),background-color .2s,color .2s,box-shadow .2s}
+@media (hover:hover){.time-choice:hover span{background:#fff;transform:translateY(-1px);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(63 138 85 / .45)}}
+.time-choice input:checked+span{color:#fff;background:linear-gradient(180deg,#22a05c,#066334);box-shadow:inset 0 1px 0 rgb(255 255 255 / .42),inset 0 -1px 0 rgb(0 0 0 / .16),0 8px 16px -8px rgb(8 114 63 / .7);transform:scale(1.04)}
+.time-choice input:focus-visible+span{outline:3px solid #6f9e3c;outline-offset:2px}
+#date-info{margin-top:8px;font-size:.84rem;line-height:1.45;color:var(--muted)}
+#date-info[data-error=true]{color:var(--red);font-weight:650}
+.guests{flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;border-radius:18px;background:rgb(255 255 255 / .42);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6)}
+.stepper{display:inline-flex;align-items:center;gap:4px;padding:4px;border-radius:999px;background:rgb(255 255 255 / .9);box-shadow:inset 0 0 0 1px rgb(16 41 30 / .08)}
+.stepper button{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;font-size:1.35rem;line-height:1;cursor:pointer;background:rgb(8 114 63 / .08);color:var(--green-deep);transition:transform .3s var(--spring),background-color .2s}
+.stepper button:active{transform:scale(.9)}
+.stepper button:disabled{opacity:.35;cursor:default}
+#booking .stepper input{width:58px;min-height:44px;padding:0;border:0;background:transparent;box-shadow:none;text-align:center;font-size:1.15rem;font-weight:650;font-variant-numeric:tabular-nums;-moz-appearance:textfield;appearance:textfield}
+#booking .stepper input::-webkit-inner-spin-button,#booking .stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.summary{padding:12px 16px;border-radius:14px;font-size:.92rem;font-weight:600;color:var(--green-deep);background:rgb(131 182 52 / .16);box-shadow:inset 0 0 0 1px rgb(8 114 63 / .12)}
+.send{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.send .btn{min-height:52px;padding:12px 10px;font-size:.92rem}
+.status-msg:empty{display:none}
+.status-msg{color:var(--green-deep);font-weight:650;font-size:.86rem}
 
 /* ---------- Contact ---------- */
-.contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--gap)}
 .contact-grid>.glass{padding:clamp(22px,3vw,34px);border-radius:var(--r-lg)}
-.contact-grid h3{font-family:var(--serif);font-weight:400;font-size:1.75rem;letter-spacing:-.025em;line-height:1.1}
-.hours{margin-top:14px}
-.hours>div{display:flex;justify-content:space-between;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line);font-size:.93rem}
+.card-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:12px}
+.hours>div{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 10px;border-bottom:1px solid var(--line);font-size:.94rem}
 .hours>div:last-child{border-bottom:0}
-.hours>div>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.hours>.closed{color:var(--red);background:rgb(185 36 50 / .07);border:1px solid rgb(185 36 50 / .16);border-radius:12px;padding:10px 12px;margin:6px 0;font-weight:700}
-.hours>.closed strong{color:var(--red);font-weight:800}
-.hours>.sunday-hours{align-items:flex-start}
-.hours .sunday-time{display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
-.hours .kitchen-closed{color:var(--red);font-size:.8rem;font-weight:750;line-height:1.4;text-align:right;padding:5px 8px;border-radius:9px;background:rgb(185 36 50 / .07);border:1px solid rgb(185 36 50 / .16)}
-.contact-info{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.contact-info p{color:var(--muted)}
-.contact-info a:not(.btn){font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgb(8 114 63 / .35);transition:color .2s}
-.contact-info a:not(.btn):hover{color:var(--green)}
-.contact-info .btn{margin-top:8px}
+.hours dd{text-align:right;font-variant-numeric:tabular-nums}
+.hours>.is-today{border-radius:12px;border-bottom-color:transparent;background:rgb(255 255 255 / .55);box-shadow:inset 0 0 0 1px rgb(8 114 63 / .18);font-weight:650}
+.hours>.is-today dt::after{content:"Heute";margin-left:8px;padding:1px 7px;border-radius:6px;font-size:.7rem;font-weight:700;color:#fff;background:var(--green);vertical-align:2px}
+.hours>.closed{margin:4px 0;border:1px solid rgb(185 36 50 / .18);border-radius:12px;background:rgb(185 36 50 / .07);color:var(--red);font-weight:700}
+.hours>.closed strong{font-weight:800}
+.hours>.closed.is-today{box-shadow:inset 0 0 0 1px rgb(185 36 50 / .35)}
+.hours>.closed.is-today dt::after{background:var(--red)}
+.sunday dd{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.kitchen-closed{padding:5px 8px;border-radius:9px;font-size:.8rem;font-weight:750;line-height:1.4;text-align:right;color:var(--red);background:rgb(185 36 50 / .07);border:1px solid rgb(185 36 50 / .18)}
+.contact-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.contact-card address{font-style:normal;color:var(--muted)}
+.contact-list{display:grid;gap:4px;width:100%}
+.contact-list a{display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 10px;margin-inline:-10px;border-radius:14px;transition:background-color .25s}
+.contact-list a:hover{background:rgb(255 255 255 / .5)}
+.contact-list .ico{width:20px;height:20px;color:var(--green)}
+.contact-list b{display:block;font-weight:650;overflow-wrap:anywhere}
+.contact-list small{display:block;font-size:.82rem;color:var(--muted)}
 
-/* ---------- Footer & mobile bar ---------- */
-.foot{margin-top:72px;padding:28px 0 36px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
-.foot a{margin-right:14px}
-.foot a:hover{color:var(--green);text-decoration:underline}
-.logo-lg{width:140px}
+/* ---------- Footer, bottom bar, toast ---------- */
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;margin-top:72px;padding:28px 0 36px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.foot-links a:hover{color:var(--green);text-decoration:underline}
+.logo-lg{width:132px}
 .mobile-actions{display:none}
+.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));z-index:60;width:min(440px,calc(100% - 32px));padding:14px 18px;border-radius:18px;font-size:.92rem;font-weight:600;transform:translateX(-50%);background:rgb(250 252 246 / .94);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1px 0 #fff,var(--shadow);animation:toast-in .45s var(--spring)}
+@keyframes toast-in{from{transform:translate(-50%,24px)}}
 
-/* ---------- Refraction (Chromium, added by script) ---------- */
-.lg-refract [data-lens]::before{-webkit-backdrop-filter:none;backdrop-filter:var(--lens,blur(26px) saturate(190%))}
+/* ---------- Lightbox ---------- */
+#photo-dialog{width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#fff;overflow:hidden}
+#photo-dialog::backdrop{background:rgb(6 18 12 / .82);-webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%)}
+#photo-dialog[open]{animation:pop .4s var(--ease)}
+#photo-dialog.closing{animation:fade-out .2s ease forwards}
+.lb{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%;padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.lb-top{display:flex;align-items:center;justify-content:space-between}
+.lb-count{padding:6px 13px;border-radius:999px;font-size:.86rem;font-variant-numeric:tabular-nums;background:rgb(255 255 255 / .1);box-shadow:inset 0 1px 0 rgb(255 255 255 / .22),inset 0 0 0 1px rgb(255 255 255 / .1)}
+.lb-stage{display:flex;align-items:center;gap:12px;min-height:0}
+.lb-figure{flex:1;display:grid;grid-template-rows:minmax(0,1fr) auto;align-items:center;justify-items:center;gap:12px;height:100%;min-width:0;padding-block:12px;touch-action:pinch-zoom;user-select:none;-webkit-user-select:none}
+.lb-img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:12px;filter:drop-shadow(0 24px 40px rgb(0 0 0 / .45));will-change:transform;-webkit-user-drag:none}
+.lb-cap{font-size:.92rem;color:rgb(255 255 255 / .8);text-align:center}
+.lb-btn{flex:none;display:grid;place-items:center;width:48px;height:48px;border:0;border-radius:50%;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:rgb(255 255 255 / .14);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .42),inset 0 0 0 1px rgb(255 255 255 / .16),0 10px 24px -10px rgb(0 0 0 / .6);transition:transform .35s var(--spring),background-color .2s}
+@media (hover:hover){.lb-btn:hover{background:rgb(255 255 255 / .24)}}
+.lb-btn:active{transform:scale(.92)}
+html.lb-open{overflow:hidden}
+@keyframes pop{from{transform:scale(.97)}to{transform:none}}
+@keyframes fade-out{to{opacity:0}}
+
+/* ---------- Refraction (Chromium, enabled by script) ---------- */
+.lg-refract .nav::before,.lg-refract .mobile-actions::before{-webkit-backdrop-filter:none;backdrop-filter:var(--lens,blur(22px) saturate(165%))}
+.lg-refract .expand::before{backdrop-filter:var(--lens,blur(10px) saturate(170%))}
 .lg-refract .nav::before{background:linear-gradient(168deg,rgb(255 255 255 / .58),rgb(255 255 255 / .34) 50%,rgb(255 255 255 / .44))}
 
 /* ---------- Fallbacks & preferences ---------- */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .glass::before{background:rgb(247 249 242 / .94)}
   .glass.tint-green::before{background:#0a6a3b}
-  .secondary,.navlinks{background:rgb(255 255 255 / .9)}
+  .secondary,.navlinks{background:rgb(255 255 255 / .92)}
 }
 @media (prefers-reduced-transparency:reduce){
-  .glass::before{background:rgb(247 249 242 / .96)}
+  .glass::before{background:rgb(247 249 242 / .97)}
   .glass.tint-green::before{background:#0a6a3b}
   .canopy-leaves{display:none}
 }
+@media (prefers-contrast:more){:root{--muted:#2f4639}}
 
-/* ---------- Tablet ---------- */
+/* ---------- ≤1100 ---------- */
+@media (max-width:1100px){
+  .hero h1{white-space:normal}
+  .hero-head{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .event{grid-template-columns:170px minmax(0,1fr);grid-template-areas:"poster head" "poster body"}
+}
+/* ---------- ≤900 ---------- */
 @media (max-width:900px){
-  .navlinks a{padding:9px 11px}
-  .nav{padding-left:22px;gap:12px}
-  .nav>.btn.primary{min-height:50px;padding:11px 18px}
-  .hero{grid-template-columns:1fr 1fr}
-  .hero-copy{padding:30px}
-  .intro-strip{grid-template-columns:1fr;gap:14px;padding:22px}
-  .intro-side{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-  .intro-mini{text-align:left}
-  .menu-grid{grid-template-columns:1fr 1fr}
-  .menu-card:last-child{grid-column:1/-1;min-height:210px}
-  #reservation .reservation{grid-template-columns:1fr}
-  .reserve-copy{gap:12px}
-  .gallery-heading.compact{display:grid}
-  .gallery{--cols:2}
-  .quick>a,.quick>div{padding:12px}
-  #booking .time-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .navlinks>a{padding:9px 11px}
+  .nav{padding-left:20px;gap:8px}
+  .nav-cta{min-height:50px;padding:11px 18px}
+  .menu-grid,.intro,.split,.reservation,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-head{grid-template-columns:minmax(0,1fr);gap:14px}
+  .hero-side{justify-self:stretch;width:auto}
+  .hero h1{font-size:clamp(3rem,9.4vw,4.8rem)}
+  .menu-feature{min-height:0}
+  .reserve-copy{position:static}
+  .about-photo{max-width:560px;justify-self:center;width:100%}
 }
-
 /* ---------- Phone ---------- */
-@media (max-width:650px){
-  :root{--r-xl:28px;--r-lg:24px}
-  html{scroll-padding-top:86px}
-  .wrap{width:calc(100% - 24px)}
-  .nav-shell{top:8px;margin-top:8px}
-  .nav{min-height:62px;gap:8px;padding:5px 7px 5px 18px}
-  .logo{width:92px}
-  .nav>.btn.primary{min-height:44px;margin-left:auto;padding:10px 15px;font-size:.82rem}
+@media (max-width:700px){
+  :root{--r-xl:26px;--r-lg:22px;--nav-h:58px;--gap:12px}
+  .wrap{width:calc(100% - 24px - env(safe-area-inset-left) - env(safe-area-inset-right))}
+  .nav-shell{top:max(8px,env(safe-area-inset-top));margin-top:8px}
+  .nav{padding:4px 5px 4px 16px;gap:8px}
+  .logo{width:84px}
+  .navlinks{position:absolute;top:calc(100% + 8px);left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;margin:0;padding:8px;border-radius:24px;font-size:1.04rem;background:linear-gradient(180deg,rgb(252 253 249 / .98),rgb(245 249 239 / .97));-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .7),var(--shadow);transform-origin:top right}
+  .navlinks.open{display:flex;animation:sheet-in .42s var(--spring)}
+  .navlinks>a{padding:14px 16px}
+  .nav-pill{display:none}
+  .sheet-extra{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 4px 4px;margin-top:6px;border-top:1px solid var(--line)}
+  .sheet-extra .btn{min-height:48px;padding:10px;font-size:.88rem}
+  .nav-cta{display:none}
+  .status-mini{display:inline-flex;margin-left:auto;padding:7px 12px;border-radius:999px;font-size:.8rem;background:rgb(255 255 255 / .55);box-shadow:var(--chip);white-space:nowrap}
   .hamburger{display:block}
-  .navlinks{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:8px;border-radius:26px;background:linear-gradient(180deg,rgb(252 253 249 / .98),rgb(245 249 239 / .97));-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .7),var(--shadow-glass);transform-origin:top right}
-  .navlinks.open{display:flex;animation:menu-in .4s var(--spring)}
-  .navlinks a{padding:13px 16px;font-size:1.02rem}
-  .hero{display:flex;flex-direction:column;gap:12px;margin-top:12px}
-  .hero-copy{padding:30px 22px 24px}
-  .hero-copy h1{font-size:3.15rem}
-  .hero-copy p{margin:16px 0 22px}
-  .hero-copy .actions{gap:8px}
-  .hero-copy .actions .primary{flex:1 1 100%}
-  .hero-copy .actions .secondary{flex:1 1 0;padding:10px 8px;font-size:.84rem}
-  .hero-image{padding:8px;gap:8px}
-  .hero-image>img{border-radius:20px}
-  .photo-label{padding:12px 16px;border-radius:20px}
-  .photo-label strong{font-size:1.2rem}
+  .hero{padding-top:20px}
+  .hero-head{grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:18px}
+  .hero h1{font-size:clamp(2.9rem,14vw,3.6rem)}
+  .lead{font-size:1rem}
+  .hero-meta{margin:12px 0 16px}
+  .hero-side{justify-self:stretch;width:auto}
+  .hero-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .hero-actions .btn{flex-direction:column;gap:6px;min-height:74px;padding:12px 4px;border-radius:20px;font-size:.84rem}
+  .hero-actions .btn .ico{width:22px;height:22px}
+  .lbl-long{display:none}.lbl-short{display:inline}
+  .expand{right:10px;bottom:10px;width:40px;height:40px}
+  .hero-glow{filter:blur(28px) saturate(1.4);opacity:.5}
   section{padding-top:56px}
-  #menue{padding-top:30px}
-  .intro-wrap{margin-top:12px}
-  .section-head{flex-direction:column;align-items:start;gap:12px;margin-bottom:18px}
-  .menu-grid,.split,.contact-grid{grid-template-columns:1fr;gap:12px}
-  .menu-card,.menu-card:last-child{grid-column:auto;min-height:0;padding:22px 22px 20px}
-  .card-top{margin-bottom:14px}
-  .seasonal{border-radius:24px;padding:14px;gap:6px}
-  .seasonal>strong{flex:1 1 100%;padding:0 4px 4px}
-  .event-card{grid-template-columns:1fr;gap:22px;padding:18px}
-  .event-poster{max-width:300px}
-  .event-copy{gap:12px}
-  .event-times>div{font-size:.86rem}
-  .quick{grid-template-columns:1fr;gap:2px;margin-top:44px}
-  .quick>*+*::before{left:16px;right:16px;top:-1px;bottom:auto;width:auto;height:1px}
-  .gallery{--gap:10px}
-  .gallery figure{border-radius:16px}
-  .about-copy{padding:26px 22px}
-  .about-photo{min-height:280px}
-  #reservation .reservation{padding:20px 12px;gap:20px}
+  #menue{padding-top:32px}
+  #ueber-uns{padding-top:12px}
+  .section-head{margin-bottom:16px}
+  .menu-feature{padding:22px}
+  .card-top{padding-bottom:18px}
+  .menu-feature h3{font-size:2.6rem}
+  .menu-feature .btn{align-self:stretch}
+  .menu-card{padding:18px;gap:2px 14px}
+  .menu-card .row-icon{width:44px;height:44px;border-radius:14px}
+  .mc-text b{font-size:1.45rem}
+  .mc-text small{font-size:.88rem}
+  .mc-foot{margin-top:8px}
+  .intro{padding:22px 18px}
+  .quick{grid-template-columns:minmax(0,1fr)}
+  .event{grid-template-columns:104px minmax(0,1fr);grid-template-areas:"poster head" "body body";gap:16px;padding:16px}
+  .event-poster{border-radius:12px}
+  .event-head h3{font-size:1.65rem}
+  .event-times li{font-size:.88rem}
+  .gallery{--gap:8px}
+  .gallery figure{border-radius:14px}
+  .about{padding:26px 20px}
+  .reservation{padding:20px 12px;gap:22px}
   .reserve-copy{padding:0 6px}
-  #booking{padding:15px 12px;gap:15px 10px;border-radius:20px}
+  #booking{grid-template-columns:minmax(0,1fr);padding:16px 12px;gap:18px;border-radius:20px}
+  .date-other{grid-template-columns:minmax(0,1fr)}
   #booking .time-panel{padding:10px}
-  #booking .time-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  #booking .time-choice span{min-height:44px}
-  #booking .actions{grid-template-columns:1fr}
-  .contact-grid>.glass{padding:22px}
-  .hours>div{font-size:.86rem}
-  .foot{margin-top:48px;padding-bottom:112px}
-  .logo-lg{width:120px}
-  .mobile-actions{display:flex;position:fixed;left:12px;right:12px;bottom:max(10px,env(safe-area-inset-bottom));z-index:40;gap:6px;padding:6px;border-radius:999px}
-  .mobile-actions a{flex:1;min-height:46px;padding:12px 8px;font-size:.88rem}
+  .time-grid{grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}
+  .send{grid-template-columns:minmax(0,1fr)}
+  .contact-grid>.glass{padding:22px 18px}
+  .hours>div{padding:11px 8px;font-size:.88rem}
+  .foot{margin-top:48px;padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+  .logo-lg{width:112px}
+  .mobile-actions{display:flex;position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));z-index:40;gap:6px;padding:6px;border-radius:999px;transition:transform .5s var(--spring)}
+  .mobile-actions.is-hidden{transform:translateY(calc(100% + 24px + env(safe-area-inset-bottom)))}
+  .mobile-actions .btn{flex:1;min-height:48px;padding:12px 8px;font-size:.92rem}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+  .lb-stage{gap:0}
+  .lb-prev,.lb-next{display:none}
 }
-@media (max-width:350px){
-  #booking .time-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  #booking .field{grid-column:1/-1}
+@media (max-width:360px){
+  .status-mini .status-text{max-width:92px;overflow:hidden;text-overflow:ellipsis}
 }
-@keyframes menu-in{from{opacity:0;transform:scale(.94) translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes sheet-in{from{opacity:0;transform:scale(.94) translateY(-6px)}to{opacity:1;transform:none}}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .canopy-leaves{transform:none!important}
+  .js [data-reveal],.js [data-reveal]>*{opacity:1!important;transform:none!important}
+  .canopy-leaves,.hero-photo{transform:none!important}
 }
-</style></head><body>
-<svg id="lg-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden"><defs><symbol id="linden-leaf" viewBox="0 0 100 110"><path fill="currentColor" d="M50 2C57 14 74 22 85 34C96 46 98 64 90 78C83 90 70 97 60 92C56 90 53 87 52 84C50 88 46 93 40 96C28 101 13 94 7 80C0 64 4 46 16 34C27 23 43 14 50 2Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M52 84C53 92 55 100 58 108"/><path fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.1" stroke-linecap="round" d="M52 84C51 60 51 30 50 7M51.5 66C62 60 74 56 86 56M51 48C60 42 69 38 78 33M51.5 70C40 66 26 66 12 70M51 52C40 46 30 44 18 41M52 81C60 80 70 82 79 88M52 81C44 82 34 86 25 92"/></symbol></defs></svg>
-<div class="canopy" aria-hidden="true"><div class="canopy-leaves"><svg class="leaf l1" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l2" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l3" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l4" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l5" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l6" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l7" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l8" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg></div></div>
-<header class="wrap nav-shell"><nav aria-label="Hauptnavigation" class="nav glass" data-lens="22"><a aria-label="Linde Startseite" class="logo" href="#start"><svg aria-label="Linde Restaurant Pizzeria Lounge" role="img" viewBox="0 0 570 330" xmlns="http://www.w3.org/2000/svg"><g fill="#08723f"><path d="M5 199C117 3 442 -48 565 199 436 -7 135 -3 5 199Z"></path><path d="M45 154C159 17 409 9 521 153 390 40 179 38 45 154Z" fill="#83b634"></path><path d="M42 161l18-17 13 10c31-24 75-26 91 7l-27 19 7-20c-5-9-19-15-30-13l-9 99-27 13 10-103-13 9-12 11-21-15zm15 21c12 12 22 31 25 46l9 28c35 9 63 4 83-9l-27 33c-30 3-66-1-99-9v-9c13-1 15-10 10-25-6-20-15-37-26-47z"></path><path d="M182 154h27v10h-27zM181 180h30c-4 16-5 38-5 52 0 25 14 40 40 28-18 22-47 20-55-1-6-14-5-36-4-55 0-12-3-19-6-24z"></path><path d="M246 183l23-5v11c15-13 33-16 45-9 11 7 12 19 12 34v38c0 10 3 14 9 18l-24 9c-5-6-6-13-6-23v-43c0-14-5-23-15-23-9 0-15 5-19 10v74l-18 3v-70c0-12-2-19-7-24z"></path><path d="M337 130c4 25 33 35 64 44 38 11 54 31 50 57-4 29-25 47-53 49-34 2-56-20-57-47-1-21 12-40 35-48-14 17-21 31-18 45 4 24 19 38 40 38 20-1 36-17 37-36 2-26-17-39-48-49-34-11-66-20-66-42 0-9 5-17 16-25z"></path><path d="M529 190c-12-15-38-16-56-5-23 13-31 34-25 53 7 29 36 43 65 38 13-2 23-9 28-17-30 13-64 2-70-26 20-12 46-24 66-36l-8-7zm-58 30c1-18 18-33 32-30 4 1 7 4 10 8z" fill-rule="evenodd"></path></g><g fill="#83b634" stroke="#83b634" stroke-linecap="round"><path d="M236 4c-7 36 7 60 24 87 14 24 30 51 56 51l-3-24c-6-23-36-43-52-64-10-14-17-29-20-50z" stroke="none"></path><path d="M263 88q-5 25-24 29m20-12 19 15m-30-9-13 14" fill="none" stroke-width="4"></path><circle cx="224" cy="116" r="8" stroke="none"></circle><circle cx="237" cy="128" r="8" stroke="none"></circle><circle cx="252" cy="126" r="8" stroke="none"></circle><circle cx="248" cy="141" r="8" stroke="none"></circle><circle cx="235" cy="139" r="7" stroke="none"></circle></g><text fill="#08723f" font-family="Arial,sans-serif" font-size="24" font-weight="700" lengthAdjust="spacingAndGlyphs" letter-spacing=".2" text-anchor="middle" textLength="475" x="285" y="316">RESTAURANT-PIZZERIA-LOUNGE</text></svg></a><div class="navlinks" id="navlinks"><a href="#menue">Speisekarten</a><a href="#restaurant">Restaurant</a><a href="#anlaesse">Anlässe</a><a href="#kontakt">Kontakt</a></div><a class="btn primary" href="#reservation">Tisch reservieren</a><button aria-controls="navlinks" aria-expanded="false" aria-label="Navigation öffnen" class="hamburger" type="button"><span></span><span></span></button></nav></header>
-<main id="start"><div class="wrap hero"><div class="hero-copy glass"><div class="eyebrow">Restaurant · Pizzeria · Lounge</div><h1>Genuss.<br/><em>Mit Herz.</em></h1><p>Bürgerliche und mediterrane Küche in Subingen. Wir freuen uns auf Ihren Besuch.</p><div class="actions"><a class="btn primary" href="wochenmenu.pdf" rel="noopener" target="_blank">Wochenmenü ansehen</a><a class="btn secondary" href="#menue">Speise &amp; Getränke</a><a class="btn secondary" href="#reservation">Tisch reservieren</a></div></div><div class="hero-image"><div aria-hidden="true" class="hero-ambient"></div><div class="fallback">Linde · Subingen</div><img alt="Panorama des Restaurants Linde in Subingen" fetchpriority="high" height="768" src="restaurant-panorama.webp" width="1536"/><div class="photo-label"><small>Willkommen in der Linde</small><strong>Ein Platz zum Geniessen.</strong></div></div></div>
-<section class="wrap intro-wrap" id="ueber-uns"><div class="intro-strip glass"><div class="intro-head"><div class="eyebrow">Seit 2017 mit Herz geführt</div><h2>Bei uns zu Hause.</h2></div><div class="intro-copy"><p>Basri und Vlora Plakolli führen die Linde seit dem 1. Juni 2017. Ob zum Mittagessen, zum gemütlichen Abendessen oder zum Feiern – das Linde-Team heisst Sie herzlich willkommen.</p></div><div class="intro-side"><div class="intro-mini"><strong>Take-away</strong><span>Speisen auch zum Mitnehmen</span></div><a class="btn secondary" href="tel:+41326750112">032 675 01 12</a></div></div></section>
-<section class="wrap" id="menue"><div class="section-head"><div><div class="eyebrow">Unsere Küche</div><h2>Was darf es sein?</h2></div><p>Unsere Mittagsmenüs, Speisekarte und Menüvorschläge für Ihren Anlass.</p></div><div class="menu-grid"><article class="menu-card feature glass tint-green"><div class="card-top"><span class="index">Mittag</span><span aria-hidden="true" class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h4"/></svg></span></div><h3>Wochenmenü</h3><p>Pizza, Pasta und wechselnde Mittagsgerichte.</p><span class="note">Die Gültigkeitsdaten finden Sie direkt im PDF.</span><a class="btn primary" href="wochenmenu.pdf" rel="noopener" target="_blank">Wochenmenü öffnen<span aria-hidden="true" class="arr"></span></a></article><article class="menu-card glass"><div class="card-top"><span class="index">À la carte</span><span aria-hidden="true" class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h4"/></svg></span></div><h3>Speise &amp; Getränkekarte</h3><p>Pizza, Pasta, Fleischgerichte und Getränke. Die gesamte Karte des Restaurants.</p><a class="btn secondary" data-pdf="speisekarte.pdf" href="https://www.linde-subingen.ch/app/download/15441092923/Men%C3%BC-%2Bund%2BGetr%C3%A4nkekarte.pdf?t=1790506018" rel="noopener" target="_blank">Speise &amp; Getränkekarte öffnen<span aria-hidden="true" class="arr"></span></a></article><article class="menu-card glass"><div class="card-top"><span class="index">Feiern</span><span aria-hidden="true" class="doc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h4"/></svg></span></div><h3>Bankett &amp; Anlässe</h3><p>Menüvorschläge für Geburtstage, Familienfeste und geschäftliche Anlässe.</p><a class="btn secondary" href="bankettmenu.pdf" rel="noopener" target="_blank">Bankettmenüs öffnen<span aria-hidden="true" class="arr"></span></a></article></div><div class="seasonal glass"><strong>Saisonale Karten · Archiv</strong><a href="https://www.linde-subingen.ch/app/download/15560943523/Wild%2BKarte%2B2026.pdf?t=1790506018" rel="noopener" target="_blank">Wildkarte 2026<span aria-hidden="true" class="arr"></span></a><a href="https://www.linde-subingen.ch/app/download/15530763823/Sommerkarte%2B2026.pdf?t=1782675469" rel="noopener" target="_blank">Sommerkarte 2026<span aria-hidden="true" class="arr"></span></a><a href="#aktuelles">Aktuelles · Schützenlotto ↓</a></div></section><section class="wrap" id="aktuelles"><div class="section-head"><div><div class="eyebrow">Aktuelles in Subingen</div><h2>Schützenlotto 2027</h2></div></div><article class="event-card glass"><a aria-label="Originalplakat in voller Grösse öffnen" class="event-poster" href="schuetzenlotto-2027.jpg" rel="noopener" target="_blank"><img alt="Originalplakat: Grosses Schützenlotto in der Mehrzweckhalle Subingen, 8.–10. Januar 2027" height="2048" loading="lazy" src="schuetzenlotto-2027.jpg" width="1152"/></a><div class="event-copy"><div class="eyebrow">8.–10. Januar 2027</div><h3>Grosses Schützenlotto</h3><p>Mehrzweckhalle Subingen</p><div class="event-times"><div><span>Freitag, 8. Januar</span><strong>20:00 Uhr</strong></div><div><span>Samstag, 9. Januar</span><strong>20:00 Uhr</strong></div><div><span>Sonntag, 10. Januar</span><strong>14:00 Uhr</strong></div></div><p class="fine">Schützengesellschaft Subingen und Team Restaurant Linde</p><div class="actions"><a class="btn primary" href="schuetzenlotto-2027.jpg" rel="noopener" target="_blank">Plakat ansehen<span aria-hidden="true" class="arr"></span></a><a class="btn secondary" href="https://www.sgsubingen.ch" rel="noopener" target="_blank">Weitere Informationen<span aria-hidden="true" class="arr"></span></a></div></div></article></section><div class="wrap quick glass"><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><span aria-hidden="true" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span><div><b>Luzernstrasse 37</b><small>4553 Subingen · Route planen</small></div></a><a href="tel:+41326750112"><span aria-hidden="true" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.8h2.7l1.5 4-1.9 1.3a11.5 11.5 0 0 0 6.6 6.6l1.3-1.9 4 1.5v2.7a1.9 1.9 0 0 1-2.1 1.9A16.8 16.8 0 0 1 4.1 5.9 1.9 1.9 0 0 1 6 3.8Z"/></svg></span><div><b>032 675 01 12</b><small>Reservation &amp; Take-away</small></div></a><div><span aria-hidden="true" class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><b class="closure-highlight">Dienstag Ruhetag</b><small><a href="#kontakt">Alle Öffnungszeiten</a></small></div></div></div>
-<section class="wrap" id="restaurant"><div class="gallery-heading compact"><div><div class="eyebrow">Einblicke</div><h2>Unsere Linde.</h2></div><p>Ein paar Eindrücke aus dem Restaurant, dem Gastraum und dem Bankettbereich.</p></div><div class="gallery"><figure class="g-pano"><button aria-label="Restaurant – Panorama vergrössern" class="photo-open" data-photo="0" type="button"><img alt="Restaurant – Panorama" loading="lazy" src="restaurant-panorama.webp"/><span aria-hidden="true" class="cap">Restaurant – Panorama</span></button></figure><figure class="g-feature"><button aria-label="Blick in den Gastraum vergrössern" class="photo-open" data-photo="1" type="button"><img alt="Blick in den Gastraum" loading="lazy" src="restaurant-01.webp"/><span aria-hidden="true" class="cap">Blick in den Gastraum</span></button></figure><figure><button aria-label="Gedeckte Tische vergrössern" class="photo-open" data-photo="2" type="button"><img alt="Gedeckte Tische" loading="lazy" src="restaurant-02.webp"/><span aria-hidden="true" class="cap">Gedeckte Tische</span></button></figure><figure><button aria-label="Blick zum Restaurant vergrössern" class="photo-open" data-photo="3" type="button"><img alt="Blick zum Restaurant" loading="lazy" src="restaurant-03.webp"/><span aria-hidden="true" class="cap">Blick zum Restaurant</span></button></figure><figure><button aria-label="Kleiner Saal vergrössern" class="photo-open" data-photo="4" type="button"><img alt="Kleiner Saal" loading="lazy" src="restaurant-04.webp"/><span aria-hidden="true" class="cap">Kleiner Saal</span></button></figure><figure><button aria-label="Empfang und Gastraum vergrössern" class="photo-open" data-photo="5" type="button"><img alt="Empfang und Gastraum" loading="lazy" src="restaurant-05.webp"/><span aria-hidden="true" class="cap">Empfang und Gastraum</span></button></figure><figure><button aria-label="Restaurant von der Bar aus vergrössern" class="photo-open" data-photo="6" type="button"><img alt="Restaurant von der Bar aus" loading="lazy" src="restaurant-06.webp"/><span aria-hidden="true" class="cap">Restaurant von der Bar aus</span></button></figure><figure><button aria-label="Bar und Empfang vergrössern" class="photo-open" data-photo="7" type="button"><img alt="Bar und Empfang" loading="lazy" src="restaurant-07.webp"/><span aria-hidden="true" class="cap">Bar und Empfang</span></button></figure><figure><button aria-label="Kaminbereich vergrössern" class="photo-open" data-photo="8" type="button"><img alt="Kaminbereich" loading="lazy" src="restaurant-08.webp"/><span aria-hidden="true" class="cap">Kaminbereich</span></button></figure><figure><button aria-label="Willkommen in der Linde vergrössern" class="photo-open" data-photo="9" type="button"><img alt="Willkommen in der Linde" loading="lazy" src="willkommen.webp"/><span aria-hidden="true" class="cap">Willkommen in der Linde</span></button></figure><figure class="g-tall"><button aria-label="Festlich gedeckte Tafel vergrössern" class="photo-open" data-photo="10" type="button"><img alt="Festlich gedeckte Tafel" loading="lazy" src="bankett-01.webp"/><span aria-hidden="true" class="cap">Festlich gedeckte Tafel</span></button></figure><figure class="g-tall"><button aria-label="Tafel für besondere Anlässe vergrössern" class="photo-open" data-photo="11" type="button"><img alt="Tafel für besondere Anlässe" loading="lazy" src="bankett-02.webp"/><span aria-hidden="true" class="cap">Tafel für besondere Anlässe</span></button></figure></div><p style="margin-top:14px"><a class="subtle-link" href="https://www.linde-subingen.ch/fotos/" rel="noopener" target="_blank">Weitere Originalfotos ansehen<span aria-hidden="true" class="arr"></span></a></p></section><section class="wrap" id="anlaesse"><div class="split"><div class="about-copy glass"><div class="eyebrow">Besondere Momente</div><h2>Zusammen<br/>feiern.</h2><p>Für Apéros, Hochzeiten, Geburtstage oder Firmenanlässe stehen verschiedene Räumlichkeiten zur Verfügung. Gerne besprechen wir das passende Menü und Ihre Wünsche persönlich.</p><div class="capacities"><div><strong>70</strong>Restaurant</div><div><strong>30</strong>Kaminsaal</div><div><strong>16</strong>Kleiner Saal</div><div><strong>70</strong>Terrasse</div><div><strong>30</strong>Lounge</div></div><div class="actions"><a class="btn primary" data-event="" href="#reservation">Anlass anfragen</a></div></div><div class="about-photo"><img alt="Festlich gedeckte Banketttafel im Restaurant Linde" loading="lazy" src="bankett-02.webp"/></div></div></section>
-<section class="wrap" id="reservation"><div class="reservation glass"><div class="reserve-copy"><div class="eyebrow">Tischreservation</div><h2>Wir halten<br/>Platz für Sie.</h2><p>Senden Sie uns Ihre Anfrage per E-Mail oder WhatsApp. Wir melden uns zur Bestätigung bei Ihnen.</p><div class="notice">Für kurzfristige Reservationen erreichen Sie uns am besten telefonisch: <a href="tel:+41326750112"><strong>032 675 01 12</strong></a>.</div></div><form class="form" id="booking"><label class="field full">Name *<input autocomplete="name" maxlength="100" name="name" placeholder="Vor- und Nachname" required=""/></label><label class="field">Datum *<input name="date" required="" type="date"/></label><label class="field">Personen *<input inputmode="numeric" max="150" min="1" name="guests" required="" type="number" value="2"/></label><fieldset class="time-picker full" id="time-picker"><legend>Uhrzeit *</legend><div class="time-panel" id="time-slots"></div><div aria-live="polite" id="date-info">Bitte wählen Sie zuerst ein Datum. Dienstag ist Ruhetag.</div></fieldset><label class="field full">Telefon (optional)<input autocomplete="tel" maxlength="50" name="phone" placeholder="079 …" type="tel"/></label><label class="field full">Wünsche / Anlass<textarea maxlength="1000" name="notes" placeholder="Allergien, Kinderstuhl, Geburtstag …"></textarea></label><div class="full actions"><button class="btn primary" data-channel="email" type="submit">Per E-Mail anfragen<span aria-hidden="true" class="arr"></span></button><button class="btn secondary" data-channel="whatsapp" type="submit">Per WhatsApp anfragen<span aria-hidden="true" class="arr"></span></button></div><p class="fine full">Ihre Angaben werden erst übermittelt, wenn Sie die vorbereitete Nachricht in Ihrer E-Mail- oder WhatsApp-App absenden. Eine Reservation ist erst nach Bestätigung durch das Restaurant verbindlich.</p><p aria-live="polite" class="fine full status" id="status"></p></form></div></section>
-<section class="wrap" id="kontakt"><div class="section-head"><div><div class="eyebrow">Ihr Weg zu uns</div><h2>Bis bald in<br/>Subingen.</h2></div></div><div class="contact-grid"><div class="glass"><h3>Öffnungszeiten</h3><div class="hours"><div><span>Montag, Mittwoch, Donnerstag</span><span>08:45–14:00<br/>17:00–23:00</span></div><div class="closed"><span>Dienstag</span><strong>Ruhetag</strong></div><div><span>Freitag</span><span>08:45–14:00<br/>17:00–00:30</span></div><div><span>Samstag</span><span>16:00–00:30</span></div><div class="sunday-hours"><span>Sonntag</span><span class="sunday-time"><span>10:30–22:00</span><strong class="kitchen-closed">14:00–17:00 Uhr<br/>Küche geschlossen</strong></span></div></div></div><div class="contact-info glass"><h3>Restaurant Pizzeria Linde</h3><p>Luzernstrasse 37<br/>4553 Subingen, Schweiz</p><a href="tel:+41326750112">032 675 01 12</a><a href="tel:+41762668061">076 266 80 61</a><a href="mailto:b.plakolli@hotmail.com">b.plakolli@hotmail.com</a><a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank">Route planen<span aria-hidden="true" class="arr"></span></a></div></div></section></main>
-<footer class="wrap foot"><a aria-label="Linde Startseite" class="logo logo-lg" href="#start"><svg aria-label="Linde Restaurant Pizzeria Lounge" role="img" viewBox="0 0 570 330" xmlns="http://www.w3.org/2000/svg"><g fill="#08723f"><path d="M5 199C117 3 442 -48 565 199 436 -7 135 -3 5 199Z"></path><path d="M45 154C159 17 409 9 521 153 390 40 179 38 45 154Z" fill="#83b634"></path><path d="M42 161l18-17 13 10c31-24 75-26 91 7l-27 19 7-20c-5-9-19-15-30-13l-9 99-27 13 10-103-13 9-12 11-21-15zm15 21c12 12 22 31 25 46l9 28c35 9 63 4 83-9l-27 33c-30 3-66-1-99-9v-9c13-1 15-10 10-25-6-20-15-37-26-47z"></path><path d="M182 154h27v10h-27zM181 180h30c-4 16-5 38-5 52 0 25 14 40 40 28-18 22-47 20-55-1-6-14-5-36-4-55 0-12-3-19-6-24z"></path><path d="M246 183l23-5v11c15-13 33-16 45-9 11 7 12 19 12 34v38c0 10 3 14 9 18l-24 9c-5-6-6-13-6-23v-43c0-14-5-23-15-23-9 0-15 5-19 10v74l-18 3v-70c0-12-2-19-7-24z"></path><path d="M337 130c4 25 33 35 64 44 38 11 54 31 50 57-4 29-25 47-53 49-34 2-56-20-57-47-1-21 12-40 35-48-14 17-21 31-18 45 4 24 19 38 40 38 20-1 36-17 37-36 2-26-17-39-48-49-34-11-66-20-66-42 0-9 5-17 16-25z"></path><path d="M529 190c-12-15-38-16-56-5-23 13-31 34-25 53 7 29 36 43 65 38 13-2 23-9 28-17-30 13-64 2-70-26 20-12 46-24 66-36l-8-7zm-58 30c1-18 18-33 32-30 4 1 7 4 10 8z" fill-rule="evenodd"></path></g><g fill="#83b634" stroke="#83b634" stroke-linecap="round"><path d="M236 4c-7 36 7 60 24 87 14 24 30 51 56 51l-3-24c-6-23-36-43-52-64-10-14-17-29-20-50z" stroke="none"></path><path d="M263 88q-5 25-24 29m20-12 19 15m-30-9-13 14" fill="none" stroke-width="4"></path><circle cx="224" cy="116" r="8" stroke="none"></circle><circle cx="237" cy="128" r="8" stroke="none"></circle><circle cx="252" cy="126" r="8" stroke="none"></circle><circle cx="248" cy="141" r="8" stroke="none"></circle><circle cx="235" cy="139" r="7" stroke="none"></circle></g><text fill="#08723f" font-family="Arial,sans-serif" font-size="24" font-weight="700" lengthAdjust="spacingAndGlyphs" letter-spacing=".2" text-anchor="middle" textLength="475" x="285" y="316">RESTAURANT-PIZZERIA-LOUNGE</text></svg></a><div>Restaurant Pizzeria Linde GmbH · 4553 Subingen</div><div><a href="https://www.linde-subingen.ch/about/" rel="noopener" target="_blank">Impressum</a><a href="https://www.linde-subingen.ch/j/privacy" rel="noopener" target="_blank">Datenschutz</a><a href="https://www.linde-subingen.ch/g%C3%A4stebuch/" rel="noopener" target="_blank">Gästebuch</a></div></footer><div class="mobile-actions glass" data-lens="18"><a class="btn secondary" href="#menue">Speisekarten</a><a class="btn primary" href="#reservation">Reservieren</a></div>
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Restaurant Pizzeria Linde", "legalName": "Restaurant Pizzeria Linde GmbH", "description": "Restaurant, Pizzeria und Lounge in Subingen mit bürgerlicher und mediterraner Küche.", "address": {"@type": "PostalAddress", "streetAddress": "Luzernstrasse 37", "postalCode": "4553", "addressLocality": "Subingen", "addressRegion": "SO", "addressCountry": "CH"}, "telephone": "+41 32 675 01 12", "email": "b.plakolli@hotmail.com", "servesCuisine": ["Bürgerliche Küche", "Mediterrane Küche", "Pizza", "Pasta"], "acceptsReservations": "True", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:45", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "17:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:30", "closes": "22:00"}]}</script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<svg id="lg-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
+<symbol id="linden-leaf" viewBox="0 0 100 110"><path fill="currentColor" d="M50 2C57 14 74 22 85 34C96 46 98 64 90 78C83 90 70 97 60 92C56 90 53 87 52 84C50 88 46 93 40 96C28 101 13 94 7 80C0 64 4 46 16 34C27 23 43 14 50 2Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M52 84C53 92 55 100 58 108"/><path fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.1" stroke-linecap="round" d="M52 84C51 60 51 30 50 7M51.5 66C62 60 74 56 86 56M51 48C60 42 69 38 78 33M51.5 70C40 66 26 66 12 70M51 52C40 46 30 44 18 41M52 81C60 80 70 82 79 88M52 81C44 82 34 86 25 92"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h4"/></g></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></g></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M6 3.8h2.7l1.5 4-1.9 1.3a11.5 11.5 0 0 0 6.6 6.6l1.3-1.9 4 1.5v2.7a1.9 1.9 0 0 1-2.1 1.9A16.8 16.8 0 0 1 4.1 5.9 1.9 1.9 0 0 1 6 3.8Z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.5h13l-1 11.5h-11Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></g></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></g></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 4a8 8 0 0 0-6.9 12L4 20l4.1-1.1A8 8 0 1 0 12 4Z"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 4.5h5.5V10M10 19.5H4.5V14M19.5 4.5 13.5 10.5M4.5 19.5l6-6"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m9.5 6 6 6-6 6"/></symbol>
+</defs></svg>
+<div class="canopy" aria-hidden="true"><div class="canopy-leaves"><svg class="leaf l1" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l2" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l3" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l4" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l5" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l6" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg></div></div>
+
+<header class="wrap nav-shell">
+<nav aria-label="Hauptnavigation" class="nav glass" data-lens="20">
+<a aria-label="Linde – zum Seitenanfang" class="logo" href="#start"><svg aria-label="Linde Restaurant Pizzeria Lounge" role="img" viewBox="0 0 570 330" xmlns="http://www.w3.org/2000/svg"><g fill="#08723f"><path d="M5 199C117 3 442 -48 565 199 436 -7 135 -3 5 199Z"></path><path d="M45 154C159 17 409 9 521 153 390 40 179 38 45 154Z" fill="#83b634"></path><path d="M42 161l18-17 13 10c31-24 75-26 91 7l-27 19 7-20c-5-9-19-15-30-13l-9 99-27 13 10-103-13 9-12 11-21-15zm15 21c12 12 22 31 25 46l9 28c35 9 63 4 83-9l-27 33c-30 3-66-1-99-9v-9c13-1 15-10 10-25-6-20-15-37-26-47z"></path><path d="M182 154h27v10h-27zM181 180h30c-4 16-5 38-5 52 0 25 14 40 40 28-18 22-47 20-55-1-6-14-5-36-4-55 0-12-3-19-6-24z"></path><path d="M246 183l23-5v11c15-13 33-16 45-9 11 7 12 19 12 34v38c0 10 3 14 9 18l-24 9c-5-6-6-13-6-23v-43c0-14-5-23-15-23-9 0-15 5-19 10v74l-18 3v-70c0-12-2-19-7-24z"></path><path d="M337 130c4 25 33 35 64 44 38 11 54 31 50 57-4 29-25 47-53 49-34 2-56-20-57-47-1-21 12-40 35-48-14 17-21 31-18 45 4 24 19 38 40 38 20-1 36-17 37-36 2-26-17-39-48-49-34-11-66-20-66-42 0-9 5-17 16-25z"></path><path d="M529 190c-12-15-38-16-56-5-23 13-31 34-25 53 7 29 36 43 65 38 13-2 23-9 28-17-30 13-64 2-70-26 20-12 46-24 66-36l-8-7zm-58 30c1-18 18-33 32-30 4 1 7 4 10 8z" fill-rule="evenodd"></path></g><g fill="#83b634" stroke="#83b634" stroke-linecap="round"><path d="M236 4c-7 36 7 60 24 87 14 24 30 51 56 51l-3-24c-6-23-36-43-52-64-10-14-17-29-20-50z" stroke="none"></path><path d="M263 88q-5 25-24 29m20-12 19 15m-30-9-13 14" fill="none" stroke-width="4"></path><circle cx="224" cy="116" r="8" stroke="none"></circle><circle cx="237" cy="128" r="8" stroke="none"></circle><circle cx="252" cy="126" r="8" stroke="none"></circle><circle cx="248" cy="141" r="8" stroke="none"></circle><circle cx="235" cy="139" r="7" stroke="none"></circle></g><text fill="#08723f" font-family="Arial,sans-serif" font-size="24" font-weight="700" lengthAdjust="spacingAndGlyphs" letter-spacing=".2" text-anchor="middle" textLength="475" x="285" y="316">RESTAURANT-PIZZERIA-LOUNGE</text></svg></a>
+<div class="navlinks" id="navlinks"><span aria-hidden="true" class="nav-pill"></span><a href="#menue">Speisekarten</a><a href="#restaurant">Restaurant</a><a href="#anlaesse">Anlässe</a><a href="#kontakt">Kontakt</a><div class="sheet-extra"><a class="btn secondary" href="tel:+41326750112"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg>032 675 01 12</a><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-pin"/></svg>Route planen</a></div></div>
+<p class="status status-mini" data-status><span aria-hidden="true" class="dot"></span><span class="status-text">Öffnungszeiten</span></p>
+<a class="btn primary nav-cta" href="#reservation">Tisch reservieren</a>
+<button aria-controls="navlinks" aria-expanded="false" aria-label="Navigation öffnen" class="hamburger" type="button"><span></span><span></span></button>
+</nav>
+</header>
+
+<main id="inhalt">
+<section aria-labelledby="hero-title" class="wrap hero" id="start">
+<div class="hero-head">
+<div class="hero-titles">
+<p class="eyebrow">Restaurant · Pizzeria · Lounge in Subingen</p>
+<h1 id="hero-title"><span class="sr-only">Restaurant Pizzeria Linde in Subingen: </span><span class="h1-a">Genuss.</span> <em class="h1-b">Mit Herz.</em></h1>
+</div>
+<div class="hero-side">
+<p class="lead">Bürgerliche und mediterrane Küche in Subingen. Wir freuen uns auf Ihren Besuch.</p>
+<div class="hero-meta"><p class="status" data-status><span aria-hidden="true" class="dot"></span><span class="status-text">Öffnungszeiten siehe unten</span></p><span class="ruhetag">Dienstag Ruhetag</span></div>
+<div class="hero-actions"><a class="btn primary" data-local="wochenmenu.pdf" data-fallback="https://www.linde-subingen.ch/men%C3%BC/" href="wochenmenu.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-doc"/></svg>Wochenmenü</a><a class="btn secondary" data-local="speisekarte.pdf" href="https://www.linde-subingen.ch/app/download/15441092923/Men%C3%BC-%2Bund%2BGetr%C3%A4nkekarte.pdf?t=1790506018" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-doc"/></svg>Speisekarte</a><a class="btn secondary" href="#reservation"><svg aria-hidden="true" class="ico"><use href="#i-cal"/></svg><span class="lbl-long">Tisch reservieren</span><span class="lbl-short">Reservieren</span></a></div>
+</div>
+</div>
+<figure class="hero-photo">
+<div aria-hidden="true" class="hero-glow"></div>
+<button aria-label="Panorama des Restaurants vergrössern" class="hero-open" data-open-photo type="button"><img alt="Panorama des Restaurants Linde in Subingen" data-lightbox fetchpriority="high" height="768" src="restaurant-panorama.webp" width="1536"/><span aria-hidden="true" class="expand" data-lens="14"><svg class="ico"><use href="#i-expand"/></svg></span></button>
+</figure>
+</section>
+
+<section aria-labelledby="menue-title" class="wrap" id="menue">
+<div class="section-head" data-reveal><div><p class="eyebrow">Unsere Küche</p><h2 id="menue-title">Was darf es sein?</h2></div></div>
+<div class="menu-grid">
+<article class="menu-feature glass tint-green" data-reveal>
+<div class="card-top"><span class="label">Mittag · jede Woche neu</span><span aria-hidden="true" class="doc"><svg class="ico"><use href="#i-doc"/></svg></span></div>
+<h3>Wochenmenü</h3>
+<p>Pizza, Pasta und wechselnde Mittagsgerichte.</p>
+<p class="note">Die Gültigkeitsdaten finden Sie direkt im PDF.</p>
+<a class="btn primary" data-local="wochenmenu.pdf" data-fallback="https://www.linde-subingen.ch/men%C3%BC/" href="wochenmenu.pdf" rel="noopener" target="_blank">Wochenmenü öffnen<span class="pdf">PDF</span></a>
+</article>
+<div class="menu-side">
+<a class="menu-card glass" data-reveal data-local="speisekarte.pdf" href="https://www.linde-subingen.ch/app/download/15441092923/Men%C3%BC-%2Bund%2BGetr%C3%A4nkekarte.pdf?t=1790506018" rel="noopener" target="_blank"><span aria-hidden="true" class="row-icon"><svg class="ico"><use href="#i-doc"/></svg></span><span class="mc-text"><b>Speise- &amp; Getränkekarte</b><small>Pizza, Pasta, Fleischgerichte und Getränke</small></span><span class="mc-foot">Karte öffnen<span class="pdf">PDF</span><svg aria-hidden="true" class="ico chev"><use href="#i-chev"/></svg></span></a>
+<a class="menu-card glass" data-reveal data-local="bankettmenu.pdf" data-fallback="https://www.linde-subingen.ch/app/download/15013816223/Men%C3%BC-Vorschl%C3%A4ge+Bankette+2024.pdf?t=1795367426" href="bankettmenu.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="row-icon"><svg class="ico"><use href="#i-doc"/></svg></span><span class="mc-text"><b>Bankett &amp; Anlässe</b><small>Menüvorschläge für Geburtstage, Familienfeste und Firmenanlässe</small></span><span class="mc-foot">Karte öffnen<span class="pdf">PDF</span><svg aria-hidden="true" class="ico chev"><use href="#i-chev"/></svg></span></a>
+<!-- Saisonkarte: PDF (z. B. wildkarte-2026.pdf) neben index.html hochladen und diese Zeile aktivieren:
+<a class="menu-card glass" href="wildkarte-2026.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="row-icon"><svg class="ico"><use href="#i-doc"/></svg></span><span class="mc-text"><b>Wildkarte 2026</b><small>Saisonale Karte</small></span><span class="mc-foot">Karte öffnen<span class="pdf">PDF</span></span></a>
+-->
+</div>
+</div>
+</section>
+
+<section aria-labelledby="ueber-title" class="wrap" id="ueber-uns">
+<div class="intro glass" data-reveal>
+<div class="intro-text"><p class="eyebrow">Seit 2017 mit Herz geführt</p><h2 id="ueber-title">Bei uns zu Hause.</h2><p>Basri und Vlora Plakolli führen die Linde seit dem 1. Juni 2017. Ob zum Mittagessen, zum gemütlichen Abendessen oder zum Feiern – das Linde-Team heisst Sie herzlich willkommen.</p></div>
+<ul class="quick" role="list">
+<li><a href="tel:+41326750112"><span aria-hidden="true" class="q-icon"><svg class="ico"><use href="#i-phone"/></svg></span><span><b>Anrufen</b><small>032 675 01 12</small></span></a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><span aria-hidden="true" class="q-icon"><svg class="ico"><use href="#i-pin"/></svg></span><span><b>Route planen</b><small>Luzernstrasse 37, 4553 Subingen</small></span></a></li>
+<li><div><span aria-hidden="true" class="q-icon"><svg class="ico"><use href="#i-bag"/></svg></span><span><b>Take-away</b><small>Speisen auch zum Mitnehmen</small></span></div></li>
+</ul>
+</div>
+</section>
+
+<section aria-labelledby="aktuelles-title" class="wrap" data-until="2027-01-10" id="aktuelles">
+<div class="section-head" data-reveal><div><p class="eyebrow">Aktuelles in Subingen</p><h2 id="aktuelles-title">Schützenlotto 2027</h2></div></div>
+<article class="event glass" data-reveal>
+<a aria-label="Originalplakat in voller Grösse öffnen" class="event-poster" href="schuetzenlotto-2027.jpg" rel="noopener" target="_blank"><img alt="Originalplakat: Grosses Schützenlotto in der Mehrzweckhalle Subingen, 8.–10. Januar 2027" decoding="async" height="2048" loading="lazy" src="schuetzenlotto-2027.jpg" width="1152"/></a>
+<div class="event-head"><p class="eyebrow">8.–10. Januar 2027</p><h3>Grosses Schützenlotto</h3><p class="muted">Mehrzweckhalle Subingen</p></div>
+<div class="event-body">
+<ul class="event-times" role="list"><li><span>Freitag, 8. Januar</span><strong>20:00 Uhr</strong></li><li><span>Samstag, 9. Januar</span><strong>20:00 Uhr</strong></li><li><span>Sonntag, 10. Januar</span><strong>14:00 Uhr</strong></li></ul>
+<p class="fine">Schützengesellschaft Subingen und Team Restaurant Linde</p>
+<div class="actions"><a class="btn primary" href="schuetzenlotto-2027.jpg" rel="noopener" target="_blank">Plakat ansehen<span aria-hidden="true" class="arr"></span></a><a class="btn secondary" href="https://www.sgsubingen.ch" rel="noopener" target="_blank">Weitere Informationen<span aria-hidden="true" class="arr"></span></a></div>
+</div>
+</article>
+</section>
+<script>(function(){var s=document.getElementById('aktuelles'),u=s&&s.getAttribute('data-until');if(u&&Date.now()>new Date(u+'T23:59:59+01:00').getTime())s.hidden=true;})();</script>
+
+<section aria-labelledby="restaurant-title" class="wrap" id="restaurant">
+<div class="section-head" data-reveal><div><p class="eyebrow">Einblicke</p><h2 id="restaurant-title">Unsere Linde.</h2></div><a class="subtle-link" href="https://www.linde-subingen.ch/fotos/" rel="noopener" target="_blank">Weitere Originalfotos ansehen<span aria-hidden="true" class="arr"></span></a></div>
+<div class="gallery" data-gallery><figure style="--ar:1.5"><button aria-label="Blick in den Gastraum vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick in den Gastraum" data-lightbox decoding="async" loading="lazy" src="restaurant-01.webp"/><span aria-hidden="true" class="cap">Blick in den Gastraum</span></button></figure><figure style="--ar:1.5"><button aria-label="Gedeckte Tische vergrössern" class="photo-open" data-open-photo type="button"><img alt="Gedeckte Tische" data-lightbox decoding="async" loading="lazy" src="restaurant-02.webp"/><span aria-hidden="true" class="cap">Gedeckte Tische</span></button></figure><figure style="--ar:1.5"><button aria-label="Blick zum Restaurant vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick zum Restaurant" data-lightbox decoding="async" loading="lazy" src="restaurant-03.webp"/><span aria-hidden="true" class="cap">Blick zum Restaurant</span></button></figure><figure style="--ar:1.5"><button aria-label="Kleiner Saal vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kleiner Saal" data-lightbox decoding="async" loading="lazy" src="restaurant-04.webp"/><span aria-hidden="true" class="cap">Kleiner Saal</span></button></figure><figure style="--ar:1.5"><button aria-label="Empfang und Gastraum vergrössern" class="photo-open" data-open-photo type="button"><img alt="Empfang und Gastraum" data-lightbox decoding="async" loading="lazy" src="restaurant-05.webp"/><span aria-hidden="true" class="cap">Empfang und Gastraum</span></button></figure><figure style="--ar:1.5"><button aria-label="Restaurant von der Bar aus vergrössern" class="photo-open" data-open-photo type="button"><img alt="Restaurant von der Bar aus" data-lightbox decoding="async" loading="lazy" src="restaurant-06.webp"/><span aria-hidden="true" class="cap">Restaurant von der Bar aus</span></button></figure><figure style="--ar:1.5"><button aria-label="Bar und Empfang vergrössern" class="photo-open" data-open-photo type="button"><img alt="Bar und Empfang" data-lightbox decoding="async" loading="lazy" src="restaurant-07.webp"/><span aria-hidden="true" class="cap">Bar und Empfang</span></button></figure><figure style="--ar:1.5"><button aria-label="Kaminbereich vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kaminbereich" data-lightbox decoding="async" loading="lazy" src="restaurant-08.webp"/><span aria-hidden="true" class="cap">Kaminbereich</span></button></figure><figure style="--ar:1.5"><button aria-label="Willkommen in der Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Willkommen in der Linde" data-lightbox decoding="async" loading="lazy" src="willkommen.webp"/><span aria-hidden="true" class="cap">Willkommen in der Linde</span></button></figure><figure style="--ar:0.75"><button aria-label="Festlich gedeckte Tafel vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Tafel" data-lightbox decoding="async" loading="lazy" src="bankett-01.webp"/><span aria-hidden="true" class="cap">Festlich gedeckte Tafel</span></button></figure></div>
+</section>
+
+<section aria-labelledby="anlaesse-title" class="wrap" id="anlaesse">
+<div class="split">
+<div class="about glass" data-reveal>
+<p class="eyebrow">Besondere Momente</p>
+<h2 id="anlaesse-title">Zusammen feiern.</h2>
+<p>Für Apéros, Hochzeiten, Geburtstage oder Firmenanlässe stehen verschiedene Räumlichkeiten zur Verfügung. Gerne besprechen wir das passende Menü und Ihre Wünsche persönlich.</p>
+<dl class="capacities"><div><dt>Restaurant</dt><dd>70<span class="sr-only"> Plätze</span></dd></div><div><dt>Kaminsaal</dt><dd>30<span class="sr-only"> Plätze</span></dd></div><div><dt>Kleiner Saal</dt><dd>16<span class="sr-only"> Plätze</span></dd></div><div><dt>Terrasse</dt><dd>70<span class="sr-only"> Plätze</span></dd></div><div><dt>Lounge</dt><dd>30<span class="sr-only"> Plätze</span></dd></div></dl>
+<div class="actions"><a class="btn primary" data-event href="#reservation">Anlass anfragen</a><a class="btn secondary" data-fallback="https://www.linde-subingen.ch/app/download/15013816223/Men%C3%BC-Vorschl%C3%A4ge+Bankette+2024.pdf?t=1795367426" data-local="bankettmenu.pdf" href="bankettmenu.pdf" rel="noopener" target="_blank">Bankettmenüs<span class="pdf">PDF</span></a></div>
+</div>
+<figure class="about-photo" data-reveal><button aria-label="Festlich gedeckte Banketttafel vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Banketttafel im Restaurant Linde" data-lightbox decoding="async" loading="lazy" src="bankett-02.webp"/></button></figure>
+</div>
+</section>
+
+<section aria-labelledby="reservation-title" class="wrap" id="reservation">
+<div class="reservation glass">
+<div class="reserve-copy">
+<p class="eyebrow">Tischreservation</p>
+<h2 id="reservation-title">Wir halten Platz für Sie.</h2>
+<p>Senden Sie uns Ihre Anfrage per E-Mail oder WhatsApp. Wir melden uns zur Bestätigung bei Ihnen.</p>
+<div class="notice"><p><b>Kurzfristig?</b> Für kurzfristige Reservationen erreichen Sie uns am besten telefonisch.</p><a class="btn secondary" href="tel:+41326750112"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg>032 675 01 12</a></div>
+</div>
+<form class="form" id="booking">
+<fieldset class="field full date-picker"><legend>Datum *</legend>
+<div aria-label="Die nächsten Tage" class="date-strip" hidden role="group"></div>
+<label class="date-other"><span>Datum wählen</span><input name="date" required type="date"/></label>
+</fieldset>
+<fieldset class="time-picker full" id="time-picker"><legend>Uhrzeit *</legend><div class="time-panel" id="time-slots"></div><p aria-live="polite" id="date-info">Bitte wählen Sie zuerst ein Datum. Dienstag ist Ruhetag.</p></fieldset>
+<div class="field full guests"><label for="guests">Personen *</label><div class="stepper"><button aria-label="Eine Person weniger" data-step="-1" type="button">−</button><input id="guests" inputmode="numeric" max="150" min="1" name="guests" required type="number" value="2"/><button aria-label="Eine Person mehr" data-step="1" type="button">+</button></div></div>
+<label class="field">Name *<input autocomplete="name" maxlength="100" name="name" placeholder="Vor- und Nachname" required/></label>
+<label class="field">Telefon (optional)<input autocomplete="tel" maxlength="50" name="phone" placeholder="079 …" type="tel"/></label>
+<label class="field full">Wünsche / Anlass<textarea maxlength="1000" name="notes" placeholder="Allergien, Kinderstuhl, Geburtstag …" rows="3"></textarea></label>
+<p aria-live="polite" class="summary full" hidden id="summary"></p>
+<div class="full actions send"><button class="btn primary" data-channel="email" type="submit"><svg aria-hidden="true" class="ico"><use href="#i-mail"/></svg>Per E-Mail anfragen</button><button class="btn secondary" data-channel="whatsapp" type="submit"><svg aria-hidden="true" class="ico"><use href="#i-chat"/></svg>Per WhatsApp anfragen</button></div>
+<p class="fine full">Ihre Angaben werden erst übermittelt, wenn Sie die vorbereitete Nachricht in Ihrer E-Mail- oder WhatsApp-App absenden. Eine Reservation ist erst nach Bestätigung durch das Restaurant verbindlich.</p>
+<p aria-live="polite" class="fine full status-msg" id="status"></p>
+</form>
+</div>
+</section>
+
+<section aria-labelledby="kontakt-title" class="wrap" id="kontakt">
+<div class="section-head" data-reveal><div><p class="eyebrow">Ihr Weg zu uns</p><h2 id="kontakt-title">Bis bald in Subingen.</h2></div></div>
+<div class="contact-grid">
+<div class="hours-card glass" data-reveal>
+<div class="card-head"><h3>Öffnungszeiten</h3><p class="status" data-status><span aria-hidden="true" class="dot"></span><span class="status-text"></span></p></div>
+<dl class="hours">
+<div data-days="1"><dt>Montag</dt><dd>08:45–14:00<br/>17:00–23:00</dd></div>
+<div class="closed" data-days="2"><dt>Dienstag</dt><dd><strong>Ruhetag</strong></dd></div>
+<div data-days="3,4"><dt>Mittwoch, Donnerstag</dt><dd>08:45–14:00<br/>17:00–23:00</dd></div>
+<div data-days="5"><dt>Freitag</dt><dd>08:45–14:00<br/>17:00–00:30</dd></div>
+<div data-days="6"><dt>Samstag</dt><dd>16:00–00:30</dd></div>
+<div class="sunday" data-days="0"><dt>Sonntag</dt><dd>10:30–22:00<strong class="kitchen-closed">14:00–17:00 Uhr<br/>keine warme Küche</strong></dd></div>
+</dl>
+</div>
+<div class="contact-card glass" data-reveal>
+<h3>Restaurant Pizzeria Linde</h3>
+<address>Luzernstrasse 37<br/>4553 Subingen</address>
+<ul class="contact-list" role="list">
+<li><a href="tel:+41326750112"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg><span><b>032 675 01 12</b><small>Reservation &amp; Take-away</small></span></a></li>
+<li><a href="tel:+41762668061"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg><span><b>076 266 80 61</b><small>Mobile</small></span></a></li>
+<li><a href="mailto:b.plakolli@hotmail.com"><svg aria-hidden="true" class="ico"><use href="#i-mail"/></svg><span><b>b.plakolli@hotmail.com</b><small>E-Mail</small></span></a></li>
+</ul>
+<a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-pin"/></svg>Route planen<span aria-hidden="true" class="arr"></span></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="wrap foot">
+<a aria-label="Linde – zum Seitenanfang" class="logo logo-lg" href="#start"><svg aria-label="Linde Restaurant Pizzeria Lounge" role="img" viewBox="0 0 570 330" xmlns="http://www.w3.org/2000/svg"><g fill="#08723f"><path d="M5 199C117 3 442 -48 565 199 436 -7 135 -3 5 199Z"></path><path d="M45 154C159 17 409 9 521 153 390 40 179 38 45 154Z" fill="#83b634"></path><path d="M42 161l18-17 13 10c31-24 75-26 91 7l-27 19 7-20c-5-9-19-15-30-13l-9 99-27 13 10-103-13 9-12 11-21-15zm15 21c12 12 22 31 25 46l9 28c35 9 63 4 83-9l-27 33c-30 3-66-1-99-9v-9c13-1 15-10 10-25-6-20-15-37-26-47z"></path><path d="M182 154h27v10h-27zM181 180h30c-4 16-5 38-5 52 0 25 14 40 40 28-18 22-47 20-55-1-6-14-5-36-4-55 0-12-3-19-6-24z"></path><path d="M246 183l23-5v11c15-13 33-16 45-9 11 7 12 19 12 34v38c0 10 3 14 9 18l-24 9c-5-6-6-13-6-23v-43c0-14-5-23-15-23-9 0-15 5-19 10v74l-18 3v-70c0-12-2-19-7-24z"></path><path d="M337 130c4 25 33 35 64 44 38 11 54 31 50 57-4 29-25 47-53 49-34 2-56-20-57-47-1-21 12-40 35-48-14 17-21 31-18 45 4 24 19 38 40 38 20-1 36-17 37-36 2-26-17-39-48-49-34-11-66-20-66-42 0-9 5-17 16-25z"></path><path d="M529 190c-12-15-38-16-56-5-23 13-31 34-25 53 7 29 36 43 65 38 13-2 23-9 28-17-30 13-64 2-70-26 20-12 46-24 66-36l-8-7zm-58 30c1-18 18-33 32-30 4 1 7 4 10 8z" fill-rule="evenodd"></path></g><g fill="#83b634" stroke="#83b634" stroke-linecap="round"><path d="M236 4c-7 36 7 60 24 87 14 24 30 51 56 51l-3-24c-6-23-36-43-52-64-10-14-17-29-20-50z" stroke="none"></path><path d="M263 88q-5 25-24 29m20-12 19 15m-30-9-13 14" fill="none" stroke-width="4"></path><circle cx="224" cy="116" r="8" stroke="none"></circle><circle cx="237" cy="128" r="8" stroke="none"></circle><circle cx="252" cy="126" r="8" stroke="none"></circle><circle cx="248" cy="141" r="8" stroke="none"></circle><circle cx="235" cy="139" r="7" stroke="none"></circle></g><text fill="#08723f" font-family="Arial,sans-serif" font-size="24" font-weight="700" lengthAdjust="spacingAndGlyphs" letter-spacing=".2" text-anchor="middle" textLength="475" x="285" y="316">RESTAURANT-PIZZERIA-LOUNGE</text></svg></a>
+<p>Restaurant Pizzeria Linde GmbH · Luzernstrasse 37 · 4553 Subingen</p>
+<p class="foot-links"><a href="https://www.linde-subingen.ch/about/" rel="noopener" target="_blank">Impressum</a><a href="https://www.linde-subingen.ch/j/privacy" rel="noopener" target="_blank">Datenschutz</a><a href="https://www.linde-subingen.ch/g%C3%A4stebuch/" rel="noopener" target="_blank">Gästebuch</a></p>
+</footer>
+
+<div class="mobile-actions glass" data-lens="18"><a class="btn secondary" href="#menue">Speisekarten</a><a class="btn primary" href="#reservation">Reservieren</a></div>
+<div aria-live="polite" class="toast" hidden id="toast" role="status"></div>
+
+<dialog aria-label="Fotogalerie" id="photo-dialog">
+<div class="lb">
+<div class="lb-top"><span class="lb-count" id="lb-count"></span><button aria-label="Galerie schliessen" class="lb-btn lb-close" type="button">×</button></div>
+<div class="lb-stage"><button aria-label="Vorheriges Foto" class="lb-btn lb-prev" type="button">‹</button><figure class="lb-figure"><img alt="" class="lb-img" id="lb-img"/><figcaption class="lb-cap" id="lb-cap"></figcaption></figure><button aria-label="Nächstes Foto" class="lb-btn lb-next" type="button">›</button></div>
+</div>
+</dialog>
 <script>
+(function(){
+'use strict';
+var doc=document,root=doc.documentElement;
+var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(s,c){return (c||doc).querySelector(s);}
+function $$(s,c){return Array.prototype.slice.call((c||doc).querySelectorAll(s));}
+function safe(name,fn){try{fn();}catch(err){if(window.console&&console.warn)console.warn('[Linde] '+name,err);}}
+
+/* ==========================================================================
+   Einstellungen – hier pflegen
+   ========================================================================== */
+// Öffnungszeiten des Restaurants (bestätigt, identisch mit linde-subingen.ch).
+// Minuten ab Mitternacht; Werte über 1440 reichen in den nächsten Tag (00:30 = 1470).
+var HOURS={
+  0:[[630,1320]],                 // Sonntag 10:30–22:00
+  1:[[525,840],[1020,1380]],      // Montag 08:45–14:00, 17:00–23:00
+  2:[],                           // Dienstag Ruhetag
+  3:[[525,840],[1020,1380]],      // Mittwoch
+  4:[[525,840],[1020,1380]],      // Donnerstag
+  5:[[525,840],[1020,1470]],      // Freitag 08:45–14:00, 17:00–00:30
+  6:[[960,1470]]                  // Samstag 16:00–00:30
+};
+// Küche: bestätigt ist nur Sonntag 14:00–17:00 keine warme Küche.
+var NO_KITCHEN={0:[[840,1020]]};
+// Zeitfenster für Reservationsanfragen (von der bisherigen Seite übernommen).
+// Bitte vom Restaurant bestätigen lassen und bei Bedarf hier anpassen.
+var REQUEST_TIMES={
+  0:[['Mittag',630,810],['Abend',1020,1260]],   // So 10:30–13:30, 17:00–21:00
+  1:[['Mittag',540,810],['Abend',1020,1320]],   // Mo 09:00–13:30, 17:00–22:00
+  3:[['Mittag',540,810],['Abend',1020,1320]],
+  4:[['Mittag',540,810],['Abend',1020,1320]],
+  5:[['Mittag',540,810],['Abend',1020,1320]],
+  6:[['Abend',960,1320]]                        // Sa 16:00–22:00
+};
+// Ausserordentliche Schliessungstage, z. B. Betriebsferien: ['2026-12-24','2026-12-25']
+var CLOSED_DATES=[];
 // Confirm both contact destinations with management before publishing.
-const config={email:'b.plakolli@hotmail.com',whatsapp:'41762668061'};
-const nav=document.querySelector('.hamburger'),links=document.querySelector('#navlinks');nav.addEventListener('click',()=>{const open=links.classList.toggle('open');nav.setAttribute('aria-expanded',String(open));});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');nav.setAttribute('aria-expanded','false');}));
-const form=document.getElementById('booking'),date=form.elements.date,info=document.getElementById('date-info'),status=document.getElementById('status'),timeSlots=document.getElementById('time-slots');
-const zurichNow=()=>Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).filter(p=>p.type!=='literal').map(p=>[p.type,p.value]));
-function todayCH(){const n=zurichNow();return n.year+'-'+n.month+'-'+n.day;}
-date.min=todayCH();
-function range(start,end){const out=[];for(let n=start;n<=end;n+=30)out.push(String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0'));return out;}
-function updateTimes(){
- const prev=form.querySelector('input[name="time"]:checked')?.value;timeSlots.replaceChildren();date.min=todayCH();date.setCustomValidity('');info.dataset.error='false';
- if(!date.value){info.textContent='Bitte wählen Sie zuerst ein Datum. Dienstag ist Ruhetag.';return;}
- if(date.value<date.min){date.setCustomValidity('Bitte wählen Sie ein zukünftiges Datum.');info.textContent='Bitte wählen Sie ein zukünftiges Datum.';info.dataset.error='true';return;}
- const d=new Date(date.value+'T12:00:00').getDay();
- if(d===2){date.setCustomValidity('Dienstag ist Ruhetag. Bitte wählen Sie ein anderes Datum.');info.textContent='Dienstag ist Ruhetag. Bitte wählen Sie einen anderen Tag.';info.dataset.error='true';return;}
- let groups=d===0?[['Mittag',range(630,810)],['Abend',range(1020,1260)]]:d===6?[['Abend',range(960,1320)]]:[['Mittag',range(540,810)],['Abend',range(1020,1320)]];
- if(date.value===date.min){const n=zurichNow();groups=groups.map(([label,slots])=>[label,slots.filter(s=>{const [h,m]=s.split(':').map(Number);return h*60+m>Number(n.hour)*60+Number(n.minute);})]);}
- let count=0;
- for(const [label,slots] of groups){if(!slots.length)continue;const group=document.createElement('div');group.className='time-group';const title=document.createElement('div');title.className='time-title';title.textContent=label;group.append(title);const grid=document.createElement('div');grid.className='time-grid';
- for(const slot of slots){const choice=document.createElement('label');choice.className='time-choice';const radio=document.createElement('input');radio.type='radio';radio.name='time';radio.value=slot;radio.required=true;radio.checked=slot===prev;const span=document.createElement('span');span.textContent=slot;choice.append(radio,span);grid.append(choice);count++;}group.append(grid);timeSlots.append(group);}
- if(!count){date.setCustomValidity('Für heute sind keine weiteren Anfragezeiten vorhanden. Bitte wählen Sie einen anderen Tag.');info.textContent='Für heute sind keine weiteren Anfragezeiten vorhanden. Bitte wählen Sie einen anderen Tag.';info.dataset.error='true';return;}
- info.textContent='Wählen Sie Ihre gewünschte Uhrzeit. Die Reservation wird vom Restaurant bestätigt.';
-}
-date.addEventListener('change',updateTimes);updateTimes();document.querySelector('[data-event]').addEventListener('click',()=>{if(!form.elements.notes.value)form.elements.notes.value='Anfrage für einen Anlass: ';});
-form.addEventListener('submit',e=>{e.preventDefault();updateTimes();if(!form.reportValidity())return;const data=new FormData(form);const [y,m,d]=String(data.get('date')).split('-');const subject='Tischreservation Linde – '+d+'.'+m+'.'+y;const message=['Guten Tag liebes Linde-Team','','Ich möchte gerne einen Tisch anfragen.','Name: '+data.get('name'),'Datum: '+d+'.'+m+'.'+y,'Uhrzeit: '+data.get('time'),'Personen: '+data.get('guests'),'Telefon: '+(data.get('phone')||'–'),'Wünsche / Anlass: '+(data.get('notes')||'–'),'','Bitte bestätigen Sie mir die Reservation.','Vielen Dank!'].join('\n');const channel=e.submitter?.dataset.channel||'email';const url=channel==='whatsapp'?'https://wa.me/'+config.whatsapp+'?text='+encodeURIComponent(message):'mailto:'+config.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);status.textContent='Ihre Anfrage ist vorbereitet. Bitte senden Sie die Nachricht in Ihrer App ab.';window.location.href=url;});
-</script><dialog aria-label="Fotogalerie" id="photo-dialog"><div class="lightbox-shell"><div class="lightbox-top"><span id="photo-counter"></span><button aria-label="Galerie schliessen" data-close="" type="button">×</button></div><div class="lightbox-body"><button aria-label="Vorheriges Foto" data-prev="" type="button">‹</button><img alt="" id="large-photo"/><button aria-label="Nächstes Foto" data-next="" type="button">›</button></div></div></dialog><script>
-// Stable menu paths: publish new PDFs with these same filenames. A missing file falls back to the old website.
-for (const a of document.querySelectorAll('[data-pdf]')) {
-  const fallback=a.href;
-  if(location.protocol==='http:'||location.protocol==='https:'){
-    a.addEventListener('click',async e=>{
-      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
-      e.preventDefault();
-      const target=new URL(a.dataset.pdf,location.href);
-      try {const r=await fetch(target,{method:'HEAD',cache:'no-store'});if(r.ok&&/application\/pdf/i.test(r.headers.get('content-type')||'')){location.assign(target.href);return;}}catch(err){}
-      location.assign(fallback);
+var CONTACT={email:'b.plakolli@hotmail.com',whatsapp:'41762668061'};
+
+/* ---------- Zeit (Europe/Zurich) ---------- */
+var zFmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function zurichNow(){var o={};zFmt.formatToParts(new Date()).forEach(function(p){if(p.type!=='literal')o[p.type]=p.value;});return o;}
+function todayCH(){var n=zurichNow();return n.year+'-'+n.month+'-'+n.day;}
+function nowMinutes(){var n=zurichNow();return (+n.hour%24)*60+(+n.minute);}
+function isoParts(iso){var p=iso.split('-');return [+p[0],+p[1],+p[2]];}
+function isoDow(iso){var p=isoParts(iso);return new Date(Date.UTC(p[0],p[1]-1,p[2])).getUTCDay();}
+function addDays(iso,n){var p=isoParts(iso);return new Date(Date.UTC(p[0],p[1]-1,p[2]+n)).toISOString().slice(0,10);}
+function pad(n){return (n<10?'0':'')+n;}
+function hm(m){m=((m%1440)+1440)%1440;return pad(Math.floor(m/60))+':'+pad(m%60);}
+function toMin(s){var p=s.split(':');return (+p[0])*60+(+p[1]);}
+var DAYS=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+var DAYS_S=['So','Mo','Di','Mi','Do','Fr','Sa'];
+var MONTHS=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+var MONTHS_S=['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sept.','Okt.','Nov.','Dez.'];
+function longDate(iso,withYear){var p=isoParts(iso);return DAYS[isoDow(iso)]+', '+p[2]+'. '+MONTHS[p[1]-1]+(withYear?' '+p[0]:'');}
+function isClosedDate(iso){return CLOSED_DATES.indexOf(iso)>=0;}
+function inRanges(ranges,m){return (ranges||[]).some(function(r){return m>=r[0]&&m<r[1];});}
+
+/* ---------- Toast ---------- */
+var toastEl=$('#toast'),toastTimer=0;
+function toast(msg){if(!toastEl)return;toastEl.textContent=msg;toastEl.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(function(){toastEl.hidden=true;},5000);}
+
+/* ==========================================================================
+   Jetzt geöffnet / Geschlossen
+   ========================================================================== */
+safe('status',function(){
+  var els=$$('[data-status]');if(!els.length)return;
+  function compute(){
+    var today=todayCH(),dow=isoDow(today),m=nowMinutes();
+    var y=addDays(today,-1),yDow=isoDow(y),end=null;
+    if(!isClosedDate(y))(HOURS[yDow]||[]).forEach(function(r){if(r[1]>1440&&m<r[1]-1440)end=r[1];});
+    if(!isClosedDate(today))(HOURS[dow]||[]).forEach(function(r){if(m>=r[0]&&m<r[1])end=r[1];});
+    if(end!==null){
+      var nk=(NO_KITCHEN[dow]||[]).filter(function(r){return m>=r[0]&&m<r[1];})[0];
+      if(nk)return {state:'kitchen',dow:dow,text:'Geöffnet · warme Küche ab '+hm(nk[1])+' Uhr',short:'Keine warme Küche'};
+      return {state:'open',dow:dow,text:'Jetzt geöffnet · bis '+hm(end)+' Uhr',short:'Geöffnet'};
+    }
+    var pre=isClosedDate(today)?'Heute geschlossen':(dow===2?'Heute Ruhetag':'Geschlossen');
+    for(var i=0;i<9;i++){
+      var iso=addDays(today,i);if(isClosedDate(iso))continue;
+      var d=isoDow(iso),rs=HOURS[d]||[];
+      for(var j=0;j<rs.length;j++){
+        if(i===0&&rs[j][0]<=m)continue;
+        var when=i===0?'heute':i===1?'morgen':'am '+DAYS[d];
+        return {state:'closed',dow:dow,text:pre+' · öffnet '+when+' um '+hm(rs[j][0])+' Uhr',short:dow===2&&i<2?'Ruhetag':'Geschlossen'};
+      }
+    }
+    return {state:'closed',dow:dow,text:pre,short:'Geschlossen'};
+  }
+  function render(){
+    var s=compute();
+    els.forEach(function(el){
+      el.dataset.state=s.state;
+      var t=$('.status-text',el);if(t)t.textContent=el.classList.contains('status-mini')?s.short:s.text;
+    });
+    $$('.hours>[data-days]').forEach(function(row){
+      row.classList.toggle('is-today',row.dataset.days.split(',').indexOf(String(s.dow))>=0);
     });
   }
-}
-const photoDialog=document.querySelector('#photo-dialog'),photos=[...document.querySelectorAll('.photo-open img')];let activePhoto=0;
-function showPhoto(i){activePhoto=(i+photos.length)%photos.length;const source=photos[activePhoto],large=document.querySelector('#large-photo');large.src=source.src;large.alt=source.alt;document.querySelector('#photo-counter').textContent=(activePhoto+1)+' / '+photos.length;}
-document.querySelectorAll('.photo-open').forEach((b,i)=>b.addEventListener('click',()=>{showPhoto(i);photoDialog.showModal();}));
-photoDialog.querySelector('[data-close]').addEventListener('click',()=>photoDialog.close());photoDialog.querySelector('[data-prev]').addEventListener('click',()=>showPhoto(activePhoto-1));photoDialog.querySelector('[data-next]').addEventListener('click',()=>showPhoto(activePhoto+1));photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close();});photoDialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();showPhoto(activePhoto-1);}if(e.key==='ArrowRight'){e.preventDefault();showPhoto(activePhoto+1);}});
-</script>
-<script>
-// Liquid glass: pointer highlight, canopy parallax, lens refraction (Chromium only).
-(function(){
-  var reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  render();
+  setTimeout(function(){render();setInterval(render,60000);},(60-new Date().getSeconds())*1000+200);
+  doc.addEventListener('visibilitychange',function(){if(!doc.hidden)render();});
+});
 
-  // Specular highlight follows the pointer on desktop.
-  if(matchMedia('(hover: hover) and (pointer: fine)').matches){
-    var raf=0,last=null;
-    addEventListener('pointermove',function(e){
-      last=e;if(raf)return;
-      raf=requestAnimationFrame(function(){
-        raf=0;
-        var el=last.target&&last.target.closest&&last.target.closest('.glass');
-        if(!el)return;
-        var r=el.getBoundingClientRect();
-        el.style.setProperty('--mx',(last.clientX-r.left).toFixed(1)+'px');
-        el.style.setProperty('--my',(last.clientY-r.top).toFixed(1)+'px');
+/* ==========================================================================
+   Navigation
+   ========================================================================== */
+var menuOpen=false,formFocus=false,updateBar=function(){};
+safe('nav',function(){
+  var btn=$('.hamburger'),links=$('#navlinks');if(!btn||!links)return;
+  function set(open){
+    menuOpen=open;links.classList.toggle('open',open);
+    btn.setAttribute('aria-expanded',String(open));
+    btn.setAttribute('aria-label',open?'Navigation schliessen':'Navigation öffnen');
+    updateBar();
+  }
+  btn.addEventListener('click',function(){set(!menuOpen);});
+  links.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+  doc.addEventListener('keydown',function(e){if(e.key==='Escape'&&menuOpen){set(false);btn.focus();}});
+  doc.addEventListener('click',function(e){if(menuOpen&&!e.target.closest('.nav'))set(false);});
+
+  // gleitende Markierung für den aktiven Bereich
+  var pill=$('.nav-pill',links),anchors=$$('#navlinks>a[href^="#"]'),active=null;
+  function place(){
+    if(!pill)return;
+    if(!active||getComputedStyle(pill).display==='none'){links.classList.remove('has-pill');return;}
+    links.style.setProperty('--px',active.offsetLeft+'px');
+    links.style.setProperty('--pw',active.offsetWidth+'px');
+    links.classList.add('has-pill');
+  }
+  function activate(a){
+    if(a===active)return;
+    anchors.forEach(function(x){if(x===a)x.setAttribute('aria-current','true');else x.removeAttribute('aria-current');});
+    active=a;place();
+  }
+  if('IntersectionObserver' in window){
+    var map=new Map();
+    anchors.forEach(function(a){var s=doc.getElementById(a.getAttribute('href').slice(1));if(s)map.set(s,a);});
+    var visible=new Set();
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting)visible.add(en.target);else visible.delete(en.target);});
+      var best=null;map.forEach(function(a,s){if(visible.has(s))best=a;});
+      activate(best);
+    },{rootMargin:'-40% 0px -55% 0px'});
+    map.forEach(function(a,s){io.observe(s);});
+  }
+  window.addEventListener('resize',place,{passive:true});
+});
+
+/* ---------- Mobile Leiste unten ---------- */
+safe('bar',function(){
+  var bar=$('.mobile-actions'),resv=$('#reservation');if(!bar)return;
+  var ticking=0;
+  updateBar=function(){
+    var past=resv?resv.getBoundingClientRect().top<window.innerHeight*0.92:false;
+    var hide=menuOpen||formFocus||past;
+    bar.classList.toggle('is-hidden',hide);
+    if(hide)bar.setAttribute('inert','');else bar.removeAttribute('inert');
+  };
+  window.addEventListener('scroll',function(){if(!ticking)ticking=requestAnimationFrame(function(){ticking=0;updateBar();});},{passive:true});
+  window.addEventListener('resize',updateBar,{passive:true});
+  updateBar();
+});
+
+/* ==========================================================================
+   Speisekarten: lokale PDF bevorzugen, sonst funktionierender Ersatzlink
+   Neue Karten einfach mit demselben Dateinamen hochladen (z. B. wochenmenu.pdf).
+   ========================================================================== */
+safe('pdf',function(){
+  var http=/^https?:$/.test(location.protocol),cache={};
+  function check(file){
+    if(cache[file])return cache[file];
+    var key='linde-pdf:'+file;
+    try{var v=sessionStorage.getItem(key);if(v)return (cache[file]=Promise.resolve(v==='1'));}catch(e){}
+    cache[file]=fetch(file,{method:'HEAD',cache:'no-store'}).then(function(r){
+      var ok=r.ok&&/pdf/i.test(r.headers.get('content-type')||'');
+      try{sessionStorage.setItem(key,ok?'1':'0');}catch(e){}
+      return ok;
+    }).catch(function(){return false;});
+    return cache[file];
+  }
+  $$('a[data-local]').forEach(function(a){
+    var file=a.getAttribute('data-local'),href=a.getAttribute('href');
+    var fallback=a.getAttribute('data-fallback')||(href!==file?href:null);
+    var resolved;// undefined = noch nicht geprüft
+    function warm(){
+      if(!http||resolved!==undefined)return;
+      check(file).then(function(ok){resolved=ok?file:fallback;if(resolved)a.setAttribute('href',resolved);});
+    }
+    a.addEventListener('pointerenter',warm,{passive:true});
+    a.addEventListener('touchstart',warm,{passive:true});
+    a.addEventListener('focus',warm);
+    a.addEventListener('click',function(e){
+      if(!http||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+      if(resolved!==undefined){
+        if(resolved)return; // normale Navigation mit geprüftem Link
+        e.preventDefault();toast('Diese Karte ist im Moment nicht verfügbar. Rufen Sie uns gerne an: 032 675 01 12.');return;
+      }
+      e.preventDefault();
+      var w=null;try{w=window.open('about:blank','_blank');}catch(x){}
+      check(file).then(function(ok){
+        resolved=ok?file:fallback;
+        if(resolved){
+          a.setAttribute('href',resolved);
+          var url=new URL(resolved,location.href).href;
+          if(w&&!w.closed){try{w.opener=null;}catch(x){}w.location.href=url;}else location.href=url;
+        }else{
+          if(w&&!w.closed)w.close();
+          toast('Diese Karte ist im Moment nicht verfügbar. Rufen Sie uns gerne an: 032 675 01 12.');
+        }
       });
-    },{passive:true});
-  }
+    });
+  });
+});
 
-  // Leaves drift slowly against the scroll so the glass has something to bend.
-  var leaves=document.querySelector('.canopy-leaves');
-  if(leaves&&!reduceMotion){
-    var tick=0;
-    var move=function(){
-      tick=0;
-      var max=document.documentElement.scrollHeight-innerHeight;
-      var p=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
-      leaves.style.transform='translate3d(0,'+(-p*15).toFixed(3)+'vh,0)';
-    };
-    addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(move);},{passive:true});
-    move();
+/* ==========================================================================
+   Galerie: ausgeglichene Reihen, natürliche Bildproportionen
+   ========================================================================== */
+safe('gallery',function(){
+  var gal=$('[data-gallery]');if(!gal)return;
+  var figs=$$('figure',gal);if(!figs.length)return;
+  var lastKey='',queued=0;
+  function ar(f){return parseFloat(f.style.getPropertyValue('--ar'))||1.5;}
+  function partition(ars,k){
+    var n=ars.length,pre=[0],i,j,p;
+    for(i=0;i<n;i++)pre.push(pre[i]+ars[i]);
+    var avg=pre[n]/k,dp=[],cut=[];
+    for(j=0;j<=k;j++){dp.push([]);cut.push([]);for(i=0;i<=n;i++){dp[j].push(Infinity);cut[j].push(0);}}
+    dp[0][0]=0;
+    for(j=1;j<=k;j++)for(i=j;i<=n;i++)for(p=j-1;p<i;p++){
+      var s=pre[i]-pre[p],c=dp[j-1][p]+(s-avg)*(s-avg);
+      if(c<dp[j][i]){dp[j][i]=c;cut[j][i]=p;}
+    }
+    var rows=[];i=n;for(j=k;j>0;j--){p=cut[j][i];rows.unshift([p,i]);i=p;}
+    return rows;
   }
+  function layout(){
+    queued=0;
+    var W=gal.clientWidth;if(!W)return;
+    var target=W<560?125:W<900?210:280;
+    var ars=figs.map(ar),total=ars.reduce(function(a,b){return a+b;},0);
+    var k=Math.max(1,Math.min(figs.length,Math.round(total*target/W)));
+    var rows=partition(ars,k),key=rows.map(function(r){return r.join('-');}).join('|');
+    if(key===lastKey)return;lastKey=key;
+    var frag=doc.createDocumentFragment();
+    rows.forEach(function(r){
+      var row=doc.createElement('div');row.className='g-row';
+      for(var i=r[0];i<r[1];i++)row.appendChild(figs[i]);
+      frag.appendChild(row);
+    });
+    gal.textContent='';gal.appendChild(frag);gal.classList.add('is-justified');
+  }
+  function schedule(){if(!queued)queued=requestAnimationFrame(layout);}
+  figs.forEach(function(f){
+    var img=$('img',f);if(!img)return;
+    function real(){
+      if(!img.naturalWidth)return;
+      var r=img.naturalWidth/img.naturalHeight;
+      if(Math.abs(r-ar(f))>0.01){f.style.setProperty('--ar',r.toFixed(4));schedule();}
+    }
+    if(img.complete)real();else img.addEventListener('load',real,{once:true});
+  });
+  layout();
+  if('ResizeObserver' in window)new ResizeObserver(schedule).observe(gal);
+  else window.addEventListener('resize',schedule,{passive:true});
+});
 
-  // Real refraction at the edges of the floating bars. Only Chromium renders
-  // SVG filters as backdrop-filter; Safari and Firefox keep the frosted glass.
+/* proportions of the single event photo */
+safe('about-photo',function(){
+  var img=$('.about-photo img');if(!img)return;
+  function real(){if(img.naturalWidth)img.style.setProperty('--ar',(img.naturalWidth/img.naturalHeight).toFixed(4));}
+  if(img.complete)real();else img.addEventListener('load',real,{once:true});
+});
+
+/* ==========================================================================
+   Vollbild-Galerie: Tastatur, Wischen, Zähler
+   ========================================================================== */
+safe('lightbox',function(){
+  var dlg=$('#photo-dialog');if(!dlg||typeof dlg.showModal!=='function')return;
+  var img=$('#lb-img'),cap=$('#lb-cap'),count=$('#lb-count'),fig=$('.lb-figure',dlg);
+  var items=[],idx=0,dragged=false;
+  function list(){items=$$('img[data-lightbox]');}
+  function src(i){var el=items[i];return el.currentSrc||el.getAttribute('src');}
+  function preload(i){var n=items.length;[i+1,i-1].forEach(function(k){var j=(k+n)%n;var p=new Image();p.decoding='async';p.src=src(j);});}
+  function show(i,dir){
+    var n=items.length;idx=(i+n)%n;
+    var el=items[idx];
+    img.src=src(idx);img.alt=el.alt;cap.textContent=el.alt;
+    count.textContent=(idx+1)+' / '+n;
+    if(dir&&!reduceMotion&&img.animate){
+      img.animate([{opacity:0,transform:'translateX('+(dir*48)+'px) scale(.98)'},{opacity:1,transform:'none'}],{duration:340,easing:'cubic-bezier(.22,.8,.24,1)'});
+    }
+    preload(idx);
+  }
+  function open(i){
+    list();if(!items.length)return;
+    show(i,0);dlg.showModal();root.classList.add('lb-open');
+  }
+  function close(){
+    if(!dlg.open)return;
+    if(reduceMotion){dlg.close();return;}
+    dlg.classList.add('closing');
+    setTimeout(function(){dlg.classList.remove('closing');dlg.close();},190);
+  }
+  dlg.addEventListener('close',function(){root.classList.remove('lb-open');img.style.transform='';});
+  dlg.addEventListener('cancel',function(e){e.preventDefault();close();});
+  $$('[data-open-photo]').forEach(function(b){
+    b.addEventListener('click',function(){list();var i=items.indexOf($('img',b));open(i<0?0:i);});
+  });
+  $('.lb-close',dlg).addEventListener('click',close);
+  $('.lb-prev',dlg).addEventListener('click',function(){show(idx-1,-1);});
+  $('.lb-next',dlg).addEventListener('click',function(){show(idx+1,1);});
+  dlg.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();show(idx-1,-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();show(idx+1,1);}
+  });
+  dlg.addEventListener('click',function(e){
+    if(dragged){dragged=false;return;}
+    if(!e.target.closest('.lb-img,.lb-btn,.lb-count,.lb-cap'))close();
+  });
+  // Wischen: links/rechts blättern, nach unten schliessen
+  var sx=0,sy=0,st=0,dx=0,dy=0,pid=null,axis='';
+  fig.addEventListener('pointerdown',function(e){
+    if(e.pointerType==='mouse'&&e.button!==0)return;
+    pid=e.pointerId;sx=e.clientX;sy=e.clientY;st=performance.now();dx=dy=0;axis='';dragged=false;
+  });
+  fig.addEventListener('pointermove',function(e){
+    if(e.pointerId!==pid)return;
+    dx=e.clientX-sx;dy=e.clientY-sy;
+    if(!axis&&Math.hypot(dx,dy)>8){axis=Math.abs(dx)>Math.abs(dy)?'x':'y';try{fig.setPointerCapture(pid);}catch(x){}}
+    if(axis==='x')img.style.transform='translateX('+dx+'px)';
+    else if(axis==='y'&&dy>0)img.style.transform='translateY('+dy+'px) scale('+Math.max(.86,1-dy/1400)+')';
+  });
+  function end(e){
+    if(e.pointerId!==pid)return;pid=null;
+    if(!axis)return;
+    dragged=true;
+    var v=Math.abs(dx)/Math.max(1,performance.now()-st);
+    if(axis==='x'&&(Math.abs(dx)>70||v>.5)){img.style.transform='';show(idx+(dx<0?1:-1),dx<0?1:-1);}
+    else if(axis==='y'&&dy>110){close();}
+    else if(img.animate&&!reduceMotion){
+      var from=img.style.transform;img.style.transform='';
+      img.animate([{transform:from||'none'},{transform:'none'}],{duration:320,easing:'cubic-bezier(.34,1.42,.64,1)'});
+    }else img.style.transform='';
+    setTimeout(function(){dragged=false;},50);
+  }
+  fig.addEventListener('pointerup',end);
+  fig.addEventListener('pointercancel',end);
+});
+
+/* ==========================================================================
+   Tischreservation
+   ========================================================================== */
+safe('booking',function(){
+  var form=$('#booking');if(!form)return;
+  var date=form.elements.date,info=$('#date-info'),statusEl=$('#status'),slotsEl=$('#time-slots');
+  var strip=$('.date-strip',form),guests=form.elements.guests,summary=$('#summary'),lastSubmitter=null;
+
+  function range(a,b){var out=[];for(var n=a;n<=b;n+=30)out.push(hm(n));return out;}
+  function groupsFor(iso){
+    var d=isoDow(iso);if(d===2||isClosedDate(iso))return [];
+    var m=iso===todayCH()?nowMinutes():-1;
+    return (REQUEST_TIMES[d]||[]).map(function(g){
+      return [g[0],range(g[1],g[2]).filter(function(s){var t=toMin(s);return t>m&&!inRanges(NO_KITCHEN[d],t);})];
+    }).filter(function(g){return g[1].length;});
+  }
+  function err(msg){date.setCustomValidity(msg);info.textContent=msg;info.dataset.error='true';}
+
+  /* Datumsleiste: die nächsten 14 Tage */
+  var builtFor='';
+  function buildStrip(){
+    if(!strip)return;var today=todayCH();if(builtFor===today)return;builtFor=today;
+    strip.textContent='';
+    for(var i=0;i<14;i++){
+      var iso=addDays(today,i),d=isoDow(iso),p=isoParts(iso);
+      var closed=d===2||isClosedDate(iso),none=!closed&&!groupsFor(iso).length;
+      var b=doc.createElement('button');b.type='button';b.className='day';b.dataset.date=iso;
+      b.setAttribute('aria-pressed','false');
+      var top=i===0?'Heute':i===1?'Morgen':DAYS_S[d];
+      var bottom=closed?(d===2?'Ruhetag':'geschlossen'):MONTHS_S[p[1]-1];
+      b.innerHTML='<small></small><b></b><small></small>';
+      b.children[0].textContent=top;b.children[1].textContent=p[2]+'.';b.children[2].textContent=bottom;
+      b.setAttribute('aria-label',longDate(iso)+(closed?(d===2?', Ruhetag':', geschlossen'):none?', keine Anfragezeiten mehr':''));
+      if(closed||none)b.disabled=true;
+      strip.appendChild(b);
+    }
+    strip.hidden=false;
+    var lbl=$('.date-other span',form);if(lbl)lbl.textContent='Anderes Datum';
+  }
+  function syncStrip(scroll){
+    if(!strip)return;
+    $$('.day',strip).forEach(function(b){
+      var on=b.dataset.date===date.value;b.setAttribute('aria-pressed',String(on));
+      if(on&&scroll){var l=b.offsetLeft-strip.offsetLeft-8;strip.scrollTo({left:Math.max(0,l),behavior:reduceMotion?'auto':'smooth'});}
+    });
+  }
+  if(strip)strip.addEventListener('click',function(e){
+    var b=e.target.closest('.day');if(!b||b.disabled)return;
+    date.value=b.dataset.date;date.dispatchEvent(new Event('change',{bubbles:true}));
+  });
+
+  function updateTimes(){
+    buildStrip();
+    var prev=(form.querySelector('input[name="time"]:checked')||{}).value;
+    slotsEl.textContent='';date.min=todayCH();date.setCustomValidity('');info.dataset.error='false';
+    if(!date.value){info.textContent='Bitte wählen Sie zuerst ein Datum. Dienstag ist Ruhetag.';return;}
+    if(date.value<date.min){err('Bitte wählen Sie ein zukünftiges Datum.');return;}
+    var d=isoDow(date.value);
+    if(d===2){err('Dienstag ist Ruhetag. Bitte wählen Sie einen anderen Tag.');return;}
+    if(isClosedDate(date.value)){err('An diesem Tag ist das Restaurant geschlossen. Bitte wählen Sie einen anderen Tag.');return;}
+    var groups=groupsFor(date.value);
+    if(!groups.length){err('Für heute sind keine weiteren Anfragezeiten vorhanden. Bitte wählen Sie einen anderen Tag.');return;}
+    groups.forEach(function(g){
+      var group=doc.createElement('div');group.className='time-group';
+      var title=doc.createElement('div');title.className='time-title';title.textContent=g[0];group.appendChild(title);
+      var grid=doc.createElement('div');grid.className='time-grid';
+      g[1].forEach(function(slot){
+        var lab=doc.createElement('label');lab.className='time-choice';
+        var r=doc.createElement('input');r.type='radio';r.name='time';r.value=slot;r.required=true;r.checked=slot===prev;
+        var sp=doc.createElement('span');sp.textContent=slot;
+        lab.appendChild(r);lab.appendChild(sp);grid.appendChild(lab);
+      });
+      group.appendChild(grid);slotsEl.appendChild(group);
+    });
+    info.textContent=d===0
+      ?'Sonntag 14:00–17:00 Uhr keine warme Küche. Die Reservation wird vom Restaurant bestätigt.'
+      :'Wählen Sie Ihre gewünschte Uhrzeit. Die Reservation wird vom Restaurant bestätigt.';
+  }
+  function updateSummary(){
+    if(!summary)return;
+    var t=form.querySelector('input[name="time"]:checked');
+    var g=parseInt(guests.value,10);
+    if(!date.value||date.validationMessage||!t||!(g>=1)){summary.hidden=true;return;}
+    summary.textContent='Ihre Anfrage: '+longDate(date.value,false)+' · '+t.value+' Uhr · '+g+(g===1?' Person':' Personen');
+    summary.hidden=false;
+  }
+  function stepState(){
+    var v=parseInt(guests.value,10)||0;
+    $$('.stepper [data-step]',form).forEach(function(b){
+      var s=+b.dataset.step;b.disabled=(s<0&&v<=+guests.min)||(s>0&&v>=+guests.max);
+    });
+  }
+  $$('.stepper [data-step]',form).forEach(function(b){
+    b.addEventListener('click',function(){
+      var v=(parseInt(guests.value,10)||0)+(+b.dataset.step);
+      guests.value=Math.min(+guests.max,Math.max(+guests.min,v));
+      stepState();updateSummary();
+    });
+  });
+  guests.addEventListener('input',function(){stepState();updateSummary();});
+
+  date.addEventListener('change',function(){updateTimes();syncStrip(true);updateSummary();});
+  slotsEl.addEventListener('change',updateSummary);
+  updateTimes();syncStrip(false);stepState();updateSummary();
+
+  form.addEventListener('focusin',function(e){if(e.target.matches('input:not([type=radio]),textarea')){formFocus=true;updateBar();}});
+  form.addEventListener('focusout',function(){formFocus=false;setTimeout(updateBar,60);});
+
+  var ev=$('[data-event]');
+  if(ev)ev.addEventListener('click',function(){if(!form.elements.notes.value)form.elements.notes.value='Anfrage für einen Anlass: ';});
+
+  $$('button[type=submit]',form).forEach(function(b){b.addEventListener('click',function(){lastSubmitter=b;});});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();updateTimes();syncStrip(false);
+    if(!form.reportValidity())return;
+    var data=new FormData(form);
+    var p=String(data.get('date')).split('-'),y=p[0],m=p[1],d=p[2];
+    var subject='Tischreservation Linde – '+d+'.'+m+'.'+y;
+    var message=['Guten Tag liebes Linde-Team','','Ich möchte gerne einen Tisch anfragen.','Name: '+data.get('name'),'Datum: '+d+'.'+m+'.'+y,'Uhrzeit: '+data.get('time'),'Personen: '+data.get('guests'),'Telefon: '+(data.get('phone')||'–'),'Wünsche / Anlass: '+(data.get('notes')||'–'),'','Bitte bestätigen Sie mir die Reservation.','Vielen Dank!'].join('\n');
+    var sub=e.submitter||lastSubmitter;
+    var channel=(sub&&sub.dataset.channel)||'email';
+    var url=channel==='whatsapp'
+      ?'https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(message)
+      :'mailto:'+CONTACT.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);
+    statusEl.textContent='Ihre Anfrage ist vorbereitet. Bitte senden Sie die Nachricht in Ihrer App ab. Die Reservation gilt erst nach unserer Bestätigung.';
+    window.location.href=url;
+  });
+});
+
+/* ==========================================================================
+   Einblendungen beim Scrollen, Parallax
+   ========================================================================== */
+safe('reveal',function(){
+  var els=$$('[data-reveal]');
+  if(reduceMotion||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{rootMargin:'0px 0px -6% 0px',threshold:.06});
+  els.forEach(function(el){io.observe(el);});
+});
+safe('parallax',function(){
+  if(reduceMotion)return;
+  var leaves=$('.canopy-leaves'),hero=$('.hero-photo'),tick=0;
+  function frame(){
+    tick=0;var y=window.scrollY||0;
+    if(leaves){var max=root.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,y/max)):0;leaves.style.transform='translate3d(0,'+(-p*15).toFixed(3)+'vh,0)';}
+    if(hero&&y<1200){var q=Math.min(1,y/900);hero.style.transform='translate3d(0,'+(y*.06).toFixed(1)+'px,0) scale('+(1-q*.025).toFixed(4)+')';}
+  }
+  window.addEventListener('scroll',function(){if(!tick)tick=requestAnimationFrame(frame);},{passive:true});
+  frame();
+});
+
+/* ==========================================================================
+   Glas: Lichtreflex folgt dem Zeiger, echte Lichtbrechung in Chromium
+   ========================================================================== */
+safe('specular',function(){
+  if(!window.matchMedia('(hover: hover) and (pointer: fine)').matches)return;
+  var raf=0,last=null;
+  window.addEventListener('pointermove',function(e){
+    last=e;if(raf)return;
+    raf=requestAnimationFrame(function(){
+      raf=0;var el=last.target&&last.target.closest&&last.target.closest('.glass');if(!el)return;
+      var r=el.getBoundingClientRect();
+      el.style.setProperty('--mx',(last.clientX-r.left).toFixed(1)+'px');
+      el.style.setProperty('--my',(last.clientY-r.top).toFixed(1)+'px');
+    });
+  },{passive:true});
+});
+safe('refraction',function(){
   var brands=(navigator.userAgentData&&navigator.userAgentData.brands)||[];
-  var chromium=brands.some(function(b){return /Chromium/i.test(b.brand);});
-  if(!chromium||matchMedia('(prefers-reduced-transparency: reduce)').matches||!window.ResizeObserver)return;
-  var defs=document.querySelector('#lg-defs defs');
-  var lenses=[].slice.call(document.querySelectorAll('[data-lens]'));
-  if(!defs||!lenses.length)return;
-  var NS='http://www.w3.org/2000/svg';
-  var canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');
-
-  // Displacement map for a rounded rectangle: neutral in the middle,
-  // bending light inwards along a bezel of width b.
+  if(!brands.some(function(b){return /Chromium/i.test(b.brand);}))return;
+  if(window.matchMedia('(prefers-reduced-transparency: reduce)').matches||!window.ResizeObserver)return;
+  var defs=$('#lg-defs defs'),lenses=$$('[data-lens]');if(!defs||!lenses.length)return;
+  var NS='http://www.w3.org/2000/svg',canvas=doc.createElement('canvas'),ctx=canvas.getContext('2d');
   function lensMap(w,h,r,b){
     canvas.width=w;canvas.height=h;
     var img=ctx.createImageData(w,h),d=img.data,hw=w/2,hh=h/2;
-    for(var y=0;y<h;y++){
-      for(var x=0;x<w;x++){
-        var px=x+.5-hw,py=y+.5-hh;
-        var qx=Math.abs(px)-(hw-r),qy=Math.abs(py)-(hh-r);
-        var nx,ny,sd;
-        if(qx>0&&qy>0){var l=Math.hypot(qx,qy)||1;sd=l-r;nx=qx/l;ny=qy/l;}
-        else{sd=Math.max(qx,qy)-r;if(qx>qy){nx=1;ny=0;}else{nx=0;ny=1;}}
-        var dist=-sd,vx=0,vy=0;
-        if(dist<b){
-          var t=1-Math.max(dist,0)/b;
-          var m=t*t*(1.6-.6*t);
-          vx=-nx*(px<0?-1:1)*m;
-          vy=-ny*(py<0?-1:1)*m;
-        }
-        var i=(y*w+x)*4;
-        d[i]=Math.round(128+vx*127);
-        d[i+1]=Math.round(128+vy*127);
-        d[i+2]=128;d[i+3]=255;
-      }
+    for(var y=0;y<h;y++)for(var x=0;x<w;x++){
+      var px=x+.5-hw,py=y+.5-hh,qx=Math.abs(px)-(hw-r),qy=Math.abs(py)-(hh-r),nx,ny,sd;
+      if(qx>0&&qy>0){var l=Math.hypot(qx,qy)||1;sd=l-r;nx=qx/l;ny=qy/l;}
+      else{sd=Math.max(qx,qy)-r;if(qx>qy){nx=1;ny=0;}else{nx=0;ny=1;}}
+      var dist=-sd,vx=0,vy=0;
+      if(dist<b){var t=1-Math.max(dist,0)/b,m=t*t*(1.6-.6*t);vx=-nx*(px<0?-1:1)*m;vy=-ny*(py<0?-1:1)*m;}
+      var i=(y*w+x)*4;d[i]=Math.round(128+vx*127);d[i+1]=Math.round(128+vy*127);d[i+2]=128;d[i+3]=255;
     }
-    ctx.putImageData(img,0,0);
-    return canvas.toDataURL();
+    ctx.putImageData(img,0,0);return canvas.toDataURL();
   }
-
-  var filters=new Map();
+  var state=new Map();
   lenses.forEach(function(el,n){
-    var id='lg-lens-'+n;
-    var f=document.createElementNS(NS,'filter');
-    f.setAttribute('id',id);
-    f.setAttribute('x','0');f.setAttribute('y','0');
-    f.setAttribute('width','100%');f.setAttribute('height','100%');
+    var id='lg-lens-'+n,f=doc.createElementNS(NS,'filter');
+    f.setAttribute('id',id);f.setAttribute('x','0');f.setAttribute('y','0');f.setAttribute('width','100%');f.setAttribute('height','100%');
     f.setAttribute('color-interpolation-filters','sRGB');
-    f.innerHTML='<feGaussianBlur in="SourceGraphic" stdDeviation="4" result="soft"/>'+
-      '<feImage result="map" x="0" y="0" preserveAspectRatio="none"/>'+
-      '<feDisplacementMap in="soft" in2="map" scale="44" xChannelSelector="R" yChannelSelector="G" result="bent"/>'+
-      '<feColorMatrix in="bent" type="saturate" values="1.8"/>';
+    var small=el.classList.contains('expand');
+    f.innerHTML='<feGaussianBlur in="SourceGraphic" stdDeviation="'+(small?2:4)+'" result="soft"/><feImage result="map" x="0" y="0" preserveAspectRatio="none"/><feDisplacementMap in="soft" in2="map" scale="'+(small?26:44)+'" xChannelSelector="R" yChannelSelector="G" result="bent"/><feColorMatrix in="bent" type="saturate" values="1.8"/>';
     defs.appendChild(f);
-    filters.set(el,{f:f,img:f.querySelector('feImage'),id:id,w:0,h:0});
+    state.set(el,{img:f.querySelector('feImage'),id:id,w:0,h:0});
   });
-
   function update(el){
-    var s=filters.get(el);if(!s)return;
+    var s=state.get(el);if(!s)return;
     var w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);
-    if(!w||!h||(w===s.w&&h===s.h))return;
-    s.w=w;s.h=h;
-    var r=parseFloat(getComputedStyle(el).borderTopLeftRadius)||0;
-    r=Math.min(r,w/2,h/2);
-    var b=Math.min(parseFloat(el.dataset.lens)||20,h/2);
-    s.img.setAttribute('width',w);s.img.setAttribute('height',h);
-    s.img.setAttribute('href',lensMap(w,h,r,b));
+    if(!w||!h||(w===s.w&&h===s.h))return;s.w=w;s.h=h;
+    var r=parseFloat(getComputedStyle(el).borderTopLeftRadius)||0;r=Math.min(r,w/2,h/2);
+    var b=Math.min(parseFloat(el.getAttribute('data-lens'))||20,h/2);
+    s.img.setAttribute('width',w);s.img.setAttribute('height',h);s.img.setAttribute('href',lensMap(w,h,r,b));
     el.style.setProperty('--lens','url(#'+s.id+')');
   }
+  function start(){
+    var ro=new ResizeObserver(function(es){es.forEach(function(e){update(e.target);});});
+    lenses.forEach(function(el){ro.observe(el);});
+    root.classList.add('lg-refract');
+  }
+  if('requestIdleCallback' in window)requestIdleCallback(start,{timeout:1500});else setTimeout(start,300);
+});
 
-  var ro=new ResizeObserver(function(entries){entries.forEach(function(e){update(e.target);});});
-  lenses.forEach(function(el){ro.observe(el);update(el);});
-  document.documentElement.classList.add('lg-refract');
 })();
-</script></body></html>
+</script>
+</body>
+</html>
