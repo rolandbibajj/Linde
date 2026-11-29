@@ -93,37 +93,44 @@ p{text-wrap:pretty}
 .l6{--c:#e2b552;--o:.24;--rot:68deg;width:clamp(100px,11vw,190px);top:64%;left:7%;--ld:.3s}
 @keyframes leaf-in{from{opacity:0;transform:rotate(calc(var(--rot) - 9deg)) scale(.94)}to{opacity:var(--o);transform:rotate(var(--rot))}}
 
-/* ---------- Opening animation (once per visit) ---------- */
-html.is-opening{--intro:1.8s}
+/* ---------- Opening animation (once per visit) ----------
+   0.2–3.3s  logo builds up slowly · 3.6s  iris opens, logo flies into the navigation · ~5.1s  done */
+@property --iris{syntax:'<length>';inherits:false;initial-value:-120px}
+html.is-opening{--intro:3.75s}
 .splash{display:none}
-.is-opening .splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;cursor:pointer;background:radial-gradient(70vmax 60vmax at 50% 42%,#f7f5e9 0%,#e9efdc 62%,#dee7cf 100%);animation:splash-out .55s 1.85s var(--ease) forwards}
+.is-opening .splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;cursor:pointer;animation:splash-out .5s 5.6s forwards}
 .splash.out{animation:splash-out .35s var(--ease) forwards}
-.splash-logo{width:min(64vw,320px);animation:logo-out .55s 1.85s var(--ease) forwards}
+.splash-bg{position:absolute;inset:0;background:radial-gradient(70vmax 60vmax at 50% 46%,#f7f5e9 0%,#e9efdc 62%,#dee7cf 100%);-webkit-mask:radial-gradient(circle at 50% 46%,transparent var(--iris),#000 calc(var(--iris) + 110px));mask:radial-gradient(circle at 50% 46%,transparent var(--iris),#000 calc(var(--iris) + 110px));transition:--iris 1.35s cubic-bezier(.5,0,.3,1)}
+.splash.open .splash-bg{--iris:80vmax}
+.splash-logo{position:relative;width:min(64vw,320px);will-change:transform}
+.splash-logo::after{content:"";position:absolute;inset:-30% -20%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgb(255 255 255 / .9),transparent);opacity:0;animation:halo 1.6s 2.6s ease-in-out forwards}
 .splash svg{display:block;width:100%;height:auto;overflow:visible}
 .splash svg *{transform-box:fill-box}
-.splash svg>g:first-of-type>path:nth-child(-n+2){-webkit-clip-path:inset(0 100% 0 0);clip-path:inset(0 100% 0 0);animation:wipe .85s cubic-bezier(.65,0,.35,1) forwards}
-.splash svg>g:first-of-type>path:nth-child(2){animation-delay:.12s}
-.splash svg>g:first-of-type>path:nth-child(n+3){opacity:0;transform-origin:50% 100%;animation:letter .6s var(--ease) forwards}
-.splash svg>g:first-of-type>path:nth-child(3){animation-delay:.35s}
-.splash svg>g:first-of-type>path:nth-child(4){animation-delay:.42s}
-.splash svg>g:first-of-type>path:nth-child(5){animation-delay:.49s}
-.splash svg>g:first-of-type>path:nth-child(6){animation-delay:.56s}
-.splash svg>g:first-of-type>path:nth-child(7){animation-delay:.63s}
-.splash svg>g:nth-of-type(2){opacity:0;transform-origin:20% 100%;transform:scale(.3) rotate(-28deg);animation:leaf-pop .75s .8s var(--spring) forwards}
-.splash svg>g:nth-of-type(2)>circle{transform-origin:center;transform:scale(0);animation:pop .4s var(--spring) forwards}
-.splash svg>g:nth-of-type(2)>circle:nth-of-type(1){animation-delay:1s}
-.splash svg>g:nth-of-type(2)>circle:nth-of-type(2){animation-delay:1.05s}
-.splash svg>g:nth-of-type(2)>circle:nth-of-type(3){animation-delay:1.1s}
-.splash svg>g:nth-of-type(2)>circle:nth-of-type(4){animation-delay:1.15s}
-.splash svg>g:nth-of-type(2)>circle:nth-of-type(5){animation-delay:1.2s}
-.splash svg>text{opacity:0;animation:fade-in .55s 1.15s ease forwards}
+.splash svg>g:first-of-type>path:nth-child(-n+2){-webkit-clip-path:inset(0 100% 0 0);clip-path:inset(0 100% 0 0);animation:wipe 1.5s .2s cubic-bezier(.65,0,.35,1) forwards}
+.splash svg>g:first-of-type>path:nth-child(2){animation-delay:.45s}
+.splash svg>g:first-of-type>path:nth-child(n+3){opacity:0;transform-origin:50% 100%;animation:letter 1s var(--ease) forwards}
+.splash svg>g:first-of-type>path:nth-child(3){animation-delay:.75s}
+.splash svg>g:first-of-type>path:nth-child(4){animation-delay:.89s}
+.splash svg>g:first-of-type>path:nth-child(5){animation-delay:1.03s}
+.splash svg>g:first-of-type>path:nth-child(6){animation-delay:1.17s}
+.splash svg>g:first-of-type>path:nth-child(7){animation-delay:1.31s}
+.splash svg>g:nth-of-type(2){opacity:0;transform-origin:20% 100%;transform:scale(.3) rotate(-28deg);animation:leaf-pop 1.15s 1.7s var(--spring) forwards}
+.splash svg>g:nth-of-type(2)>circle{transform-origin:center;transform:scale(0);animation:pop .55s var(--spring) forwards}
+.splash svg>g:nth-of-type(2)>circle:nth-of-type(1){animation-delay:2.1s}
+.splash svg>g:nth-of-type(2)>circle:nth-of-type(2){animation-delay:2.19s}
+.splash svg>g:nth-of-type(2)>circle:nth-of-type(3){animation-delay:2.28s}
+.splash svg>g:nth-of-type(2)>circle:nth-of-type(4){animation-delay:2.37s}
+.splash svg>g:nth-of-type(2)>circle:nth-of-type(5){animation-delay:2.46s}
+.splash svg>text{opacity:0;letter-spacing:4px;animation:sub-in .95s 2.45s var(--ease) forwards}
+.is-opening .nav .logo{animation:logo-show .3s both;animation-delay:var(--logo-at,4.75s)}
 @keyframes wipe{to{-webkit-clip-path:inset(0 0 0 0);clip-path:inset(0 0 0 0)}}
 @keyframes letter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes leaf-pop{to{opacity:1;transform:none}}
 @keyframes pop{to{transform:scale(1)}}
-@keyframes fade-in{to{opacity:1}}
+@keyframes sub-in{to{opacity:1;letter-spacing:.2px}}
+@keyframes halo{50%{opacity:.8}to{opacity:0}}
 @keyframes splash-out{to{opacity:0;visibility:hidden}}
-@keyframes logo-out{to{transform:scale(1.06)}}
+@keyframes logo-show{from{opacity:0}to{opacity:1}}
 
 /* ---------- Liquid glass ---------- */
 .glass{position:relative;isolation:isolate;border-radius:var(--r-xl);box-shadow:var(--shadow);--glow:0;transition:--glow .6s var(--ease)}
@@ -654,8 +661,8 @@ Ort ist freiwillig. Datum im Format JJJJ-MM-TT. Anführungszeichen im Text als \
 <button aria-controls="navlinks" aria-expanded="false" aria-label="Navigation öffnen" class="hamburger" type="button"><span></span><span></span></button>
 </nav>
 </header>
-<div aria-hidden="true" class="splash" id="splash"><div class="splash-logo"></div></div>
-<script>(function(){var s=document.getElementById('splash');if(!document.documentElement.classList.contains('is-opening')){s.parentNode.removeChild(s);return;}var l=document.querySelector('.nav .logo svg');if(l){var c=l.cloneNode(true);c.removeAttribute('role');c.removeAttribute('aria-label');s.firstChild.appendChild(c);}})();</script>
+<div aria-hidden="true" class="splash" id="splash"><div class="splash-bg"></div><div class="splash-logo"></div></div>
+<script>(function(){var s=document.getElementById('splash');if(!document.documentElement.classList.contains('is-opening')){s.parentNode.removeChild(s);return;}var l=document.querySelector('.nav .logo svg');if(l){var c=l.cloneNode(true);c.removeAttribute('role');c.removeAttribute('aria-label');s.querySelector('.splash-logo').appendChild(c);}})();</script>
 
 <main id="inhalt">
 <section aria-labelledby="hero-title" class="wrap hero" id="start">
@@ -896,19 +903,34 @@ function longDate(iso,withYear){var p=isoParts(iso);return DAYS[isoDow(iso)]+', 
 function isClosedDate(iso){return CLOSED_DATES.indexOf(iso)>=0;}
 function inRanges(ranges,m){return (ranges||[]).some(function(r){return m>=r[0]&&m<r[1];});}
 
-/* ---------- Eröffnungsanimation: entfernen, Tippen oder Taste überspringt ---------- */
+/* ---------- Eröffnungsanimation: Logo fliegt in die Navigation, Blende öffnet sich ---------- */
 safe('splash',function(){
-  var s=$('#splash');if(!s)return;var gone=false;
-  function done(){if(gone)return;gone=true;if(s.parentNode)s.parentNode.removeChild(s);}
+  var s=$('#splash');if(!s)return;
+  var logo=$('.splash-logo',s),gone=false,timers=[];
+  function later(fn,ms){timers.push(setTimeout(fn,Math.max(0,ms)));}
+  function done(){if(gone)return;gone=true;timers.forEach(clearTimeout);if(s.parentNode)s.parentNode.removeChild(s);}
+  function fly(){
+    s.classList.add('open');
+    var nav=$('.nav .logo'),a=logo.getBoundingClientRect(),b=nav&&nav.getBoundingClientRect();
+    if(b&&b.width&&logo.animate){
+      // the navigation is still 16px above its final place when the flight starts
+      var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+16+b.height/2)-(a.top+a.height/2),k=b.width/a.width;
+      logo.animate([{transform:'none'},{transform:'translate('+dx.toFixed(1)+'px,'+dy.toFixed(1)+'px) scale('+k.toFixed(3)+')'}],{duration:1100,delay:150,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'});
+      later(function(){logo.animate([{opacity:1},{opacity:0}],{duration:260,fill:'forwards'});},1180);
+    }
+    later(done,1500);
+  }
+  later(fly,3600-performance.now());
   function skip(){
     if(gone||s.classList.contains('out'))return;
-    var t=Math.min(1.8,performance.now()/1000);root.style.setProperty('--intro',t.toFixed(2)+'s');
-    s.classList.add('out');
+    timers.forEach(clearTimeout);timers=[];
+    var t=(performance.now()/1000).toFixed(2)+'s';
+    root.style.setProperty('--intro',t);root.style.setProperty('--logo-at',t);
+    s.classList.add('out');later(done,380);
   }
-  s.addEventListener('animationend',function(e){if(e.target===s)done();});
   s.addEventListener('pointerdown',skip);
   doc.addEventListener('keydown',function k(){skip();doc.removeEventListener('keydown',k);});
-  setTimeout(done,3200);
+  setTimeout(done,6000);
 });
 
 /* ---------- Toast ---------- */
