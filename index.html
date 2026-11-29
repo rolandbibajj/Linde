@@ -3,21 +3,24 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
-<title>Restaurant Pizzeria Linde · Subingen bei Solothurn</title>
-<meta content="Restaurant Pizzeria Linde in Subingen bei Solothurn: bürgerliche und mediterrane Küche, Pizza und Pasta, Wochenmenü, Bankette und Tischreservation." name="description"/>
+<title>Restaurant Pizzeria Linde in Subingen bei Solothurn</title>
+<meta content="Restaurant und Pizzeria Linde in Subingen bei Solothurn: bürgerliche und mediterrane Küche, Mittagessen mit Wochenmenü, Pizza, Bankette und Tischreservation." name="description"/>
+<!-- Adresse der Website: aktuell https://rolandbibaj.ch/ (laut CNAME im Repository). Bei einem Domainwechsel diese Zeilen und die Adressen im JSON-LD unten anpassen. -->
+<link href="https://rolandbibaj.ch/" rel="canonical"/>
 <meta content="#e7eedb" name="theme-color"/>
 <meta content="telephone=no" name="format-detection"/>
 <meta content="website" property="og:type"/>
 <meta content="Restaurant Pizzeria Linde" property="og:site_name"/>
 <meta content="Restaurant Pizzeria Linde · Subingen" property="og:title"/>
-<meta content="Bürgerliche und mediterrane Küche in Subingen. Wochenmenü, Speisekarte, Bankette und Tischreservation." property="og:description"/>
+<meta content="Bürgerliche und mediterrane Küche in Subingen bei Solothurn. Wochenmenü, Speisekarte, Bankette und Tischreservation." property="og:description"/>
+<meta content="https://rolandbibaj.ch/" property="og:url"/>
+<meta content="https://rolandbibaj.ch/restaurant-panorama.webp" property="og:image"/>
+<meta content="image/webp" property="og:image:type"/>
+<meta content="1536" property="og:image:width"/>
+<meta content="768" property="og:image:height"/>
+<meta content="Panorama des Gastraums im Restaurant Pizzeria Linde in Subingen" property="og:image:alt"/>
 <meta content="de_CH" property="og:locale"/>
-<!-- Nach dem Aufschalten ergänzen (WhatsApp und Facebook brauchen absolute Adressen):
-<link rel="canonical" href="https://IHRE-ADRESSE/">
-<meta property="og:url" content="https://IHRE-ADRESSE/">
-<meta property="og:image" content="https://IHRE-ADRESSE/og-image.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
--->
+<meta content="summary_large_image" name="twitter:card"/>
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAExElEQVRYhe2UW2yURRTH/2dm99tutxeUolyFJpSaiISyNAGk3a0hGJRGCAmJgIk+kGgToa0U1FTcyEWRbgvogxITScBUhGgItKZA7e62tE1LLRchpCGhIhXb5d69fLv9vjk+lCJUUCG+ub/HyZl/fnPmzAAJEiRI8Ah8WON847/KsjzSLhZLRr9f0Hg9osaSIgYAEtCFwPnwVt/vDxNF/7bQXuyazQKFI5MxYdG0qNsw6WZfSJwnVhxXUrsaIeq5IUcHw/Q4M7WCuEZPpX3w+PRHF/A8ozlCGctzxhvPOccZT410GFkESgMQBHMWSDQB6AU4HcAYAJkAYv06nTneYw21/2qZPGDQHj0U8mJnR+ShBB5b51owLyu2dOoYwymIThPxISizufylzl8AYEOt8yBABaRofvnC9mYA8Hgg5MwZ2SxlHrEqZND0c73WjoNnrGMHFK3TK/0N/yywbl66a2y4KG/SQL5Nw/4kEf+m7IVT4TtNaXBbPAU+Y0Ot8y2APgYQIdM6vbywpWd41ObanFEK8nWD8fKBU7YrZ4OW+lilf8cDBZKL88YsyYmvmpKhusxkx25Pgc8YHrrpB+cORYhAyVaGmUOg9QBt+ag+ZV/E29Bxv25urZvm0A3bqs7f5ITac7ZLute/+S8CjjL36MLs6IvPjkLNxsbkSUqZMwEYMSX2YpvvxlDdxrrcCazMzwiWXeUL2r7fWJu7nJmzNtU7XhVKzY1sa7x8PwkA2FznfLq125Z/pEu7FvX69v8pUOROGZGulugxWgugDcBrBH6HgcsAvavrlJtk58XEHI9WBvZ6Djoz0qJauHRpS3QoPKnUvQfgTAheoVcELjxIYkftZNsH/vG5YRM34hW+nwkA7Gvd46WKxweUpUwqrlZCdDDTAsnmSSVFoe7177SXPD8OAKJVPw7edclsO8JxQ0tLzbYOyGB4e32frTS/kEArmCGJ+IAeCu+/e/pT1sx5AgBCFc19jmL39HDPqNOENfMdMPuVDdoeAnUSUwML1STAMyKVgc5hJ5yoV/rzUDLbnkTaJRCOgmECWCglTQlv9fXaS1yLpKGaBjRaRqA3CVSuWY16PSa/BEEQYwQI3XoarcTVaLIFFYfDAEAlrpMg9jDx4LUovvdHI3UBEINDWdUS5bddFwWJymhqQ3vSLdd108BUe6lrGYi7Q582BgFsTy7O+1YJ0a7HLZ2CWIGpmgUvZsXV8PgNALfEUL6uWbcD0EFYDUBFRsjgPQIKFmLVf8eHYcI0GB4oANcZbFfAcjK5Zajm9kDWA8hjQjYLtuqp/ldiVYHDQzV3BLDl6E1m1IExkoDT8Nz1BIvcKUSil0FPPmi4AIDAQSbpGracScQdxHxO9/p33xa+a89tbGX5WWRSHQa/08PMOANBSoCnmETvAYBQ3ErAepP5iCD6ilgVRasa25JKXF1E+JyJj4NptyBabcDsIqaVRAgpcLVQog6EswDvBcPUreZ3+ORYvxwSMOdnRrQ4AsxoAVEUBBAjncFfx73+Y2Zzd5+cO3EfmXQtti3wk5w1sVs34ifQ1hOTczIvsJRNsQrfCTkr8xDALiLMIEKN7g3sMlsuBo1pGV9IzdorSChiGTC8gSt/180ECRL8f/gDQ3Q4ioDRsEkAAAAASUVORK5CYII=">
 <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
 <link as="image" fetchpriority="high" href="restaurant-panorama.webp" rel="preload"/>
@@ -73,20 +76,20 @@ p{text-wrap:pretty}
 /* ---------- Background: linden canopy ---------- */
 .canopy{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .canopy::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(58vmax 42vmax at 94% 0%,rgb(246 214 128 / .62),transparent 62%),
+  radial-gradient(58vmax 42vmax at 94% 0%,rgb(246 212 124 / .7),transparent 62%),
   radial-gradient(54vmax 44vmax at 0% 6%,rgb(168 212 104 / .55),transparent 64%),
   radial-gradient(50vmax 40vmax at 62% 58%,rgb(132 190 100 / .32),transparent 66%),
-  radial-gradient(44vmax 36vmax at 4% 98%,rgb(240 200 132 / .40),transparent 64%),
+  radial-gradient(44vmax 36vmax at 4% 98%,rgb(240 198 128 / .48),transparent 64%),
   radial-gradient(40vmax 32vmax at 100% 100%,rgb(70 150 90 / .22),transparent 66%),
-  linear-gradient(180deg,#e4edd5,#ecefe0 52%,#e2ead5)}
+  linear-gradient(180deg,#e6edd6,#eeeede 52%,#e5ead6)}
 .canopy::after{content:"";position:absolute;inset:0;opacity:.3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .06 0 0 0 0 .16 0 0 0 0 .11 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .canopy-leaves{position:absolute;inset:0 0 -16vh 0;will-change:transform}
 .leaf{position:absolute;display:block;height:auto;color:var(--c);opacity:var(--o);transform:rotate(var(--rot));animation:leaf-in 1.8s var(--ease) both}
-.l1{--c:#86bc3f;--o:.38;--rot:-24deg;width:clamp(240px,34vw,540px);top:2%;left:-7%}
-.l2{--c:#1f8a4a;--o:.2;--rot:150deg;width:clamp(220px,30vw,470px);top:4%;right:-10%;animation-delay:.1s}
-.l3{--c:#9cc84f;--o:.34;--rot:16deg;width:clamp(120px,14vw,230px);top:46%;left:31%;animation-delay:.2s}
-.l4{--c:#0f7a43;--o:.18;--rot:36deg;width:clamp(240px,34vw,520px);bottom:-5%;left:-10%;animation-delay:.15s}
-.l5{--c:#b4d66e;--o:.42;--rot:-118deg;width:clamp(170px,21vw,330px);bottom:9%;right:3%;animation-delay:.25s}
+.l1{--c:#86bc3f;--o:.32;--rot:-24deg;width:clamp(240px,34vw,540px);top:2%;left:-7%}
+.l2{--c:#1f8a4a;--o:.17;--rot:150deg;width:clamp(220px,30vw,470px);top:4%;right:-10%;animation-delay:.1s}
+.l3{--c:#9cc84f;--o:.28;--rot:16deg;width:clamp(120px,14vw,230px);top:46%;left:31%;animation-delay:.2s}
+.l4{--c:#0f7a43;--o:.15;--rot:36deg;width:clamp(240px,34vw,520px);bottom:-5%;left:-10%;animation-delay:.15s}
+.l5{--c:#b4d66e;--o:.36;--rot:-118deg;width:clamp(170px,21vw,330px);bottom:9%;right:3%;animation-delay:.25s}
 .l6{--c:#e2b552;--o:.24;--rot:68deg;width:clamp(100px,11vw,190px);top:64%;left:7%;animation-delay:.3s}
 @keyframes leaf-in{from{opacity:0;transform:rotate(calc(var(--rot) - 9deg)) scale(.94)}to{opacity:var(--o);transform:rotate(var(--rot))}}
 
@@ -97,7 +100,7 @@ p{text-wrap:pretty}
   background:
     linear-gradient(118deg,transparent calc(var(--sheen,0) * 140% - 40%),rgb(255 255 255 / .16) calc(var(--sheen,0) * 140% - 22%),transparent calc(var(--sheen,0) * 140% - 4%)),
     radial-gradient(440px circle at var(--mx,50%) var(--my,-30%),rgb(255 255 255 / calc(.10 + var(--glow,0) * .30)),transparent 62%),
-    linear-gradient(168deg,rgb(255 255 255 / .52) 0%,rgb(255 255 255 / .24) 34%,rgb(246 250 238 / .17) 66%,rgb(255 255 255 / .30) 100%);
+    linear-gradient(168deg,rgb(255 253 246 / .54) 0%,rgb(255 252 244 / .26) 34%,rgb(248 249 238 / .18) 66%,rgb(255 253 246 / .32) 100%);
   -webkit-backdrop-filter:blur(22px) saturate(165%) brightness(1.05);
   backdrop-filter:blur(22px) saturate(165%) brightness(1.05);
   box-shadow:inset 0 1px 0 rgb(255 255 255 / .95),inset 0 -1px 0 rgb(255 255 255 / .42),inset 0 22px 30px -22px rgb(255 255 255 / .8),inset 0 -30px 40px -34px rgb(8 114 63 / .16);
@@ -123,7 +126,7 @@ p{text-wrap:pretty}
 .glass.tint-green::after{opacity:.7}
 /* light sweeps across glass as it scrolls through the view (Safari 26+, Chrome) */
 @supports (animation-timeline:view()){
-  @media (prefers-reduced-motion:no-preference){
+  @media (prefers-reduced-motion:no-preference) and (hover:hover) and (min-width:901px){
     .glass:not(.nav):not(.mobile-actions){animation:sheen linear both;animation-timeline:view();animation-range:entry 10% exit 90%}
   }
 }
@@ -184,7 +187,6 @@ p{text-wrap:pretty}
 .hero-glow{position:absolute;inset:8% 5% -7%;z-index:-1;border-radius:inherit;background:#173d2b url("restaurant-panorama.webp") center/cover;filter:blur(42px) saturate(1.4);opacity:.6;transform:translateZ(0)}
 .hero-open{position:relative;display:block;width:100%;padding:0;border:0;border-radius:var(--r-xl);background:#2b4a36;cursor:zoom-in;overflow:hidden;box-shadow:0 0 0 .5px rgb(16 41 30 / .15),0 30px 60px -34px rgb(16 41 30 / .55)}
 .hero-open img{width:100%;aspect-ratio:2/1;object-fit:contain}
-.hero-open::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .22),inset 0 1px 0 rgb(255 255 255 / .45)}
 .expand{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#fff;isolation:isolate}
 .expand::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:rgb(255 255 255 / .16);-webkit-backdrop-filter:blur(10px) saturate(170%);backdrop-filter:blur(10px) saturate(170%);box-shadow:inset 0 1px 0 rgb(255 255 255 / .55),inset 0 0 0 1px rgb(255 255 255 / .22),0 8px 18px -8px rgb(0 0 0 / .5)}
 .expand .ico{width:20px;height:20px}
@@ -245,16 +247,21 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .lbl-short{display:none}
 
 /* ---------- Intro (Bei uns zu Hause) ---------- */
-.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 40px;align-items:center;padding:clamp(22px,3vw,34px);border-radius:var(--r-lg)}
-.intro h2{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:12px}
-.intro-text p:not(.eyebrow){max-width:58ch;color:var(--muted)}
-.quick{display:grid;gap:6px}
-.quick a,.quick li>div{display:flex;align-items:center;gap:14px;min-height:60px;padding:8px 12px;border-radius:18px;transition:background-color .25s}
-.quick a:hover{background:rgb(255 255 255 / .5)}
-.q-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;color:var(--green);background:rgb(255 255 255 / .62);box-shadow:var(--chip)}
-.q-icon .ico{width:20px;height:20px}
-.quick b{display:block;font-size:.97rem;line-height:1.3}
-.quick small{display:block;font-size:.84rem;color:var(--muted);line-height:1.35}
+.intro{display:grid;grid-template-columns:196px minmax(0,1fr) auto;grid-template-areas:"photo head side" "photo text side";gap:6px 32px;align-items:center;padding:14px 26px 14px 14px;border-radius:var(--r-lg)}
+.intro-photo{grid-area:photo;display:block;padding:0;border:0;border-radius:calc(var(--r-lg) - 8px);overflow:hidden;cursor:zoom-in;background:#2b4a36;box-shadow:0 10px 24px -14px rgb(16 41 30 / .5)}
+.intro-photo img{width:100%;height:auto;aspect-ratio:3/2}
+.intro-head{grid-area:head;align-self:end}
+.intro-head .eyebrow{margin-bottom:6px}
+.intro h2{font-size:clamp(1.8rem,2.6vw,2.3rem)}
+.intro-p{grid-area:text;align-self:start;max-width:62ch;font-size:.97rem;color:var(--muted)}
+.intro-side{grid-area:side;display:grid;gap:10px;justify-items:end}
+.intro-actions{display:flex;gap:8px}
+.chip{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:650;background:rgb(255 255 255 / .62);box-shadow:var(--chip);transition:background-color .25s,transform .4s var(--spring)}
+.chip .ico{color:var(--green)}
+@media (hover:hover){.chip:hover{background:rgb(255 255 255 / .9);transform:translateY(-1px)}}
+.chip:active{transform:scale(.96)}
+.takeaway{display:flex;align-items:center;gap:7px;font-size:.84rem;color:var(--muted)}
+.takeaway .ico{color:var(--green)}
 
 /* ---------- Event ---------- */
 .event{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"poster head body";gap:20px 40px;align-items:center;padding:clamp(18px,2.6vw,28px);border-radius:var(--r-lg)}
@@ -280,14 +287,11 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .g-row>figure{flex:var(--ar) 1 0;min-width:0}
 .gallery figure{position:relative;margin:0;border-radius:20px;overflow:hidden;background:#2b4a36;box-shadow:0 0 0 .5px rgb(16 41 30 / .12),0 14px 30px -18px rgb(16 41 30 / .55)}
 .photo-open{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:inherit}
-.gallery img,.about-photo img{width:100%;height:auto;aspect-ratio:auto var(--ar,1.5);object-fit:cover;transition:transform .9s var(--ease)}
-.gallery figure::after,.about-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgb(255 255 255 / .28),inset 0 1px 0 rgb(255 255 255 / .45)}
+.gallery img,.about-photo img{width:100%;height:auto;aspect-ratio:auto var(--ar,1.5)}
 .photo-open:focus-visible{outline-offset:-4px}
-.cap{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:7px 13px;border-radius:999px;font-size:.8rem;font-weight:600;line-height:1.3;color:#fff;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:rgb(12 30 22 / .3);box-shadow:inset 0 1px 0 rgb(255 255 255 / .38),inset 0 0 0 1px rgb(255 255 255 / .16);opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .45s var(--spring);pointer-events:none}
 @media (hover:hover) and (pointer:fine){
-  .cap{-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%)}
-  .photo-open:hover img{transform:scale(1.035)}
-  .photo-open:hover .cap,.photo-open:focus-visible .cap{opacity:1;transform:none}
+  .gallery figure{transition:transform .55s var(--spring),box-shadow .4s var(--ease)}
+  .gallery figure:hover{transform:translateY(-3px);box-shadow:0 0 0 .5px rgb(16 41 30 / .12),0 24px 40px -20px rgb(16 41 30 / .6)}
 }
 .subtle-link{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgb(8 114 63 / .4)}
 .subtle-link:hover{color:var(--green)}
@@ -302,7 +306,7 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .capacities dt{font-size:.82rem;line-height:1.3;color:var(--muted)}
 .capacities dd{font-family:var(--serif);font-size:1.95rem;line-height:1.05;letter-spacing:-.02em;color:var(--green)}
 .about-photo{position:relative;border-radius:var(--r-xl);overflow:hidden;background:#2b4a36;box-shadow:var(--shadow)}
-.about-photo img{--ar:.75}
+.about-photo img{--ar:.6667}
 
 /* ---------- Reservation ---------- */
 .reservation{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(22px,4vw,56px);align-items:start;padding:clamp(20px,3.4vw,44px)}
@@ -355,14 +359,17 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 #booking .stepper input{width:58px;min-height:44px;padding:0;border:0;background:transparent;box-shadow:none;text-align:center;font-size:1.15rem;font-weight:650;font-variant-numeric:tabular-nums;-moz-appearance:textfield;appearance:textfield}
 #booking .stepper input::-webkit-inner-spin-button,#booking .stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
 .summary{padding:12px 16px;border-radius:14px;font-size:.92rem;font-weight:600;color:var(--green-deep);background:rgb(131 182 52 / .16);box-shadow:inset 0 0 0 1px rgb(8 114 63 / .12)}
+.confirm-note{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border-radius:14px;font-size:.88rem;line-height:1.45;background:rgb(255 255 255 / .58);box-shadow:inset 0 0 0 1px rgb(8 114 63 / .14)}
+.confirm-note .ico{flex:none;width:20px;height:20px;margin-top:1px;color:var(--green)}
 .send{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .send .btn{min-height:52px;padding:12px 10px;font-size:.92rem}
 .status-msg:empty{display:none}
 .status-msg{color:var(--green-deep);font-weight:650;font-size:.86rem}
 
 /* ---------- Contact ---------- */
-.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--gap)}
-.contact-grid>.glass{padding:clamp(22px,3vw,34px);border-radius:var(--r-lg)}
+.contact-panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);border-radius:var(--r-lg)}
+.hours-col,.contact-col{padding:clamp(22px,3vw,34px)}
+.contact-panel h3{font-family:var(--serif);font-weight:400;font-size:1.75rem;letter-spacing:-.025em;line-height:1.1}
 .card-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:12px}
 .hours>div{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:12px 10px;border-bottom:1px solid var(--line);font-size:.94rem}
 .hours>div:last-child{border-bottom:0}
@@ -375,8 +382,8 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .hours>.closed.is-today dt::after{background:var(--red)}
 .sunday dd{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .kitchen-closed{padding:5px 8px;border-radius:9px;font-size:.8rem;font-weight:750;line-height:1.4;text-align:right;color:var(--red);background:rgb(185 36 50 / .07);border:1px solid rgb(185 36 50 / .18)}
-.contact-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.contact-card address{font-style:normal;color:var(--muted)}
+.contact-col{display:flex;flex-direction:column;align-items:flex-start;gap:14px;border-left:1px solid var(--line)}
+.contact-col address{font-style:normal;color:var(--muted)}
 .contact-list{display:grid;gap:4px;width:100%}
 .contact-list a{display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 10px;margin-inline:-10px;border-radius:14px;transition:background-color .25s}
 .contact-list a:hover{background:rgb(255 255 255 / .5)}
@@ -385,10 +392,16 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .contact-list small{display:block;font-size:.82rem;color:var(--muted)}
 
 /* ---------- Footer, bottom bar, toast ---------- */
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 24px;margin-top:72px;padding:28px 0 36px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+.foot{margin-top:72px;padding:28px 0 calc(28px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+.foot-main{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+.foot-address{line-height:1.55}
 .foot-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.foot-links a{display:inline-block;padding:6px 0}
 .foot-links a:hover{color:var(--green);text-decoration:underline}
 .logo-lg{width:132px}
+.credits{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:.8rem;letter-spacing:.01em;color:var(--muted)}
+.credits a{display:inline-block;padding:4px 0 3px;font-weight:650;color:var(--ink);background:linear-gradient(currentColor,currentColor) 0 100%/0% 1px no-repeat;transition:background-size .5s var(--ease),color .3s}
+.credits a:hover,.credits a:focus-visible{background-size:100% 1px;color:var(--green)}
 .mobile-actions{display:none}
 .toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));z-index:60;width:min(440px,calc(100% - 32px));padding:14px 18px;border-radius:18px;font-size:.92rem;font-weight:600;transform:translateX(-50%);background:rgb(250 252 246 / .94);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1px 0 #fff,var(--shadow);animation:toast-in .45s var(--spring)}
 @keyframes toast-in{from{transform:translate(-50%,24px)}}
@@ -417,6 +430,12 @@ html.lb-open{overflow:hidden}
 .lg-refract .expand::before{backdrop-filter:var(--lens,blur(10px) saturate(170%))}
 .lg-refract .nav::before{background:linear-gradient(168deg,rgb(255 255 255 / .58),rgb(255 255 255 / .34) 50%,rgb(255 255 255 / .44))}
 
+/* ---------- Older / low-memory devices (class set by script) ---------- */
+.lite .glass::before,.lite .glass.tint-green::before{-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%)}
+.lite .secondary,.lite .navlinks{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(255 255 255 / .86)}
+.lite .leaf{animation:none}
+.lite .hero-glow{display:none}
+
 /* ---------- Fallbacks & preferences ---------- */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .glass::before{background:rgb(247 249 242 / .94)}
@@ -441,7 +460,10 @@ html.lb-open{overflow:hidden}
   .navlinks>a{padding:9px 11px}
   .nav{padding-left:20px;gap:8px}
   .nav-cta{min-height:50px;padding:11px 18px}
-  .menu-grid,.intro,.split,.reservation,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .menu-grid,.split,.reservation,.contact-panel{grid-template-columns:minmax(0,1fr)}
+  .contact-col{border-left:0;border-top:1px solid var(--line)}
+  .intro{grid-template-columns:168px minmax(0,1fr);grid-template-areas:"photo head" "photo text" "photo side";padding:14px 22px 14px 14px}
+  .intro-side{justify-items:start;grid-auto-flow:column;align-items:center;gap:16px}
   .hero-head{grid-template-columns:minmax(0,1fr);gap:14px}
   .hero-side{justify-self:stretch;width:auto}
   .hero h1{font-size:clamp(3rem,9.4vw,4.8rem)}
@@ -490,8 +512,12 @@ html.lb-open{overflow:hidden}
   .mc-text b{font-size:1.45rem}
   .mc-text small{font-size:.88rem}
   .mc-foot{margin-top:8px}
-  .intro{padding:22px 18px}
-  .quick{grid-template-columns:minmax(0,1fr)}
+  .intro{grid-template-columns:88px minmax(0,1fr);grid-template-areas:"photo head" "text text" "side side";gap:12px 14px;padding:12px 16px 18px 12px}
+  .intro-photo{border-radius:14px;align-self:center}
+  .intro h2{font-size:1.75rem}
+  .intro-side{grid-auto-flow:row;justify-items:stretch;gap:10px}
+  .intro-actions{display:grid;grid-template-columns:1fr 1fr}
+  #ueber-uns{padding-top:12px}
   .event{grid-template-columns:104px minmax(0,1fr);grid-template-areas:"poster head" "body body";gap:16px;padding:16px}
   .event-poster{border-radius:12px}
   .event-head h3{font-size:1.65rem}
@@ -506,10 +532,17 @@ html.lb-open{overflow:hidden}
   #booking .time-panel{padding:10px}
   .time-grid{grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}
   .send{grid-template-columns:minmax(0,1fr)}
-  .contact-grid>.glass{padding:22px 18px}
-  .hours>div{padding:11px 8px;font-size:.88rem}
-  .foot{margin-top:48px;padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+    .hours>div{padding:11px 8px;font-size:.88rem}
+  .foot{margin-top:48px}
+  .foot-main{flex-direction:column;align-items:flex-start;gap:12px}
+  .credits{flex-direction:column}
   .logo-lg{width:112px}
+  html{scroll-padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .glass::before{-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%)}
+  .glass.tint-green::before{-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
+  .secondary{-webkit-backdrop-filter:blur(10px) saturate(160%);backdrop-filter:blur(10px) saturate(160%)}
+  .l3,.l6{display:none}
+  .hero-glow{filter:blur(22px) saturate(1.3);opacity:.5}
   .mobile-actions{display:flex;position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));z-index:40;gap:6px;padding:6px;border-radius:999px;transition:transform .5s var(--spring)}
   .mobile-actions.is-hidden{transform:translateY(calc(100% + 24px + env(safe-area-inset-bottom)))}
   .mobile-actions .btn{flex:1;min-height:48px;padding:12px 8px;font-size:.92rem}
@@ -529,7 +562,7 @@ html.lb-open{overflow:hidden}
   .canopy-leaves,.hero-photo{transform:none!important}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Restaurant Pizzeria Linde", "legalName": "Restaurant Pizzeria Linde GmbH", "description": "Restaurant, Pizzeria und Lounge in Subingen mit bürgerlicher und mediterraner Küche.", "address": {"@type": "PostalAddress", "streetAddress": "Luzernstrasse 37", "postalCode": "4553", "addressLocality": "Subingen", "addressRegion": "SO", "addressCountry": "CH"}, "telephone": "+41 32 675 01 12", "email": "b.plakolli@hotmail.com", "servesCuisine": ["Bürgerliche Küche", "Mediterrane Küche", "Pizza", "Pasta"], "acceptsReservations": "True", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:45", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "17:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:30", "closes": "22:00"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Restaurant Pizzeria Linde", "legalName": "Restaurant Pizzeria Linde GmbH", "description": "Restaurant, Pizzeria und Lounge in Subingen mit bürgerlicher und mediterraner Küche.", "address": {"@type": "PostalAddress", "streetAddress": "Luzernstrasse 37", "postalCode": "4553", "addressLocality": "Subingen", "addressRegion": "SO", "addressCountry": "CH"}, "telephone": "+41 32 675 01 12", "email": "b.plakolli@hotmail.com", "servesCuisine": ["Bürgerliche Küche", "Mediterrane Küche", "Pizza", "Pasta"], "acceptsReservations": "True", "url": "https://rolandbibaj.ch/", "hasMenu": "https://rolandbibaj.ch/#menue", "image": ["https://rolandbibaj.ch/restaurant-panorama.webp", "https://rolandbibaj.ch/restaurant-02.webp", "https://rolandbibaj.ch/bankett-01.webp"], "sameAs": ["https://www.linde-subingen.ch/"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:45", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "17:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:30", "closes": "22:00"}]}</script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -543,6 +576,7 @@ html.lb-open{overflow:hidden}
 <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></g></symbol>
 <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 4a8 8 0 0 0-6.9 12L4 20l4.1-1.1A8 8 0 1 0 12 4Z"/></symbol>
 <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 4.5h5.5V10M10 19.5H4.5V14M19.5 4.5 13.5 10.5M4.5 19.5l6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/></g></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m9.5 6 6 6-6 6"/></symbol>
 </defs></svg>
 <div class="canopy" aria-hidden="true"><div class="canopy-leaves"><svg class="leaf l1" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l2" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l3" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l4" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l5" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l6" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg></div></div>
@@ -572,15 +606,27 @@ html.lb-open{overflow:hidden}
 </div>
 <figure class="hero-photo">
 <div aria-hidden="true" class="hero-glow"></div>
-<button aria-label="Panorama des Restaurants vergrössern" class="hero-open" data-open-photo type="button"><img alt="Panorama des Restaurants Linde in Subingen" data-lightbox fetchpriority="high" height="768" src="restaurant-panorama.webp" width="1536"/><span aria-hidden="true" class="expand" data-lens="14"><svg class="ico"><use href="#i-expand"/></svg></span></button>
+<button aria-label="Panorama des Restaurants vergrössern" class="hero-open" data-open-photo type="button"><img alt="Panorama des Gastraums im Restaurant Pizzeria Linde in Subingen" data-lightbox decoding="async" fetchpriority="high" height="768" src="restaurant-panorama.webp" width="1536"/><span aria-hidden="true" class="expand" data-lens="14"><svg class="ico"><use href="#i-expand"/></svg></span></button>
 </figure>
+</section>
+
+<section aria-labelledby="ueber-title" class="wrap" id="ueber-uns">
+<div class="intro glass" data-reveal>
+<button aria-label="Kreidetafel «Restaurant Linde – weil gemeinsame Zeit besonders ist» vergrössern" class="intro-photo" data-open-photo type="button"><img alt="Kreidetafel am Eingang: «Restaurant Linde – weil gemeinsame Zeit besonders ist»" data-lightbox decoding="async" height="1024" loading="lazy" src="willkommen.webp" width="1536"/></button>
+<div class="intro-head"><p class="eyebrow">Seit 2017 mit Herz geführt</p><h2 id="ueber-title">Bei uns zu Hause.</h2></div>
+<p class="intro-p">Basri und Vlora Plakolli führen die Linde seit dem 1. Juni 2017. Ob zum Mittagessen, zum gemütlichen Abendessen oder zum Feiern – das Linde-Team heisst Sie herzlich willkommen.</p>
+<div class="intro-side">
+<div class="intro-actions"><a class="chip" href="tel:+41326750112"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg>Anrufen</a><a class="chip" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-pin"/></svg>Route</a></div>
+<p class="takeaway"><svg aria-hidden="true" class="ico"><use href="#i-bag"/></svg>Take-away: Speisen auch zum Mitnehmen</p>
+</div>
+</div>
 </section>
 
 <section aria-labelledby="menue-title" class="wrap" id="menue">
 <div class="section-head" data-reveal><div><p class="eyebrow">Unsere Küche</p><h2 id="menue-title">Was darf es sein?</h2></div></div>
 <div class="menu-grid">
 <article class="menu-feature glass tint-green" data-reveal>
-<div class="card-top"><span class="label">Mittag · jede Woche neu</span><span aria-hidden="true" class="doc"><svg class="ico"><use href="#i-doc"/></svg></span></div>
+<div class="card-top"><span class="label">Mittagessen · jede Woche neu</span><span aria-hidden="true" class="doc"><svg class="ico"><use href="#i-doc"/></svg></span></div>
 <h3>Wochenmenü</h3>
 <p>Pizza, Pasta und wechselnde Mittagsgerichte.</p>
 <p class="note">Die Gültigkeitsdaten finden Sie direkt im PDF.</p>
@@ -596,16 +642,6 @@ html.lb-open{overflow:hidden}
 </div>
 </section>
 
-<section aria-labelledby="ueber-title" class="wrap" id="ueber-uns">
-<div class="intro glass" data-reveal>
-<div class="intro-text"><p class="eyebrow">Seit 2017 mit Herz geführt</p><h2 id="ueber-title">Bei uns zu Hause.</h2><p>Basri und Vlora Plakolli führen die Linde seit dem 1. Juni 2017. Ob zum Mittagessen, zum gemütlichen Abendessen oder zum Feiern – das Linde-Team heisst Sie herzlich willkommen.</p></div>
-<ul class="quick" role="list">
-<li><a href="tel:+41326750112"><span aria-hidden="true" class="q-icon"><svg class="ico"><use href="#i-phone"/></svg></span><span><b>Anrufen</b><small>032 675 01 12</small></span></a></li>
-<li><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><span aria-hidden="true" class="q-icon"><svg class="ico"><use href="#i-pin"/></svg></span><span><b>Route planen</b><small>Luzernstrasse 37, 4553 Subingen</small></span></a></li>
-<li><div><span aria-hidden="true" class="q-icon"><svg class="ico"><use href="#i-bag"/></svg></span><span><b>Take-away</b><small>Speisen auch zum Mitnehmen</small></span></div></li>
-</ul>
-</div>
-</section>
 
 <section aria-labelledby="aktuelles-title" class="wrap" data-until="2027-01-10" id="aktuelles">
 <div class="section-head" data-reveal><div><p class="eyebrow">Aktuelles in Subingen</p><h2 id="aktuelles-title">Schützenlotto 2027</h2></div></div>
@@ -623,19 +659,21 @@ html.lb-open{overflow:hidden}
 
 <section aria-labelledby="restaurant-title" class="wrap" id="restaurant">
 <div class="section-head" data-reveal><div><p class="eyebrow">Einblicke</p><h2 id="restaurant-title">Unsere Linde.</h2></div><a class="subtle-link" href="https://www.linde-subingen.ch/fotos/" rel="noopener" target="_blank">Weitere Originalfotos ansehen<span aria-hidden="true" class="arr"></span></a></div>
-<div class="gallery" data-gallery><figure style="--ar:1.5"><button aria-label="Blick in den Gastraum vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick in den Gastraum" data-lightbox decoding="async" loading="lazy" src="restaurant-01.webp"/><span aria-hidden="true" class="cap">Blick in den Gastraum</span></button></figure><figure style="--ar:1.5"><button aria-label="Gedeckte Tische vergrössern" class="photo-open" data-open-photo type="button"><img alt="Gedeckte Tische" data-lightbox decoding="async" loading="lazy" src="restaurant-02.webp"/><span aria-hidden="true" class="cap">Gedeckte Tische</span></button></figure><figure style="--ar:1.5"><button aria-label="Blick zum Restaurant vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick zum Restaurant" data-lightbox decoding="async" loading="lazy" src="restaurant-03.webp"/><span aria-hidden="true" class="cap">Blick zum Restaurant</span></button></figure><figure style="--ar:1.5"><button aria-label="Kleiner Saal vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kleiner Saal" data-lightbox decoding="async" loading="lazy" src="restaurant-04.webp"/><span aria-hidden="true" class="cap">Kleiner Saal</span></button></figure><figure style="--ar:1.5"><button aria-label="Empfang und Gastraum vergrössern" class="photo-open" data-open-photo type="button"><img alt="Empfang und Gastraum" data-lightbox decoding="async" loading="lazy" src="restaurant-05.webp"/><span aria-hidden="true" class="cap">Empfang und Gastraum</span></button></figure><figure style="--ar:1.5"><button aria-label="Restaurant von der Bar aus vergrössern" class="photo-open" data-open-photo type="button"><img alt="Restaurant von der Bar aus" data-lightbox decoding="async" loading="lazy" src="restaurant-06.webp"/><span aria-hidden="true" class="cap">Restaurant von der Bar aus</span></button></figure><figure style="--ar:1.5"><button aria-label="Bar und Empfang vergrössern" class="photo-open" data-open-photo type="button"><img alt="Bar und Empfang" data-lightbox decoding="async" loading="lazy" src="restaurant-07.webp"/><span aria-hidden="true" class="cap">Bar und Empfang</span></button></figure><figure style="--ar:1.5"><button aria-label="Kaminbereich vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kaminbereich" data-lightbox decoding="async" loading="lazy" src="restaurant-08.webp"/><span aria-hidden="true" class="cap">Kaminbereich</span></button></figure><figure style="--ar:1.5"><button aria-label="Willkommen in der Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Willkommen in der Linde" data-lightbox decoding="async" loading="lazy" src="willkommen.webp"/><span aria-hidden="true" class="cap">Willkommen in der Linde</span></button></figure><figure style="--ar:0.75"><button aria-label="Festlich gedeckte Tafel vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Tafel" data-lightbox decoding="async" loading="lazy" src="bankett-01.webp"/><span aria-hidden="true" class="cap">Festlich gedeckte Tafel</span></button></figure></div>
+<div class="gallery" data-gallery><figure style="--ar:1.5000"><button aria-label="Blick in den Gastraum des Restaurants Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick in den Gastraum des Restaurants Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-01.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Gedeckte Tische im Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Gedeckte Tische im Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-02.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Blick zum Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick zum Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-03.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Kleiner Saal im Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kleiner Saal im Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-04.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Empfang und Gastraum vergrössern" class="photo-open" data-open-photo type="button"><img alt="Empfang und Gastraum" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-05.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Restaurant von der Bar aus vergrössern" class="photo-open" data-open-photo type="button"><img alt="Restaurant von der Bar aus" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-06.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Bar und Empfang vergrössern" class="photo-open" data-open-photo type="button"><img alt="Bar und Empfang" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-07.webp" width="1536"/></button></figure><figure style="--ar:0.6667"><button aria-label="Festlich gedeckte Tafel für ein Bankett in der Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Tafel für ein Bankett in der Linde" data-lightbox decoding="async" height="1536" loading="lazy" src="bankett-01.webp" width="1024"/></button></figure><figure style="--ar:1.5000"><button aria-label="Kaminbereich im Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kaminbereich im Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-08.webp" width="1536"/></button></figure><!-- Neues Foto (z. B. Gerichte): Datei neben index.html hochladen, diese Zeile kopieren und Dateiname, Breite/Höhe in Pixeln und Beschreibung anpassen. Das Seitenverhältnis wird automatisch übernommen.
+<figure style="--ar:1.5"><button aria-label="Beschreibung des Fotos vergrössern" class="photo-open" data-open-photo type="button"><img alt="Beschreibung des Fotos" data-lightbox decoding="async" height="1024" loading="lazy" src="neues-foto.webp" width="1536"/></button></figure>
+--></div>
 </section>
 
 <section aria-labelledby="anlaesse-title" class="wrap" id="anlaesse">
 <div class="split">
 <div class="about glass" data-reveal>
-<p class="eyebrow">Besondere Momente</p>
+<p class="eyebrow">Anlässe und Bankette</p>
 <h2 id="anlaesse-title">Zusammen feiern.</h2>
 <p>Für Apéros, Hochzeiten, Geburtstage oder Firmenanlässe stehen verschiedene Räumlichkeiten zur Verfügung. Gerne besprechen wir das passende Menü und Ihre Wünsche persönlich.</p>
 <dl class="capacities"><div><dt>Restaurant</dt><dd>70<span class="sr-only"> Plätze</span></dd></div><div><dt>Kaminsaal</dt><dd>30<span class="sr-only"> Plätze</span></dd></div><div><dt>Kleiner Saal</dt><dd>16<span class="sr-only"> Plätze</span></dd></div><div><dt>Terrasse</dt><dd>70<span class="sr-only"> Plätze</span></dd></div><div><dt>Lounge</dt><dd>30<span class="sr-only"> Plätze</span></dd></div></dl>
 <div class="actions"><a class="btn primary" data-event href="#reservation">Anlass anfragen</a><a class="btn secondary" data-fallback="https://www.linde-subingen.ch/app/download/15013816223/Men%C3%BC-Vorschl%C3%A4ge+Bankette+2024.pdf?t=1795367426" data-local="bankettmenu.pdf" href="bankettmenu.pdf" rel="noopener" target="_blank">Bankettmenüs<span class="pdf">PDF</span></a></div>
 </div>
-<figure class="about-photo" data-reveal><button aria-label="Festlich gedeckte Banketttafel vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Banketttafel im Restaurant Linde" data-lightbox decoding="async" loading="lazy" src="bankett-02.webp"/></button></figure>
+<figure class="about-photo" data-reveal><button aria-label="Festlich gedeckte Banketttafel vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Banketttafel im Restaurant Linde" data-lightbox decoding="async" height="1536" loading="lazy" src="bankett-02.webp" width="1024"/></button></figure>
 </div>
 </section>
 
@@ -658,17 +696,18 @@ html.lb-open{overflow:hidden}
 <label class="field">Telefon (optional)<input autocomplete="tel" maxlength="50" name="phone" placeholder="079 …" type="tel"/></label>
 <label class="field full">Wünsche / Anlass<textarea maxlength="1000" name="notes" placeholder="Allergien, Kinderstuhl, Geburtstag …" rows="3"></textarea></label>
 <p aria-live="polite" class="summary full" hidden id="summary"></p>
+<p class="confirm-note full"><svg aria-hidden="true" class="ico"><use href="#i-info"/></svg><span><b>Dies ist eine Reservationsanfrage.</b> Verbindlich ist sie erst, wenn das Restaurant sie bestätigt hat.</span></p>
 <div class="full actions send"><button class="btn primary" data-channel="email" type="submit"><svg aria-hidden="true" class="ico"><use href="#i-mail"/></svg>Per E-Mail anfragen</button><button class="btn secondary" data-channel="whatsapp" type="submit"><svg aria-hidden="true" class="ico"><use href="#i-chat"/></svg>Per WhatsApp anfragen</button></div>
-<p class="fine full">Ihre Angaben werden erst übermittelt, wenn Sie die vorbereitete Nachricht in Ihrer E-Mail- oder WhatsApp-App absenden. Eine Reservation ist erst nach Bestätigung durch das Restaurant verbindlich.</p>
+<p class="fine full">Ihre Angaben werden erst übermittelt, wenn Sie die vorbereitete Nachricht in Ihrer E-Mail- oder WhatsApp-App absenden.</p>
 <p aria-live="polite" class="fine full status-msg" id="status"></p>
 </form>
 </div>
 </section>
 
 <section aria-labelledby="kontakt-title" class="wrap" id="kontakt">
-<div class="section-head" data-reveal><div><p class="eyebrow">Ihr Weg zu uns</p><h2 id="kontakt-title">Bis bald in Subingen.</h2></div></div>
-<div class="contact-grid">
-<div class="hours-card glass" data-reveal>
+<div class="section-head" data-reveal><div><p class="eyebrow">Öffnungszeiten &amp; Kontakt</p><h2 id="kontakt-title">Bis bald in Subingen.</h2></div></div>
+<div class="contact-panel glass" data-reveal>
+<div class="hours-col">
 <div class="card-head"><h3>Öffnungszeiten</h3><p class="status" data-status><span aria-hidden="true" class="dot"></span><span class="status-text"></span></p></div>
 <dl class="hours">
 <div data-days="1"><dt>Montag</dt><dd>08:45–14:00<br/>17:00–23:00</dd></div>
@@ -679,7 +718,7 @@ html.lb-open{overflow:hidden}
 <div class="sunday" data-days="0"><dt>Sonntag</dt><dd>10:30–22:00<strong class="kitchen-closed">14:00–17:00 Uhr<br/>keine warme Küche</strong></dd></div>
 </dl>
 </div>
-<div class="contact-card glass" data-reveal>
+<div class="contact-col">
 <h3>Restaurant Pizzeria Linde</h3>
 <address>Luzernstrasse 37<br/>4553 Subingen</address>
 <ul class="contact-list" role="list">
@@ -694,9 +733,12 @@ html.lb-open{overflow:hidden}
 </main>
 
 <footer class="wrap foot">
+<div class="foot-main">
 <a aria-label="Linde – zum Seitenanfang" class="logo logo-lg" href="#start"><svg aria-label="Linde Restaurant Pizzeria Lounge" role="img" viewBox="0 0 570 330" xmlns="http://www.w3.org/2000/svg"><g fill="#08723f"><path d="M5 199C117 3 442 -48 565 199 436 -7 135 -3 5 199Z"></path><path d="M45 154C159 17 409 9 521 153 390 40 179 38 45 154Z" fill="#83b634"></path><path d="M42 161l18-17 13 10c31-24 75-26 91 7l-27 19 7-20c-5-9-19-15-30-13l-9 99-27 13 10-103-13 9-12 11-21-15zm15 21c12 12 22 31 25 46l9 28c35 9 63 4 83-9l-27 33c-30 3-66-1-99-9v-9c13-1 15-10 10-25-6-20-15-37-26-47z"></path><path d="M182 154h27v10h-27zM181 180h30c-4 16-5 38-5 52 0 25 14 40 40 28-18 22-47 20-55-1-6-14-5-36-4-55 0-12-3-19-6-24z"></path><path d="M246 183l23-5v11c15-13 33-16 45-9 11 7 12 19 12 34v38c0 10 3 14 9 18l-24 9c-5-6-6-13-6-23v-43c0-14-5-23-15-23-9 0-15 5-19 10v74l-18 3v-70c0-12-2-19-7-24z"></path><path d="M337 130c4 25 33 35 64 44 38 11 54 31 50 57-4 29-25 47-53 49-34 2-56-20-57-47-1-21 12-40 35-48-14 17-21 31-18 45 4 24 19 38 40 38 20-1 36-17 37-36 2-26-17-39-48-49-34-11-66-20-66-42 0-9 5-17 16-25z"></path><path d="M529 190c-12-15-38-16-56-5-23 13-31 34-25 53 7 29 36 43 65 38 13-2 23-9 28-17-30 13-64 2-70-26 20-12 46-24 66-36l-8-7zm-58 30c1-18 18-33 32-30 4 1 7 4 10 8z" fill-rule="evenodd"></path></g><g fill="#83b634" stroke="#83b634" stroke-linecap="round"><path d="M236 4c-7 36 7 60 24 87 14 24 30 51 56 51l-3-24c-6-23-36-43-52-64-10-14-17-29-20-50z" stroke="none"></path><path d="M263 88q-5 25-24 29m20-12 19 15m-30-9-13 14" fill="none" stroke-width="4"></path><circle cx="224" cy="116" r="8" stroke="none"></circle><circle cx="237" cy="128" r="8" stroke="none"></circle><circle cx="252" cy="126" r="8" stroke="none"></circle><circle cx="248" cy="141" r="8" stroke="none"></circle><circle cx="235" cy="139" r="7" stroke="none"></circle></g><text fill="#08723f" font-family="Arial,sans-serif" font-size="24" font-weight="700" lengthAdjust="spacingAndGlyphs" letter-spacing=".2" text-anchor="middle" textLength="475" x="285" y="316">RESTAURANT-PIZZERIA-LOUNGE</text></svg></a>
-<p>Restaurant Pizzeria Linde GmbH · Luzernstrasse 37 · 4553 Subingen</p>
+<p class="foot-address">Restaurant Pizzeria Linde GmbH<br/>Luzernstrasse 37 · 4553 Subingen</p>
 <p class="foot-links"><a href="https://www.linde-subingen.ch/about/" rel="noopener" target="_blank">Impressum</a><a href="https://www.linde-subingen.ch/j/privacy" rel="noopener" target="_blank">Datenschutz</a><a href="https://www.linde-subingen.ch/g%C3%A4stebuch/" rel="noopener" target="_blank">Gästebuch</a></p>
+</div>
+<div class="credits"><p>© <span data-year>2026</span> Restaurant Pizzeria Linde GmbH</p><p>Webdesign &amp; Fotografie — <a href="https://rbstudios.ch" rel="noopener" target="_blank">RB Studios</a></p></div>
 </footer>
 
 <div class="mobile-actions glass" data-lens="18"><a class="btn secondary" href="#menue">Speisekarten</a><a class="btn primary" href="#reservation">Reservieren</a></div>
@@ -770,6 +812,13 @@ function inRanges(ranges,m){return (ranges||[]).some(function(r){return m>=r[0]&
 /* ---------- Toast ---------- */
 var toastEl=$('#toast'),toastTimer=0;
 function toast(msg){if(!toastEl)return;toastEl.textContent=msg;toastEl.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(function(){toastEl.hidden=true;},5000);}
+
+/* Ältere Geräte mit wenig Arbeitsspeicher oder aktivem Datensparmodus: leichtere Effekte */
+var lite=!!((navigator.deviceMemory&&navigator.deviceMemory<=2)||(navigator.connection&&navigator.connection.saveData));
+if(lite)root.classList.add('lite');
+
+/* Copyright-Jahr automatisch */
+safe('year',function(){var y=zurichNow().year;$$('[data-year]').forEach(function(el){el.textContent=y;});});
 
 /* ==========================================================================
    Jetzt geöffnet / Geschlossen
@@ -879,6 +928,8 @@ safe('bar',function(){
    ========================================================================== */
 safe('pdf',function(){
   var http=/^https?:$/.test(location.protocol),cache={};
+  // Neue Version beim Öffnen erzwingen, damit nie ein altes Wochenmenü aus dem Cache erscheint.
+  function fresh(url){return url+(url.indexOf('?')<0?'?':'&')+'v='+Math.floor(Date.now()/60000).toString(36);}
   function check(file){
     if(cache[file])return cache[file];
     var key='linde-pdf:'+file;
@@ -904,7 +955,7 @@ safe('pdf',function(){
     a.addEventListener('click',function(e){
       if(!http||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
       if(resolved!==undefined){
-        if(resolved)return; // normale Navigation mit geprüftem Link
+        if(resolved){if(resolved===file)a.setAttribute('href',fresh(file));return;} // normale Navigation mit geprüftem Link
         e.preventDefault();toast('Diese Karte ist im Moment nicht verfügbar. Rufen Sie uns gerne an: 032 675 01 12.');return;
       }
       e.preventDefault();
@@ -913,7 +964,7 @@ safe('pdf',function(){
         resolved=ok?file:fallback;
         if(resolved){
           a.setAttribute('href',resolved);
-          var url=new URL(resolved,location.href).href;
+          var url=new URL(resolved===file?fresh(file):resolved,location.href).href;
           if(w&&!w.closed){try{w.opener=null;}catch(x){}w.location.href=url;}else location.href=url;
         }else{
           if(w&&!w.closed)w.close();
@@ -927,8 +978,7 @@ safe('pdf',function(){
 /* ==========================================================================
    Galerie: ausgeglichene Reihen, natürliche Bildproportionen
    ========================================================================== */
-safe('gallery',function(){
-  var gal=$('[data-gallery]');if(!gal)return;
+$$('[data-gallery]').forEach(function(gal){safe('gallery',function(){
   var figs=$$('figure',gal);if(!figs.length)return;
   var lastKey='',queued=0;
   function ar(f){return parseFloat(f.style.getPropertyValue('--ar'))||1.5;}
@@ -974,20 +1024,17 @@ safe('gallery',function(){
   layout();
   if('ResizeObserver' in window)new ResizeObserver(schedule).observe(gal);
   else window.addEventListener('resize',schedule,{passive:true});
-});
-
-/* proportions of the single event photo */
-safe('about-photo',function(){
-  var img=$('.about-photo img');if(!img)return;
-  function real(){if(img.naturalWidth)img.style.setProperty('--ar',(img.naturalWidth/img.naturalHeight).toFixed(4));}
-  if(img.complete)real();else img.addEventListener('load',real,{once:true});
-});
+});});
 
 /* ==========================================================================
    Vollbild-Galerie: Tastatur, Wischen, Zähler
    ========================================================================== */
 safe('lightbox',function(){
-  var dlg=$('#photo-dialog');if(!dlg||typeof dlg.showModal!=='function')return;
+  var dlg=$('#photo-dialog');
+  if(!dlg||typeof dlg.showModal!=='function'){
+    $$('[data-open-photo]').forEach(function(b){b.addEventListener('click',function(){var im=$('img',b);if(im)window.open(im.currentSrc||im.src,'_blank','noopener');});});
+    return;
+  }
   var img=$('#lb-img'),cap=$('#lb-cap'),count=$('#lb-count'),fig=$('.lb-figure',dlg);
   var items=[],idx=0,dragged=false;
   function list(){items=$$('img[data-lightbox]');}
@@ -1200,8 +1247,8 @@ safe('reveal',function(){
   els.forEach(function(el){io.observe(el);});
 });
 safe('parallax',function(){
-  if(reduceMotion)return;
-  var leaves=$('.canopy-leaves'),hero=$('.hero-photo'),tick=0;
+  if(reduceMotion||lite)return;
+  var leaves=$('.canopy-leaves'),hero=window.matchMedia('(min-width: 701px)').matches?$('.hero-photo'):null,tick=0;
   function frame(){
     tick=0;var y=window.scrollY||0;
     if(leaves){var max=root.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,y/max)):0;leaves.style.transform='translate3d(0,'+(-p*15).toFixed(3)+'vh,0)';}
@@ -1229,7 +1276,7 @@ safe('specular',function(){
 });
 safe('refraction',function(){
   var brands=(navigator.userAgentData&&navigator.userAgentData.brands)||[];
-  if(!brands.some(function(b){return /Chromium/i.test(b.brand);}))return;
+  if(lite||!brands.some(function(b){return /Chromium/i.test(b.brand);}))return;
   if(window.matchMedia('(prefers-reduced-transparency: reduce)').matches||!window.ResizeObserver)return;
   var defs=$('#lg-defs defs'),lenses=$$('[data-lens]');if(!defs||!lenses.length)return;
   var NS='http://www.w3.org/2000/svg',canvas=doc.createElement('canvas'),ctx=canvas.getContext('2d');
