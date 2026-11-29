@@ -360,9 +360,9 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 #booking legend{padding:0;margin-bottom:8px}
 .field{display:flex;flex-direction:column;gap:7px;min-width:0}
 .full{grid-column:1/-1}
-#booking input:not([type=radio]),#booking textarea,#gb-form input:not([type=checkbox]),#gb-form textarea{display:block;width:100%;min-width:0;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid rgb(16 41 30 / .1);background:rgb(255 255 255 / .88);font-size:16px;font-weight:400;box-shadow:inset 0 1px 2px rgb(16 41 30 / .06),0 1px 0 rgb(255 255 255 / .9);transition:border-color .2s,box-shadow .2s,background-color .2s}
-#booking input:not([type=radio]):focus,#booking textarea:focus,#gb-form input:not([type=checkbox]):focus,#gb-form textarea:focus{outline:2px solid transparent;border-color:#3f8a55;background:#fff;box-shadow:0 0 0 4px rgb(131 182 52 / .28)}
-#booking ::placeholder,#gb-form ::placeholder{color:rgb(16 41 30 / .42)}
+#booking input:not([type=radio]),#booking textarea{display:block;width:100%;min-width:0;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid rgb(16 41 30 / .1);background:rgb(255 255 255 / .88);font-size:16px;font-weight:400;box-shadow:inset 0 1px 2px rgb(16 41 30 / .06),0 1px 0 rgb(255 255 255 / .9);transition:border-color .2s,box-shadow .2s,background-color .2s}
+#booking input:not([type=radio]):focus,#booking textarea:focus{outline:2px solid transparent;border-color:#3f8a55;background:#fff;box-shadow:0 0 0 4px rgb(131 182 52 / .28)}
+#booking ::placeholder{color:rgb(16 41 30 / .42)}
 #booking textarea{resize:vertical;min-height:88px}
 #booking input[type=date]{-webkit-appearance:none;appearance:none;text-align:left}
 #booking input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.4em}
@@ -405,22 +405,12 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .status-msg:empty{display:none}
 .status-msg{color:var(--green-deep);font-weight:650;font-size:.86rem}
 
-/* ---------- Gästebuch ---------- */
-.gb-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-bottom:var(--gap)}
-.gb-entry{display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:var(--r-lg);background:rgb(255 253 246 / .62);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .6),0 0 0 .5px rgb(16 41 30 / .08),0 14px 30px -20px rgb(16 41 30 / .4)}
-.gb-entry blockquote{margin:0;font-family:var(--serif);font-size:1.12rem;line-height:1.5;letter-spacing:-.005em;overflow-wrap:anywhere}
-.gb-entry blockquote::before{content:"«"}.gb-entry blockquote::after{content:"»"}
-.gb-entry figcaption{margin-top:auto;font-size:.84rem;color:var(--muted)}
-.gb-entry figcaption b{color:var(--ink);font-weight:650}
-.gb-more{display:flex;margin:0 auto var(--gap)}
-.gb-card{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:start;padding:clamp(20px,3.4vw,40px)}
+/* ---------- Gästebuch (Google-Bewertungen) ---------- */
+.gb-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(18px,4vw,48px);align-items:center;padding:clamp(22px,3.4vw,40px)}
 .gb-copy{display:grid;gap:12px}
-.gb-copy p{color:var(--muted)}
-.gb-empty{font-style:italic}
-#gb-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px;padding:clamp(16px,2.4vw,24px);border-radius:24px;background:rgb(255 255 255 / .48);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgb(255 255 255 / .7),0 14px 34px -22px rgb(16 41 30 / .4)}
-#gb-form textarea{resize:vertical;min-height:110px}
-.consent{display:flex;align-items:flex-start;gap:10px;font-size:.86rem;line-height:1.45;cursor:pointer}
-.consent input{flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:var(--green)}
+.gb-copy p{max-width:52ch;color:var(--muted)}
+.gb-actions{display:grid;gap:10px;justify-items:start}
+.gb-actions .btn .ico{width:1.2em;height:1.2em}
 
 /* ---------- Contact ---------- */
 .contact-panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);border-radius:var(--r-lg)}
@@ -517,7 +507,6 @@ html.lb-open{overflow:hidden}
   .nav{padding-left:20px;gap:8px}
   .nav-cta{min-height:50px;padding:11px 18px}
   .menu-grid,.split,.reservation,.contact-panel,.gb-card{grid-template-columns:minmax(0,1fr)}
-  .gb-list{grid-template-columns:repeat(2,minmax(0,1fr))}
   .contact-col{border-left:0;border-top:1px solid var(--line)}
   .intro{grid-template-columns:168px minmax(0,1fr);grid-template-areas:"photo head" "photo text" "photo side";padding:14px 22px 14px 14px}
   .intro-side{justify-items:start;grid-auto-flow:column;align-items:center;gap:16px}
@@ -589,12 +578,8 @@ html.lb-open{overflow:hidden}
   #booking .time-panel{padding:10px}
   .time-grid{grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}
   .send{grid-template-columns:minmax(0,1fr)}
-  .gb-list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-12px;padding:4px 12px 10px}
-  .gb-list::-webkit-scrollbar{display:none}
-  .gb-entry{flex:0 0 84%;scroll-snap-align:center;padding:20px}
-  #gb-form{grid-template-columns:minmax(0,1fr);padding:16px 12px}
-  .gb-card{padding:20px 12px}
-  .gb-copy{padding:0 6px}
+  .gb-card{padding:22px 18px}
+  .gb-actions{justify-items:stretch}
     .hours>div{padding:11px 8px;font-size:.88rem}
   .foot{margin-top:48px}
   .foot-main{flex-direction:column;align-items:flex-start;gap:12px}
@@ -625,18 +610,10 @@ html.lb-open{overflow:hidden}
   .canopy-leaves,.hero-photo{transform:none!important}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Restaurant Pizzeria Linde", "legalName": "Restaurant Pizzeria Linde GmbH", "description": "Restaurant, Pizzeria und Lounge in Subingen mit bürgerlicher und mediterraner Küche.", "address": {"@type": "PostalAddress", "streetAddress": "Luzernstrasse 37", "postalCode": "4553", "addressLocality": "Subingen", "addressRegion": "SO", "addressCountry": "CH"}, "telephone": "+41 32 675 01 12", "email": "b.plakolli@hotmail.com", "servesCuisine": ["Bürgerliche Küche", "Mediterrane Küche", "Pizza", "Pasta"], "acceptsReservations": "True", "url": "https://rolandbibaj.ch/", "hasMenu": "https://rolandbibaj.ch/#menue", "image": ["https://rolandbibaj.ch/restaurant-panorama.webp", "https://rolandbibaj.ch/restaurant-02.webp", "https://rolandbibaj.ch/bankett-01.webp"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:45", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "17:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:30", "closes": "22:00"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Restaurant Pizzeria Linde", "legalName": "Restaurant Pizzeria Linde GmbH", "description": "Restaurant, Pizzeria und Lounge in Subingen mit bürgerlicher und mediterraner Küche.", "address": {"@type": "PostalAddress", "streetAddress": "Luzernstrasse 37", "postalCode": "4553", "addressLocality": "Subingen", "addressRegion": "SO", "addressCountry": "CH"}, "telephone": "+41 32 675 01 12", "email": "b.plakolli@hotmail.com", "servesCuisine": ["Bürgerliche Küche", "Mediterrane Küche", "Pizza", "Pasta"], "acceptsReservations": "True", "url": "https://rolandbibaj.ch/", "hasMenu": "https://rolandbibaj.ch/#menue", "hasMap": "https://www.google.com/maps/search/?api=1&query=Restaurant+Linde+Subingen&query_place_id=ChIJCX68Wv0pjkcRR9if-DHkcmg", "image": ["https://rolandbibaj.ch/restaurant-panorama.webp", "https://rolandbibaj.ch/restaurant-02.webp", "https://rolandbibaj.ch/bankett-01.webp"], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "08:45", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "17:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "17:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "00:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:30", "closes": "22:00"}]}</script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-<!-- ===== GÄSTEBUCH-EINTRÄGE =====
-Geprüfte Einträge hier einfügen, neuester zuerst. Pro Eintrag eine Zeile, durch Komma getrennt. Beispiel:
-{"name": "Anna M.", "ort": "Solothurn", "datum": "2026-12-03", "text": "Herzlichen Dank für den schönen Abend!"}
-Ort ist freiwillig. Datum im Format JJJJ-MM-TT. Anführungszeichen im Text als \" schreiben. -->
-<script id="gaestebuch-eintraege" type="application/json">
-[
-]
-</script>
 <svg id="lg-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
 <symbol id="linden-leaf" viewBox="0 0 100 110"><path fill="currentColor" d="M50 2C57 14 74 22 85 34C96 46 98 64 90 78C83 90 70 97 60 92C56 90 53 87 52 84C50 88 46 93 40 96C28 101 13 94 7 80C0 64 4 46 16 34C27 23 43 14 50 2Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M52 84C53 92 55 100 58 108"/><path fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.1" stroke-linecap="round" d="M52 84C51 60 51 30 50 7M51.5 66C62 60 74 56 86 56M51 48C60 42 69 38 78 33M51.5 70C40 66 26 66 12 70M51 52C40 46 30 44 18 41M52 81C60 80 70 82 79 88M52 81C44 82 34 86 25 92"/></symbol>
 <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h4"/></g></symbol>
@@ -648,6 +625,7 @@ Ort ist freiwillig. Datum im Format JJJJ-MM-TT. Anführungszeichen im Text als \
 <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 4a8 8 0 0 0-6.9 12L4 20l4.1-1.1A8 8 0 1 0 12 4Z"/></symbol>
 <symbol id="i-expand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 4.5h5.5V10M10 19.5H4.5V14M19.5 4.5 13.5 10.5M4.5 19.5l6-6"/></symbol>
 <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/></g></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="m12 3.8 2.5 5.1 5.6.8-4 4 .9 5.6-5-2.7-5 2.7.9-5.6-4-4 5.6-.8Z"/></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m9.5 6 6 6-6 6"/></symbol>
 </defs></svg>
 <div class="canopy" aria-hidden="true"><div class="canopy-leaves"><svg class="leaf l1" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l2" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l3" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l4" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l5" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg><svg class="leaf l6" viewBox="0 0 100 110"><use href="#linden-leaf"/></svg></div></div>
@@ -752,22 +730,16 @@ Ort ist freiwillig. Datum im Format JJJJ-MM-TT. Anführungszeichen im Text als \
 
 <section aria-labelledby="gb-title" class="wrap" id="gaestebuch">
 <div class="section-head" data-reveal><div><p class="eyebrow">Gästebuch</p><h2 id="gb-title">Ihre Worte bei uns.</h2></div></div>
-<div class="gb-list" hidden id="gb-list"></div>
-<button class="btn secondary gb-more" hidden id="gb-more" type="button">Weitere Einträge anzeigen</button>
 <div class="gb-card glass" data-reveal>
 <div class="gb-copy">
 <h3>Wie hat es Ihnen gefallen?</h3>
-<p>Wir freuen uns über ein paar Zeilen von Ihnen. Jeder Eintrag wird vom Restaurant geprüft und erscheint danach hier im Gästebuch.</p>
-<p class="gb-empty muted" id="gb-empty">Noch keine Einträge – schreiben Sie gerne den ersten.</p>
+<p>Wir freuen uns über Ihre Bewertung auf Google. Sie hilft anderen Gästen, die Linde zu entdecken – und uns, noch besser zu werden.</p>
 </div>
-<form class="form" id="gb-form">
-<label class="field">Name *<input autocomplete="name" maxlength="60" name="name" placeholder="z. B. Anna M." required/></label>
-<label class="field">Ort (optional)<input autocomplete="address-level2" maxlength="60" name="ort" placeholder="z. B. Solothurn"/></label>
-<label class="field full">Ihr Eintrag *<textarea maxlength="600" minlength="10" name="text" placeholder="Was hat Ihnen gefallen?" required rows="4"></textarea></label>
-<label class="consent full"><input name="consent" required type="checkbox"/><span>Ich bin einverstanden, dass mein Eintrag mit Name und Ort auf dieser Website veröffentlicht wird.</span></label>
-<div class="full actions send"><button class="btn primary" data-channel="email" type="submit"><svg aria-hidden="true" class="ico"><use href="#i-mail"/></svg>Per E-Mail senden</button><button class="btn secondary" data-channel="whatsapp" type="submit"><svg aria-hidden="true" class="ico"><use href="#i-chat"/></svg>Per WhatsApp senden</button></div>
-<p aria-live="polite" class="fine full status-msg" id="gb-status"></p>
-</form>
+<div class="gb-actions">
+<a class="btn primary" href="https://search.google.com/local/writereview?placeid=ChIJCX68Wv0pjkcRR9if-DHkcmg" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-star"/></svg>Bewertung schreiben</a>
+<a class="btn secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Linde+Subingen&amp;query_place_id=ChIJCX68Wv0pjkcRR9if-DHkcmg" rel="noopener" target="_blank">Bewertungen auf Google lesen<span aria-hidden="true" class="arr"></span></a>
+<p class="fine">Der Link öffnet Google Maps. Für eine Bewertung ist ein Google-Konto nötig.</p>
+</div>
 </div>
 </section>
 
@@ -1355,48 +1327,6 @@ safe('booking',function(){
       ?'https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(message)
       :'mailto:'+CONTACT.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(message);
     statusEl.textContent='Ihre Anfrage ist vorbereitet. Bitte senden Sie die Nachricht in Ihrer App ab. Die Reservation gilt erst nach unserer Bestätigung.';
-    window.location.href=url;
-  });
-});
-
-/* ==========================================================================
-   Gästebuch: geprüfte Einträge anzeigen, neue Einträge per E-Mail/WhatsApp
-   ========================================================================== */
-safe('guestbook',function(){
-  var data=$('#gaestebuch-eintraege'),list=$('#gb-list'),more=$('#gb-more'),empty=$('#gb-empty'),form=$('#gb-form');
-  var entries=[];
-  try{entries=JSON.parse(data?data.textContent:'[]');}catch(e){entries=[];if(window.console)console.warn('[Linde] Gästebuch: Einträge prüfen (JSON-Format).');}
-  if(!Array.isArray(entries))entries=[];
-  entries=entries.filter(function(x){return x&&x.name&&x.text;})
-    .sort(function(a,b){return String(b.datum||'').localeCompare(String(a.datum||''));});
-  function when(d){var m=/^(\d{4})-(\d{2})/.exec(d||'');return m?MONTHS[+m[2]-1]+' '+m[1]:'';}
-  var SHOW=6,shown=0;
-  function add(x){
-    var f=doc.createElement('figure');f.className='gb-entry';
-    var q=doc.createElement('blockquote');q.textContent=String(x.text).trim();
-    var c=doc.createElement('figcaption');var b=doc.createElement('b');b.textContent=String(x.name).trim();c.appendChild(b);
-    var meta=[x.ort,when(x.datum)].filter(Boolean).map(String).join(' · ');
-    if(meta)c.appendChild(doc.createTextNode(' · '+meta));
-    f.appendChild(q);f.appendChild(c);list.appendChild(f);
-  }
-  function render(n){while(shown<Math.min(n,entries.length))add(entries[shown++]);more.hidden=shown>=entries.length;}
-  if(list&&entries.length){list.hidden=false;if(empty)empty.hidden=true;render(SHOW);}
-  if(more)more.addEventListener('click',function(){render(shown+SHOW);});
-
-  if(!form)return;
-  var statusEl=$('#gb-status'),last=null;
-  form.addEventListener('focusin',function(e){if(e.target.matches('input:not([type=checkbox]),textarea')){formFocus=true;updateBar();}});
-  form.addEventListener('focusout',function(){formFocus=false;setTimeout(updateBar,60);});
-  $$('button[type=submit]',form).forEach(function(b){b.addEventListener('click',function(){last=b;});});
-  form.addEventListener('submit',function(e){
-    e.preventDefault();if(!form.reportValidity())return;
-    var d=new FormData(form);
-    var msg=['Guten Tag liebes Linde-Team','','Gerne möchte ich einen Eintrag ins Gästebuch schreiben:','',String(d.get('text')).trim(),'','Name: '+String(d.get('name')).trim(),'Ort: '+(String(d.get('ort')||'').trim()||'–'),'','Ich bin einverstanden, dass mein Eintrag mit Name und Ort auf der Website veröffentlicht wird.'].join('\n');
-    var sub=e.submitter||last,channel=(sub&&sub.dataset.channel)||'email';
-    var url=channel==='whatsapp'
-      ?'https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(msg)
-      :'mailto:'+CONTACT.email+'?subject='+encodeURIComponent('Gästebucheintrag Linde')+'&body='+encodeURIComponent(msg);
-    statusEl.textContent='Ihr Eintrag ist vorbereitet. Bitte senden Sie die Nachricht in Ihrer App ab. Nach der Prüfung erscheint er im Gästebuch.';
     window.location.href=url;
   });
 });
