@@ -342,7 +342,8 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .team-grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,180px));gap:14px}
 .member{margin:0}
 .member-photo{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#2b4a36;box-shadow:0 0 0 .5px rgb(16 41 30 / .12),0 16px 32px -18px rgb(16 41 30 / .55)}
-.member-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.member-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:opacity .5s var(--ease)}
+.member-photo img.is-loading{opacity:0}
 .monogram{display:grid;place-items:center;width:100%;height:100%;color:#f3f8ec;font-family:var(--serif);font-size:3.2rem;letter-spacing:.02em;background:radial-gradient(120% 90% at 30% 15%,rgb(255 255 255 / .18),transparent 55%),linear-gradient(165deg,#1f8f52,#0a6a3b 55%,#05532d)}
 .monogram::after{content:"";position:absolute;right:16px;bottom:16px;width:18px;height:20px;background:rgb(255 255 255 / .35);-webkit-mask:var(--leaf-mark) center/contain no-repeat;mask:var(--leaf-mark) center/contain no-repeat;transform:rotate(-18deg)}
 .member figcaption{display:grid;gap:1px;padding:12px 4px 0}
@@ -1408,9 +1409,9 @@ safe('team',function(){
       ph.appendChild(mono(name));
       if(tries.length){
         var img=doc.createElement('img'),k=0;
-        img.alt=name+(rolle?', '+rolle:'');img.loading='lazy';img.decoding='async';img.width=800;img.height=1000;img.hidden=true;
-        img.addEventListener('load',function(){img.hidden=false;var m=$('.monogram',ph);if(m)ph.removeChild(m);});
-        img.addEventListener('error',function(){k++;if(k<tries.length)img.src=tries[k];});
+        img.alt=name+(rolle?', '+rolle:'');img.loading='lazy';img.decoding='async';img.width=800;img.height=1000;img.className='is-loading';
+        img.addEventListener('load',function(){img.classList.remove('is-loading');var m=$('.monogram',ph);if(m)ph.removeChild(m);});
+        img.addEventListener('error',function(){k++;if(k<tries.length)img.src=tries[k];else if(img.parentNode)img.parentNode.removeChild(img);});
         img.src=tries[0];ph.appendChild(img);
       }
       var cap=doc.createElement('figcaption'),b=doc.createElement('b');b.textContent=name;cap.appendChild(b);
