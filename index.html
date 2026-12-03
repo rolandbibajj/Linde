@@ -335,6 +335,20 @@ section.hero{padding-top:clamp(26px,3.4vw,44px)}
 .subtle-link{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgb(8 114 63 / .4)}
 .subtle-link:hover{color:var(--green)}
 
+/* ---------- Team ---------- */
+.team{display:flex;flex-wrap:wrap;gap:28px 36px}
+.team-group{flex:0 1 auto;min-width:0}
+.team-label{margin:0 0 12px;font-family:var(--sans);font-size:.86rem;font-weight:650;letter-spacing:0;color:var(--green)}
+.team-grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,180px));gap:14px}
+.member{margin:0}
+.member-photo{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#2b4a36;box-shadow:0 0 0 .5px rgb(16 41 30 / .12),0 16px 32px -18px rgb(16 41 30 / .55)}
+.member-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.monogram{display:grid;place-items:center;width:100%;height:100%;color:#f3f8ec;font-family:var(--serif);font-size:3.2rem;letter-spacing:.02em;background:radial-gradient(120% 90% at 30% 15%,rgb(255 255 255 / .18),transparent 55%),linear-gradient(165deg,#1f8f52,#0a6a3b 55%,#05532d)}
+.monogram::after{content:"";position:absolute;right:16px;bottom:16px;width:18px;height:20px;background:rgb(255 255 255 / .35);-webkit-mask:var(--leaf-mark) center/contain no-repeat;mask:var(--leaf-mark) center/contain no-repeat;transform:rotate(-18deg)}
+.member figcaption{display:grid;gap:1px;padding:12px 4px 0}
+.member b{font-family:var(--serif);font-weight:400;font-size:1.25rem;line-height:1.2;letter-spacing:-.01em}
+.member span{font-size:.86rem;color:var(--muted)}
+
 /* ---------- Anlässe ---------- */
 .split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:var(--gap);align-items:center}
 .about{display:flex;flex-direction:column;justify-content:center;gap:18px;align-self:stretch;padding:clamp(26px,4vw,52px)}
@@ -569,6 +583,12 @@ html.lb-open{overflow:hidden}
   .event-head h3{font-size:1.65rem}
   .event-times li{font-size:.88rem}
   .gallery{--gap:8px}
+  .team{gap:22px}
+  .team-group{flex:1 1 100%}
+  .team-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .member-photo{border-radius:16px}
+  .monogram{font-size:2.6rem}
+  .member b{font-size:1.1rem}
   .gallery figure{border-radius:14px}
   .about{padding:26px 20px}
   .reservation{padding:20px 12px;gap:22px}
@@ -614,6 +634,27 @@ html.lb-open{overflow:hidden}
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<!-- ===== TEAM =====
+Fotos: einfach im Hochformat neben index.html hochladen, Dateiname = Name in Kleinbuchstaben mit Bindestrich:
+basri-plakolli · vlora-plakolli · roland-bibaj · mouhammad-chahout · hesham-temraz · lirijane-kadrija
+(Endung .webp, .jpg, .jpeg oder .png – wird automatisch gefunden. Ideal 1200 × 1500 px.)
+Neue Person: Zeile kopieren und Namen anpassen. Ohne Foto erscheinen die Initialen. -->
+<script id="team-daten" type="application/json">
+{
+  "Gastgeber": [
+    {"name": "Basri Plakolli", "rolle": "Inhaber"},
+    {"name": "Vlora Plakolli", "rolle": "Inhaberin"}
+  ],
+  "Küche": [
+    {"name": "Roland Bibaj", "rolle": "Küche"},
+    {"name": "Mouhammad Chahout", "rolle": "Küche"}
+  ],
+  "Service": [
+    {"name": "Hesham Temraz", "rolle": "Service"},
+    {"name": "Lirijane Kadrija", "rolle": "Service"}
+  ]
+}
+</script>
 <svg id="lg-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
 <symbol id="linden-leaf" viewBox="0 0 100 110"><path fill="currentColor" d="M50 2C57 14 74 22 85 34C96 46 98 64 90 78C83 90 70 97 60 92C56 90 53 87 52 84C50 88 46 93 40 96C28 101 13 94 7 80C0 64 4 46 16 34C27 23 43 14 50 2Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M52 84C53 92 55 100 58 108"/><path fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.1" stroke-linecap="round" d="M52 84C51 60 51 30 50 7M51.5 66C62 60 74 56 86 56M51 48C60 42 69 38 78 33M51.5 70C40 66 26 66 12 70M51 52C40 46 30 44 18 41M52 81C60 80 70 82 79 88M52 81C44 82 34 86 25 92"/></symbol>
 <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5Z"/><path d="M14 3.5v4h4M9 12.5h6M9 16h4"/></g></symbol>
@@ -633,7 +674,7 @@ html.lb-open{overflow:hidden}
 <header class="wrap nav-shell">
 <nav aria-label="Hauptnavigation" class="nav glass" data-lens="20">
 <a aria-label="Linde – zum Seitenanfang" class="logo" href="#start"><svg aria-label="Linde Restaurant Pizzeria Lounge" role="img" viewBox="0 0 570 330" xmlns="http://www.w3.org/2000/svg"><g fill="#08723f"><path d="M5 199C117 3 442 -48 565 199 436 -7 135 -3 5 199Z"></path><path d="M45 154C159 17 409 9 521 153 390 40 179 38 45 154Z" fill="#83b634"></path><path d="M42 161l18-17 13 10c31-24 75-26 91 7l-27 19 7-20c-5-9-19-15-30-13l-9 99-27 13 10-103-13 9-12 11-21-15zm15 21c12 12 22 31 25 46l9 28c35 9 63 4 83-9l-27 33c-30 3-66-1-99-9v-9c13-1 15-10 10-25-6-20-15-37-26-47z"></path><path d="M182 154h27v10h-27zM181 180h30c-4 16-5 38-5 52 0 25 14 40 40 28-18 22-47 20-55-1-6-14-5-36-4-55 0-12-3-19-6-24z"></path><path d="M246 183l23-5v11c15-13 33-16 45-9 11 7 12 19 12 34v38c0 10 3 14 9 18l-24 9c-5-6-6-13-6-23v-43c0-14-5-23-15-23-9 0-15 5-19 10v74l-18 3v-70c0-12-2-19-7-24z"></path><path d="M337 130c4 25 33 35 64 44 38 11 54 31 50 57-4 29-25 47-53 49-34 2-56-20-57-47-1-21 12-40 35-48-14 17-21 31-18 45 4 24 19 38 40 38 20-1 36-17 37-36 2-26-17-39-48-49-34-11-66-20-66-42 0-9 5-17 16-25z"></path><path d="M529 190c-12-15-38-16-56-5-23 13-31 34-25 53 7 29 36 43 65 38 13-2 23-9 28-17-30 13-64 2-70-26 20-12 46-24 66-36l-8-7zm-58 30c1-18 18-33 32-30 4 1 7 4 10 8z" fill-rule="evenodd"></path></g><g fill="#83b634" stroke="#83b634" stroke-linecap="round"><path d="M236 4c-7 36 7 60 24 87 14 24 30 51 56 51l-3-24c-6-23-36-43-52-64-10-14-17-29-20-50z" stroke="none"></path><path d="M263 88q-5 25-24 29m20-12 19 15m-30-9-13 14" fill="none" stroke-width="4"></path><circle cx="224" cy="116" r="8" stroke="none"></circle><circle cx="237" cy="128" r="8" stroke="none"></circle><circle cx="252" cy="126" r="8" stroke="none"></circle><circle cx="248" cy="141" r="8" stroke="none"></circle><circle cx="235" cy="139" r="7" stroke="none"></circle></g><text fill="#08723f" font-family="Arial,sans-serif" font-size="24" font-weight="700" lengthAdjust="spacingAndGlyphs" letter-spacing=".2" text-anchor="middle" textLength="475" x="285" y="316">RESTAURANT-PIZZERIA-LOUNGE</text></svg></a>
-<div class="navlinks" id="navlinks"><span aria-hidden="true" class="nav-pill"></span><a href="#menue">Speisekarten</a><a href="#restaurant">Restaurant</a><a href="#anlaesse">Anlässe</a><a href="#kontakt">Kontakt</a><div class="sheet-extra"><a class="btn secondary" href="tel:+41326750112"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg>032 675 01 12</a><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-pin"/></svg>Route planen</a></div></div>
+<div class="navlinks" id="navlinks"><span aria-hidden="true" class="nav-pill"></span><a href="#menue">Speisekarten</a><a href="#restaurant">Restaurant</a><a href="#team">Team</a><a href="#anlaesse">Anlässe</a><a href="#kontakt">Kontakt</a><div class="sheet-extra"><a class="btn secondary" href="tel:+41326750112"><svg aria-hidden="true" class="ico"><use href="#i-phone"/></svg>032 675 01 12</a><a class="btn secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurant+Pizzeria+Linde+Luzernstrasse+37+4553+Subingen" rel="noopener" target="_blank"><svg aria-hidden="true" class="ico"><use href="#i-pin"/></svg>Route planen</a></div></div>
 <p class="status status-mini" data-status><span aria-hidden="true" class="dot"></span><span class="status-text">Öffnungszeiten</span></p>
 <a class="btn primary nav-cta" href="#reservation">Tisch reservieren</a>
 <button aria-controls="navlinks" aria-expanded="false" aria-label="Navigation öffnen" class="hamburger" type="button"><span></span><span></span></button>
@@ -713,6 +754,11 @@ html.lb-open{overflow:hidden}
 <div class="gallery" data-gallery><figure style="--ar:1.5000"><button aria-label="Blick in den Gastraum des Restaurants Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick in den Gastraum des Restaurants Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-01.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Gedeckte Tische im Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Gedeckte Tische im Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-02.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Blick zum Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Blick zum Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-03.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Kleiner Saal im Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kleiner Saal im Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-04.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Empfang und Gastraum vergrössern" class="photo-open" data-open-photo type="button"><img alt="Empfang und Gastraum" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-05.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Restaurant von der Bar aus vergrössern" class="photo-open" data-open-photo type="button"><img alt="Restaurant von der Bar aus" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-06.webp" width="1536"/></button></figure><figure style="--ar:1.5000"><button aria-label="Bar und Empfang vergrössern" class="photo-open" data-open-photo type="button"><img alt="Bar und Empfang" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-07.webp" width="1536"/></button></figure><figure style="--ar:0.6667"><button aria-label="Festlich gedeckte Tafel für ein Bankett in der Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Festlich gedeckte Tafel für ein Bankett in der Linde" data-lightbox decoding="async" height="1536" loading="lazy" src="bankett-01.webp" width="1024"/></button></figure><figure style="--ar:1.5000"><button aria-label="Kaminbereich im Restaurant Linde vergrössern" class="photo-open" data-open-photo type="button"><img alt="Kaminbereich im Restaurant Linde" data-lightbox decoding="async" height="1024" loading="lazy" src="restaurant-08.webp" width="1536"/></button></figure><!-- Neues Foto (z. B. Gerichte): Datei neben index.html hochladen, diese Zeile kopieren und Dateiname, Breite/Höhe in Pixeln und Beschreibung anpassen. Das Seitenverhältnis wird automatisch übernommen.
 <figure style="--ar:1.5"><button aria-label="Beschreibung des Fotos vergrössern" class="photo-open" data-open-photo type="button"><img alt="Beschreibung des Fotos" data-lightbox decoding="async" height="1024" loading="lazy" src="neues-foto.webp" width="1536"/></button></figure>
 --></div>
+</section>
+
+<section aria-labelledby="team-title" class="wrap" hidden id="team">
+<div class="section-head" data-reveal><div><p class="eyebrow">Unser Team</p><h2 id="team-title">Die Menschen der Linde.</h2></div></div>
+<div class="team" id="team-groups"></div>
 </section>
 
 <section aria-labelledby="anlaesse-title" class="wrap" id="anlaesse">
@@ -1026,16 +1072,20 @@ safe('pdf',function(){
   var http=/^https?:$/.test(location.protocol),cache={};
   // Neue Version beim Öffnen erzwingen, damit nie ein altes Wochenmenü aus dem Cache erscheint.
   function fresh(url){return url+(url.indexOf('?')<0?'?':'&')+'v='+Math.floor(Date.now()/60000).toString(36);}
+  // Only a found file is remembered. A missing file is checked again on the next tap,
+  // so a newly uploaded PDF works right away.
   function check(file){
     if(cache[file])return cache[file];
-    var key='linde-pdf:'+file;
-    try{var v=sessionStorage.getItem(key);if(v)return (cache[file]=Promise.resolve(v==='1'));}catch(e){}
-    cache[file]=fetch(file,{method:'HEAD',cache:'no-store'}).then(function(r){
-      var ok=r.ok&&/pdf/i.test(r.headers.get('content-type')||'');
-      try{sessionStorage.setItem(key,ok?'1':'0');}catch(e){}
+    var key='linde-pdf-ok:'+file;
+    try{if(sessionStorage.getItem(key)==='1')return (cache[file]=Promise.resolve(true));}catch(e){}
+    var p=fetch(file,{method:'HEAD',cache:'no-store'}).then(function(r){
+      var ok=r.ok;
+      if(ok){try{sessionStorage.setItem(key,'1');}catch(e){}}
+      else delete cache[file];
       return ok;
-    }).catch(function(){return false;});
-    return cache[file];
+    }).catch(function(){delete cache[file];return false;});
+    cache[file]=p;
+    return p;
   }
   $$('a[data-local]').forEach(function(a){
     var file=a.getAttribute('data-local'),href=a.getAttribute('href');
@@ -1043,13 +1093,14 @@ safe('pdf',function(){
     var resolved;// undefined = noch nicht geprüft
     function warm(){
       if(!http||resolved!==undefined)return;
-      check(file).then(function(ok){resolved=ok?file:fallback;if(resolved)a.setAttribute('href',resolved);});
+      check(file).then(function(ok){resolved=ok?file:(fallback||null);if(resolved)a.setAttribute('href',resolved);});
     }
     a.addEventListener('pointerenter',warm,{passive:true});
     a.addEventListener('touchstart',warm,{passive:true});
     a.addEventListener('focus',warm);
     a.addEventListener('click',function(e){
       if(!http||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+      if(resolved===null)resolved=undefined; // fehlte vorher: erneut prüfen
       if(resolved!==undefined){
         if(resolved){if(resolved===file)a.setAttribute('href',fresh(file));return;} // normale Navigation mit geprüftem Link
         e.preventDefault();toast('Diese Karte ist im Moment nicht verfügbar. Rufen Sie uns gerne an: 032 675 01 12.');return;
@@ -1057,7 +1108,7 @@ safe('pdf',function(){
       e.preventDefault();
       var w=null;try{w=window.open('about:blank','_blank');}catch(x){}
       check(file).then(function(ok){
-        resolved=ok?file:fallback;
+        resolved=ok?file:(fallback||null);
         if(resolved){
           a.setAttribute('href',resolved);
           var url=new URL(resolved===file?fresh(file):resolved,location.href).href;
@@ -1329,6 +1380,55 @@ safe('booking',function(){
     statusEl.textContent='Ihre Anfrage ist vorbereitet. Bitte senden Sie die Nachricht in Ihrer App ab. Die Reservation gilt erst nach unserer Bestätigung.';
     window.location.href=url;
   });
+});
+
+/* ==========================================================================
+   Team: Daten aus dem Block "TEAM" oben in der Datei
+   ========================================================================== */
+safe('team',function(){
+  var data=$('#team-daten'),sec=$('#team'),box=$('#team-groups');if(!data||!sec||!box)return;
+  var groups={};
+  try{groups=JSON.parse(data.textContent)||{};}catch(e){if(window.console)console.warn('[Linde] Team: Angaben prüfen (Format).');return;}
+  var any=false;
+  Object.keys(groups).forEach(function(label){
+    var people=(Array.isArray(groups[label])?groups[label]:[]).filter(function(m){return m&&String(m.name||'').trim();});
+    if(!people.length)return;any=true;
+    var g=doc.createElement('div');g.className='team-group';g.style.setProperty('--n',people.length);
+    var h=doc.createElement('h3');h.className='team-label';h.textContent=label;g.appendChild(h);
+    var grid=doc.createElement('ul');grid.className='team-grid';grid.setAttribute('role','list');
+    people.forEach(function(m){
+      var name=String(m.name).trim(),rolle=String(m.rolle||'').trim(),foto=String(m.foto||'').trim();
+      var li=doc.createElement('li'),f=doc.createElement('figure');f.className='member';
+      var ph=doc.createElement('div');ph.className='member-photo';
+      // Foto: angegebener Dateiname oder automatisch "vorname-nachname" mit .webp/.jpg/.jpeg/.png
+      var base=foto||slug(name),tries;
+      if(/\.(webp|jpe?g|png|avif)$/i.test(base))tries=[base];
+      else tries=['.webp','.jpg','.jpeg','.png'].map(function(x){return base+x;});
+      tries=tries.filter(function(t){return /^[\w.\-\/]+$/.test(t)&&t.indexOf('..')<0;});
+      ph.appendChild(mono(name));
+      if(tries.length){
+        var img=doc.createElement('img'),k=0;
+        img.alt=name+(rolle?', '+rolle:'');img.loading='lazy';img.decoding='async';img.width=800;img.height=1000;img.hidden=true;
+        img.addEventListener('load',function(){img.hidden=false;var m=$('.monogram',ph);if(m)ph.removeChild(m);});
+        img.addEventListener('error',function(){k++;if(k<tries.length)img.src=tries[k];});
+        img.src=tries[0];ph.appendChild(img);
+      }
+      var cap=doc.createElement('figcaption'),b=doc.createElement('b');b.textContent=name;cap.appendChild(b);
+      if(rolle){var sp=doc.createElement('span');sp.textContent=rolle;cap.appendChild(sp);}
+      f.appendChild(ph);f.appendChild(cap);li.appendChild(f);grid.appendChild(li);
+    });
+    g.appendChild(grid);box.appendChild(g);
+  });
+  function slug(name){
+    return name.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ë/g,'e').replace(/ç/g,'c')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+  }
+  function mono(name){
+    var d=doc.createElement('div');d.className='monogram';d.setAttribute('aria-hidden','true');
+    d.textContent=name.split(/\s+/).filter(Boolean).slice(0,2).map(function(w){return w.charAt(0).toUpperCase();}).join('');
+    return d;
+  }
+  if(any)sec.hidden=false;
 });
 
 /* ==========================================================================
