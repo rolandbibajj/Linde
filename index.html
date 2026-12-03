@@ -637,7 +637,7 @@ html.lb-open{overflow:hidden}
 <!-- ===== TEAM =====
 Fotos: einfach im Hochformat neben index.html hochladen, Dateiname = Name in Kleinbuchstaben mit Bindestrich:
 basri-plakolli · vlora-plakolli · roland-bibaj · mouhammad-chahout · hesham-temraz · lirijane-kadrija
-(Endung .webp, .jpg, .jpeg oder .png – wird automatisch gefunden. Ideal 1200 × 1500 px.)
+(Endung .jpg, .JPG, .jpeg, .png oder .webp – wird automatisch gefunden. Ideal 1200 × 1500 px.)
 Neue Person: Zeile kopieren und Namen anpassen. Ohne Foto erscheinen die Initialen. -->
 <script id="team-daten" type="application/json">
 {
@@ -1403,7 +1403,7 @@ safe('team',function(){
       // Foto: angegebener Dateiname oder automatisch "vorname-nachname" mit .webp/.jpg/.jpeg/.png
       var base=foto||slug(name),tries;
       if(/\.(webp|jpe?g|png|avif)$/i.test(base))tries=[base];
-      else tries=['.webp','.jpg','.jpeg','.png'].map(function(x){return base+x;});
+      else tries=['.webp','.jpg','.jpeg','.png','.JPG','.JPEG','.PNG','.WEBP'].map(function(x){return base+x;});
       tries=tries.filter(function(t){return /^[\w.\-\/]+$/.test(t)&&t.indexOf('..')<0;});
       ph.appendChild(mono(name));
       if(tries.length){
